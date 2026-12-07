@@ -85,7 +85,11 @@ functions that loop on `in_get()`; everything hardware-specific sits behind `src
 Tested mostly in the desktop simulator and in Espressif's QEMU; the peripheral drivers and the
 radio protocols are young, so expect rough edges on real hardware. Known limitations are listed in the manual.
 
+## License
+
+[MIT](LICENSE). Third-party parts keep their own licenses, listed under Credits.
+
 ## Credits
 
-[Spleen](https://github.com/fcambus/spleen) font (BSD 2-Clause). Map data © OpenStreetMap contributors (ODbL)
-and Natural Earth (public domain).
+[Spleen](https://github.com/fcambus/spleen) font (BSD 2-Clause, [tools/fonts/LICENSE-spleen](tools/fonts/LICENSE-spleen)).
+Map data © OpenStreetMap contributors (ODbL) and Natural Earth (public domain).
