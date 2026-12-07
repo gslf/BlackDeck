@@ -1,0 +1,4 @@
+# Managed components of the firmware (downloaded by the build into managed_components/).
+dependencies:
+  # TinyUSB device stack with the mass-storage class: the SD card as a USB drive (hal/esp/hal_usb.c)
+  espressif/esp_tinyusb: "~3.0.1"

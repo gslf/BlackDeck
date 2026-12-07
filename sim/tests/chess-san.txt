@@ -1,0 +1,24 @@
+wait 300
+shot sim/out/cs0.bmp
+type chess
+key enter
+type m
+key enter
+wait 300
+type e4
+wait 1500
+shot sim/out/cs1.bmp
+type Nf3
+wait 1500
+shot sim/out/cs2.bmp
+type Bc4
+wait 1500
+type O-O
+shot sim/out/cs3.bmp
+key enter
+wait 1500
+shot sim/out/cs4.bmp
+type zz
+type e9
+shot sim/out/cs5.bmp
+end

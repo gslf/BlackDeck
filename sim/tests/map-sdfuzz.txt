@@ -1,0 +1,808 @@
+wait 300
+type map
+key enter
+type g
+type 35.899,14.514
+key enter
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+key down
+type -
+type +
+key up
+key right
+type +
+type -
+key up 5
+type c
+type -
+type -
+type -
+type +
+type +
+type +
+key up 5
+key left
+type +
+key down
+key down
+type w
+key up 5
+type +
+type +
+type +
+key up 5
+key left 5
+type c
+type +
+key up
+key down
+type c
+key up
+type +
+type +
+type +
+key left 5
+type w
+type +
+type c
+type g
+type 35.9,14.5
+key enter
+type -
+key up
+type g
+type 35.9,14.5
+key enter
+type -
+type +
+key left
+type g
+type 35.9,14.5
+key enter
+type +
+type +
+type +
+key left
+key up 5
+type -
+type w
+type +
+type +
+key left 5
+type w
+type g
+type 35.9,14.5
+key enter
+type +
+key left 5
+key left 5
+type w
+type g
+type 35.9,14.5
+key enter
+type -
+key up 5
+type +
+key up
+type +
+key right
+type -
+type +
+key up
+key up 5
+key down
+key left
+type c
+key left 5
+type g
+type 35.9,14.5
+key enter
+type c
+type +
+key left
+key left 5
+type +
+type +
+key left 5
+type -
+key right
+type +
+type -
+key left 5
+type -
+key down
+type +
+key right
+type c
+type +
+type +
+type +
+type +
+key left
+type -
+type c
+type w
+key up
+type w
+type +
+key right
+type +
+type +
+type -
+type -
+type -
+type w
+type c
+key down
+type c
+type +
+type -
+key left
+key left
+type -
+type -
+key up 5
+type +
+type c
+key up 5
+type -
+key right
+type g
+type 35.9,14.5
+key enter
+type -
+key left 5
+type +
+key up
+type +
+key left
+key left 5
+type g
+type 35.9,14.5
+key enter
+key left 5
+type +
+type -
+type +
+type -
+type -
+type g
+type 35.9,14.5
+key enter
+type +
+key left 5
+type w
+type -
+key right
+type +
+type +
+type +
+key left
+type +
+key down
+type +
+key left
+type +
+type -
+type -
+type -
+type +
+type +
+key down
+key left 5
+key left
+type -
+key left
+key up
+type w
+type +
+type +
+key right
+key right
+key right
+key up
+type +
+type +
+key left 5
+key left 5
+key up 5
+type +
+type +
+key left 5
+type c
+type +
+type -
+type c
+type +
+type -
+type -
+type g
+type 35.9,14.5
+key enter
+type +
+key left
+key left 5
+type c
+type w
+type w
+key down
+type +
+key left
+key left 5
+key left
+type +
+key left
+type +
+key right
+type +
+type g
+type 35.9,14.5
+key enter
+key left 5
+type -
+key right
+type +
+key left 5
+type -
+type -
+type c
+key up
+type +
+type c
+type c
+key right
+key up 5
+key right
+type c
+type +
+key right
+type -
+type w
+key left
+type w
+key up 5
+type +
+type -
+type +
+type c
+type +
+key right
+key left
+type c
+key up 5
+key left
+type -
+type -
+key right
+key up
+key right
+key up
+key right
+type g
+type 35.9,14.5
+key enter
+key right
+type +
+type -
+key left
+key left
+type g
+type 35.9,14.5
+key enter
+key left 5
+type -
+type g
+type 35.9,14.5
+key enter
+type +
+type +
+type -
+type c
+type w
+key up
+key left
+type +
+key down
+type c
+type g
+type 35.9,14.5
+key enter
+key left
+key down
+key right
+key up
+type c
+key left 5
+type c
+type w
+type -
+type -
+type -
+key right
+key right
+type c
+type +
+key down
+key up 5
+type g
+type 35.9,14.5
+key enter
+type +
+key up
+type -
+key right
+type w
+type c
+key down
+type +
+type -
+key up 5
+key left
+key down
+type g
+type 35.9,14.5
+key enter
+type -
+type +
+type +
+key down
+key right
+type g
+type 35.9,14.5
+key enter
+type +
+type +
+type -
+key up
+type +
+key left
+key right
+type g
+type 35.9,14.5
+key enter
+type +
+type c
+type -
+type g
+type 35.9,14.5
+key enter
+type -
+key right
+type -
+key up
+key left 5
+key left
+type +
+type g
+type 35.9,14.5
+key enter
+type +
+key left
+key up 5
+key right
+type c
+key left 5
+key left
+key left 5
+type -
+key left 5
+type +
+type +
+key left 5
+key up
+key down
+type +
+key up 5
+type +
+type +
+type -
+type +
+key left 5
+type +
+type +
+type w
+key down
+type +
+type w
+key up 5
+type +
+type g
+type 35.9,14.5
+key enter
+type c
+type w
+type +
+key left
+type +
+key right
+type +
+key down
+type +
+type -
+type +
+type -
+key left
+type -
+type g
+type 35.9,14.5
+key enter
+key down
+type +
+type +
+type +
+type g
+type 35.9,14.5
+key enter
+type w
+type +
+type +
+key down
+type +
+type +
+type +
+key left 5
+type -
+type +
+type +
+key up 5
+type w
+type -
+key up
+type +
+key left
+key down
+type c
+type +
+type +
+type +
+key left 5
+type +
+type +
+type -
+type -
+key right
+key up
+key left
+type +
+type +
+key up 5
+type g
+type 35.9,14.5
+key enter
+type g
+type 35.9,14.5
+key enter
+type +
+key right
+key down
+key down
+type -
+type +
+type +
+type +
+type -
+key up
+key down
+type g
+type 35.9,14.5
+key enter
+key left
+type +
+type +
+type g
+type 35.9,14.5
+key enter
+key up
+type +
+type +
+type +
+key up 5
+type c
+type -
+type +
+key left 5
+type +
+type g
+type 35.9,14.5
+key enter
+key left
+key down
+key left
+type -
+type +
+type +
+key left 5
+type +
+key up 5
+key right
+type g
+type 35.9,14.5
+key enter
+type +
+type +
+type +
+type +
+type g
+type 35.9,14.5
+key enter
+key up
+type +
+type -
+type +
+type -
+key up 5
+type +
+type +
+type w
+type -
+type +
+type +
+key up 5
+key right
+key up
+key right
+type -
+key right
+key left 5
+type c
+key left 5
+type -
+key left
+key right
+key left
+key down
+key right
+key left 5
+type -
+key up
+type +
+type +
+type w
+type w
+key left 5
+type g
+type 35.9,14.5
+key enter
+type -
+type -
+key up
+type +
+key right
+key up 5
+type -
+type c
+type g
+type 35.9,14.5
+key enter
+type +
+key left 5
+type c
+type g
+type 35.9,14.5
+key enter
+type +
+type -
+type +
+key left 5
+type +
+key right
+type c
+key up 5
+type g
+type 35.9,14.5
+key enter
+type w
+key right
+key left 5
+type w
+key left 5
+key up 5
+type +
+key down
+key down
+type +
+key left
+type w
+type -
+type -
+type g
+type 35.9,14.5
+key enter
+key left 5
+key down
+key left 5
+key up
+type +
+type +
+type +
+key right
+key right
+type +
+type +
+type g
+type 35.9,14.5
+key enter
+type +
+key left
+type -
+key up 5
+type w
+type -
+type +
+type w
+type c
+type +
+type +
+type +
+type g
+type 35.9,14.5
+key enter
+key left 5
+type c
+type -
+type w
+key right
+type -
+type +
+type -
+type g
+type 35.9,14.5
+key enter
+type -
+type w
+type +
+key up 5
+key up
+key down
+type g
+type 35.9,14.5
+key enter
+key left 5
+type +
+type +
+type -
+type -
+type -
+type c
+type +
+key left 5
+key up
+type +
+type +
+key right
+type +
+type +
+type -
+type +
+type +
+type -
+type c
+key up 5
+type +
+type w
+key left
+type -
+key left
+type g
+type 35.9,14.5
+key enter
+type -
+type +
+type g
+type 35.9,14.5
+key enter
+type -
+type +
+type +
+type w
+key down
+type -
+type +
+type w
+type -
+type +
+type +
+type +
+type +
+key right
+type +
+type -
+key up
+type +
+type -
+key down
+key up
+type c
+key down
+key up 5
+type -
+type w
+type g
+type 35.9,14.5
+key enter
+key left 5
+key left
+key right
+type -
+key left 5
+key right
+type +
+key left 5
+type -
+key left 5
+type +
+key down
+type +
+key left 5
+type +
+type w
+key up
+key left 5
+type w
+type -
+type g
+type 35.9,14.5
+key enter
+type -
+type c
+type +
+type +
+type c
+key up 5
+key up
+type c
+key left 5
+type +
+type +
+key up
+key up
+type -
+key up 5
+type w
+key up 5
+type +
+type w
+type +
+key up 5
+type -
+type w
+type +
+key up
+key up
+key left
+type g
+type 35.9,14.5
+key enter
+key down
+key up
+type -
+type +
+key right
+type +
+key down
+type +
+type w
+type +
+type g
+type 35.9,14.5
+key enter
+key left
+type c
+type w
+type +
+key left 5
+type -
+type +
+type -
+type -
+key left
+type +
+end

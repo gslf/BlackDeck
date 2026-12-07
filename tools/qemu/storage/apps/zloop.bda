@@ -1,0 +1,6 @@
+# desc: endless loop, no name
+print("looping forever...")
+n = 0
+while 1
+ n += 1
+end

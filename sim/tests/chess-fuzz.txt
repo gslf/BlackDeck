@@ -1,0 +1,15315 @@
+wait 200
+type chess
+key enter
+wait 200
+type m
+key down 4
+key enter
+key up 5
+key enter
+type h4h3
+key ok
+type d7
+type a5a4b
+type a4a3
+type h4h7
+type a5a4r
+chord m
+key down 0
+key enter
+key left 2
+type b7b8
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+type g7f6
+type f2f1
+type c4a5
+type f8c5
+key down 4
+type g7e8
+type e5f7
+type b1c3
+chord m
+key down 1
+key enter
+type f5f4
+type f6d8
+type c7e6
+type hbh
+key down 2
+key right 4
+type b8c6
+type g5f4
+key ok
+type c4b5
+type e4d2
+key up 3
+type a3a4
+type h3g2b
+type f7f6n
+type e2e3b
+type c6c5n
+type g7f6b
+type nabc
+type g6h7
+wait 150
+touch 297 117
+type a5a7
+type b5b6r
+type e5e6
+key left 4
+type g7g5
+key ok
+type c3b4
+type b5d4
+type f8e7
+type h6g8
+key bksp
+key ok
+type n42
+type aue57
+type d3f4
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+type b4a2
+key bksp
+type h7h6q
+key down 4
+key enter
+type c8d7
+type g6h5
+type b4a3
+key ok
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+type f2h3
+type h1g1
+key ok
+type f7f5b
+wait 150
+touch 265 215
+type 8nzc
+key right 3
+key ok
+type qr12x
+type e3h3
+type g2g5
+type d1d2
+wait 150
+touch 278 205
+chord m
+key down 0
+key enter
+type h7h8
+type d1h5
+type f2e1
+type e7d8
+type e3e4r
+type e4e7
+key ok
+type d8d7
+type d3b2
+wait 150
+touch 177 231
+type d4b5
+type b2b3r
+type g1e2
+type b6b8
+chord m
+key down 1
+key enter
+key ok
+type h2h4
+key bksp
+wait 150
+touch 48 148
+type b2c2
+type f8e7
+type e1g1
+type f1e2
+wait 150
+touch 309 42
+type b7d8
+type e5c6
+key down 4
+type f8e7
+key right 2
+key up 3
+type f4f3q
+wait 150
+touch 153 86
+type d8d7
+type d2e3
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+type h7h8
+type g3g4q
+type h2h2
+type g3h4
+type h4h3r
+type f5e6
+type 2xz2a
+type a5b4
+key ok
+type b4a3
+key left 2
+type h7h8n
+type b4d5
+type f6f7b
+type f3f2
+key down 4
+type e5c7
+key down 3
+key down 2
+type a1b3
+type b8c6
+type b7b5n
+key bksp 5
+type m
+key down 5
+key enter
+key down 3
+key enter
+type f1c4
+key ok
+key ok
+key ok
+key enter
+type c6d4
+type 32rf6
+type d73cr
+type h5h7
+type b5c4q
+key enter
+type b6c5
+type h5h4
+type g8f6
+type c6d4
+type f3e5
+type f3e5
+type h6g5b
+type e3f2
+type d1h5
+type b1b1
+type u
+type f8g8
+type c8b8
+type g6h8
+key ok
+key ok
+type 4zad6
+wait 150
+touch 74 62
+key right 2
+type e1c1
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+type c7d5
+type f2e1
+type d5d4
+type c5c1
+type e8f8
+wait 150
+touch 175 169
+type d7f8
+type g2g1q
+key up 2
+key ok
+wait 150
+touch 230 203
+type f8e7
+type d1d2
+type a3c5
+key up 2
+key enter
+key ok
+type h8g8
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type d2e1
+type c5d5
+type e3f2
+key up 4
+type u
+type d5f7
+type c5c1
+type f7h7
+type gg5
+key left 3
+wait 150
+touch 288 120
+key left 4
+key ok
+type c3b1
+type b4d5
+type g6h5b
+type c5c4r
+type bz3h
+type qa13g
+type g4g7
+type b7b5b
+wait 150
+touch 280 59
+type d4f6
+wait 150
+touch 101 198
+type g6g5q
+type c4e6
+type c6a8
+type e6c5
+key left 2
+type h1h2
+type e7c8
+type c4b3
+type g4g5b
+type f7f8n
+key right 4
+type f6e4
+wait 150
+touch 289 194
+type h2h1r
+type f5f4
+type g4g3q
+key ok
+type g1f2
+key down 3
+type cx
+type d7f8
+type c5c6r
+type e2e4r
+key ok
+type a5b7
+type c8e6
+type d4d3
+key ok
+type h1h1
+type gruhg
+wait 150
+touch 25 166
+type e7f5
+type g2h1
+type e1c1
+type e6d5b
+type d5e3
+type 7
+key bksp 5
+type m
+key down 5
+key enter
+key down 4
+key enter
+type e5d4
+key ok
+type d3d4
+key up 2
+key down 1
+type 5a8bf
+type f8h8
+type c2a4
+type d5c6
+type e1d1
+type c6d4
+type h5h7
+type c1c1
+type h2h1
+key enter
+type h2h1r
+type e1g1
+key up 2
+type c8c8
+key up 1
+type b7e7
+type b1c3
+type h21dr
+key ok
+type e6c8
+type a4a3b
+wait 150
+touch 90 118
+key enter
+type g6e5
+type h4h5
+type c8e6
+type h4h4
+type e3e4b
+type g3h2
+type f2e4
+chord m
+key down 3
+key enter
+type f5f8
+type 5bh
+type c3c4r
+type e4e5
+key bksp
+type f1e2
+type e8c8
+type a1a1
+type e7d6b
+key up 3
+type g2h3
+type e8c8
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type c7c5
+type f7g5
+type e7d6q
+wait 150
+touch 207 69
+type c8e6
+key left 1
+type f3e5
+type h7f8
+type d2d1
+type b5a7
+key ok
+type c5c4
+type f1c4
+type e7e5b
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+type f5e5
+type d3d2
+key enter
+type f7f6
+type d4c4
+type c7d6
+key ok
+key right 1
+type a6a7
+type e5d5
+key left 2
+type g3e5
+key left 2
+type e8g8
+type 8
+type e5d4
+type c1e1
+key up 1
+type f1e2
+type h2h3n
+type f1c4
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+key left 2
+type h7f8
+type c5c1
+type c8e6
+type c2d4
+key bksp
+type f
+type d5d4r
+type d5d6
+type d5d4n
+type b2b3
+type b8c8
+key ok
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+type h7h8n
+key up 4
+type a1c3
+type d1d2
+type uu7
+type f6f5n
+type c3c2q
+type f2f3b
+type d2d4b
+type h4g5
+type e2b2
+type f1g1
+key right 1
+type g2e3
+key ok
+type d1d2
+type a8b7
+type a7a5q
+chord m
+key down 2
+key enter
+type b1c3
+key enter
+key right 1
+type b2b5
+type c3c2b
+key ok
+type g3f4
+type e8g8
+type d8d7
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+key enter
+type f7e5r
+type c8e6
+type f4h4
+type 5a3z
+type d4f3
+key down 4
+type e4e3q
+type f5e4
+type e7e8q
+type f7d6
+type b6a5n
+type 85
+type c1e3
+type 632
+type e1b1
+type f7f8r
+type b7b6
+type g1f3
+key left 1
+type 8c
+type c8e6
+type bha56
+key ok
+key up 1
+chord m
+key down 3
+key enter
+key down 2
+type b2c4
+type h2g1
+type f7f6r
+type b5b8
+type d2d3q
+type g8h8
+chord m
+key down 3
+key enter
+type c7b6
+key bksp 5
+type m
+key down 6
+key enter
+key down 1
+key enter
+type g1e1
+type c5c8
+type e8c8
+wait 150
+touch 278 164
+key up 4
+type e3f2r
+type b7b3
+type d6c8
+type c3d5
+type e8c8
+key ok
+type f1e2
+key ok
+key up 3
+type a6a5
+type f6g5q
+type f3e4
+type a2a1
+type g6g5q
+type g2g1
+type e1d2
+type f1d3
+wait 150
+touch 108 148
+type g6d6
+type f
+key right 2
+type b8c6
+type b6a6
+key ok
+key right 3
+key up 2
+type b8c6
+type g4f5n
+key right 4
+type b3d5
+type c5c4b
+key right 4
+type g6f8
+key down 3
+type e1c1
+wait 150
+touch 130 96
+type b5c4r
+type b4a3n
+type h2h4q
+key ok
+type d3d2
+type c6c5q
+type e2c1
+type e6e5
+type a3a4r
+type b3e3
+key left 3
+type d8e7
+key left 2
+wait 150
+touch 258 69
+type g8f6
+wait 150
+touch 56 147
+wait 150
+touch 36 77
+wait 150
+touch 52 238
+type f7f8n
+type a6
+type g3f5
+type e1g1
+key ok
+type c8e6
+type c5c6
+type c7d8
+type c2c5
+type b5b4
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+type a6a8
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key ok
+type g7g8
+type f8f4
+type d3c1
+type f8c5
+type e1g1
+type f7f5
+type d2d3
+type f1e2
+chord m
+key down 3
+key enter
+key down 3
+chord m
+key down 1
+key enter
+type b7a8r
+type c3b5
+type f6g4
+wait 150
+touch 72 205
+key up 2
+type h6g6
+key left 2
+wait 150
+touch 36 47
+key up 1
+type b5b6b
+type b2b1
+type e3e2
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+type f8g7
+type h7h6b
+type c4b5
+type f6e4
+type af3a
+type e6d7
+type f3h5
+type e1c1
+type c8c8
+type f4h4
+type f2f3
+type g1d1
+type h3h4r
+type a4a5q
+key down 4
+key left 2
+wait 150
+touch 258 26
+type h8h6
+type d4e3
+key enter
+key left 3
+key enter
+type b1c3
+wait 150
+touch 11 131
+type ubx5
+wait 150
+touch 33 170
+type e6e5b
+key left 2
+key up 4
+key ok
+key up 3
+wait 150
+touch 251 57
+type f8c5
+type b3b6
+type g1f3
+type 3
+type a5a6r
+key left 1
+type b1a2
+key ok
+type e4g6
+type g8f6
+type g4f3
+wait 150
+touch 242 234
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+type g1g4
+type a7a5q
+key left 3
+key up 1
+type c8e6
+type a7a6n
+type h4h5
+key enter
+key right 1
+type a8b8
+type g4g3
+key ok
+chord m
+key down 2
+key enter
+wait 150
+touch 61 85
+type g2h1
+key left 4
+type h7h7
+type e7e6r
+type 7x5xq
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type d4d3n
+type e7e8b
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+key up 4
+type f6e4
+type d7f8
+type d5d4n
+key left 3
+type g7g6b
+type e6e8
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+wait 150
+touch 253 169
+type c2a4
+type f3e5
+type g7g6b
+key left 2
+type f4f3q
+type c3d5
+key ok
+type b3a2q
+type a6a5b
+key left 3
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+key enter
+key bksp
+type f4h4
+type f8e7
+type c5b6q
+key enter
+type h7g6n
+type f1h3
+type b2a1
+type e1b1
+type h5f4
+type g1f3
+type e3e4b
+type c5c4
+type d7e8
+type h4g3q
+type c3d5
+key right 3
+type d8h4
+key right 1
+type b2a1
+type d1d2
+type e7e6
+type g2g1b
+chord m
+key down 3
+key enter
+type c2d1
+key down 4
+type f3e5
+wait 150
+touch 314 4
+type b4b3
+type c5b3
+key enter
+key up 3
+type d1f1
+key bksp
+key enter
+type a7b6r
+key bksp
+type h1f1
+type d7d6n
+type b3b2n
+type a1a1
+type b1c3
+type d8d7
+type c2c3n
+type d2d3
+type f8e7
+type a6a8
+type a7b5
+type f2f1
+type h2h4b
+type g4g5b
+type e5e6q
+wait 150
+touch 216 227
+key right 3
+type c7b7
+wait 150
+touch 55 232
+type 222
+type c7d7
+key up 1
+key left 3
+chord m
+key down 3
+key enter
+type e158n
+type g5f3
+type e8b8
+key ok
+type d8d7
+key enter
+type b1c3
+type 8qu
+type c8e6
+type c6d4
+type e8g8
+type c4d2
+type a7a8n
+type a6a7
+wait 150
+touch 71 117
+type x1r
+type a1a2
+type c7c5
+type b6a6
+type 6ru
+type e8e7
+type ga78
+key ok
+type a3a3
+type b8a8
+type h7e7
+type b1c3
+key up 2
+type d3e2
+type 45g
+key up 2
+type c6b7
+type a2a3
+type a6a5
+key ok
+type f8e7
+type g3h2
+type b1c3
+key enter
+type d3g3
+type d6a6
+type h2f3
+type d5e4q
+type d4d3
+key right 4
+type f2f1
+type c6d4
+type a3a4
+wait 150
+touch 154 151
+type c4b3b
+type b2a2
+key down 3
+wait 150
+touch 142 78
+key up 2
+type 8ga
+type a4a5q
+type f5g3
+type c6c2
+type b3a2
+type f6g5n
+type f7f5r
+key ok
+type b3d4
+key bksp
+type c6c5b
+type a8d8
+type b6b7
+type xf63q
+type 7b1b
+type r
+type h2h4n
+type c8e8
+type c2d3
+wait 150
+touch 46 61
+type g8h8
+type d1d2
+key left 2
+type a2a1
+type 4a
+type b2b4n
+key ok
+type f7e8n
+key ok
+type g8f6
+key left 1
+type b8c6
+key left 1
+wait 150
+touch 307 87
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+key bksp
+type h5h4
+type d2c1
+key ok
+type e5f4
+type c1e3
+type a3a4r
+wait 150
+touch 275 74
+type d1h5
+type e1f3
+type b7b8
+key up 3
+type a7a8
+type b6c7
+key right 2
+type rnqq
+key ok
+key ok
+type h3h4
+type c8a8
+key left 4
+type g2f1r
+key up 1
+type f8c5
+type b8c6
+type c6d7
+type f1c4
+type d4e3
+wait 150
+touch 246 155
+key left 3
+type cg
+chord m
+key down 0
+key enter
+type h
+type e5f4
+key left 3
+key down 2
+type d2f3
+wait 150
+touch 209 217
+type nxc
+key ok
+type h5h6n
+type d8h4
+type g8f6
+type f8c5
+type e8g8
+type a3a2
+type c3d5
+type a8a8
+type h2h3b
+type 44bau
+key ok
+type b1c3
+key down 4
+wait 150
+touch 203 181
+type b1c3
+chord m
+key down 3
+key enter
+type b3b2
+type a6a8
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type a5b4q
+type f2e1
+type c3c2q
+type b8a8
+type d1d2
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+type a2a4r
+type e1c1
+wait 150
+touch 183 22
+type b3a2
+key up 2
+type h8h8
+type a3b2n
+type f8e7
+type e6d8
+key left 2
+type b2b1
+type g5g6
+type c7c5r
+type e4h4
+type f6e4
+type c4d4
+key down 2
+type b4e4
+type b3b2
+key up 3
+key bksp
+type d2c2
+type h6h7
+type g1f3
+type c1e3
+wait 150
+touch 248 57
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+key enter
+type f2f3
+wait 150
+touch 236 225
+key down 2
+type g1f3
+type f6e4
+key ok
+type e3f5
+type e8f6
+type h3g4
+key enter
+type h5h4
+type e1g1
+key bksp
+type b6c5
+chord m
+key down 3
+key enter
+type b5b4
+wait 150
+touch 62 145
+type x7
+key down 1
+type c2b4
+type e1f3
+type f3e5
+type d5c4r
+type a7a8n
+type c4c7
+type e4e5
+key down 3
+type e1e1
+key up 2
+type c5c4q
+key ok
+key enter
+type f2g3
+type g3f2
+type d1d2
+key ok
+type d5d6
+wait 150
+touch 150 5
+type h3f5
+type e7e6
+type h3h2
+type e2g4
+wait 150
+touch 153 157
+type e5d5
+key right 2
+type h6h5r
+type f3e2r
+chord m
+key down 3
+key enter
+type e2b2
+type h5h4b
+type fae
+type d5c7
+type arg7
+type f6g5
+type a7b7
+type f1f1
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type f8c5
+type d5e6b
+type hb
+key bksp 5
+type m
+key down 6
+key enter
+key down 5
+key enter
+type g3g4b
+type g7f6
+type d3c1
+type a5b7
+key right 1
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+key right 3
+type b1a1
+type c8e6
+key right 4
+type h5h4b
+type c6c8
+type a4a3
+type d3d4
+type a2a4
+type e4e3
+type h4g3
+key down 1
+key up 2
+type e3e4n
+wait 150
+touch 231 66
+key right 4
+type f8e7
+type g4f4
+type c1e3
+key left 4
+type c6d4
+type b8a8
+type h2g2
+type g4h2
+key down 3
+type h7h6r
+type d2c3b
+type d7d8r
+type g8h8
+type b2a1b
+type c7a8
+type e1f1
+type g8f6
+type g8d8
+type d5c4
+type f5g7
+key ok
+type b5c7
+type c2
+type b7a6
+type c8c8
+key right 4
+wait 150
+touch 35 145
+type b6a6
+type h4g2
+key ok
+type r11n8
+type g3g4r
+type c6a6
+type d4c3
+key down 1
+key down 3
+type e8c8
+type g6h5q
+key right 2
+key ok
+key ok
+wait 150
+touch 211 43
+type f5f4
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+key up 4
+key up 1
+type c7e8
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+type d8h4
+type b3c2n
+key up 1
+type 2hf6
+type a2a1n
+type c8e7
+type f5g7
+key up 4
+type c2d1
+wait 150
+touch 134 111
+type h2h1
+wait 150
+touch 233 113
+chord m
+key down 0
+key enter
+type h6h5
+type d1h5
+type a5b4b
+chord m
+key down 0
+key enter
+type g7e8
+type 7ux
+type e8g8
+type d4d3r
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type g7h6
+type d8d7
+key down 1
+type a8a7
+type d1h5
+type g3f4
+key bksp 5
+type m
+key down 2
+key enter
+key down 4
+key enter
+type h2h4
+wait 150
+touch 30 170
+type h3f4
+type z2c2
+key up 1
+type a4a3
+chord m
+key down 0
+key enter
+type 6dxu
+key left 1
+key right 2
+type d1h5
+key bksp 5
+type m
+key down 0
+key enter
+key down 5
+key enter
+type e3d5
+type e4f3b
+type g6h7b
+type h2h1
+type f8c5
+chord m
+key down 3
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+wait 150
+touch 147 141
+type b5c4
+type c3d5
+type e1g1
+type h8h8
+type c6c5b
+chord m
+key down 2
+key enter
+type e1g1
+wait 150
+touch 258 188
+type f6g8
+type c2a2
+type qr83
+type b7c7
+type e7e8
+type e3e4b
+type b2c4
+type b3b2
+type g7g6
+key up 4
+key up 1
+type d4e5
+type a8a8
+type h4h5
+type f2f4n
+type e2e3b
+type e7e6r
+type c3d5
+type h3h3
+type a4a3
+type e4e3
+key left 2
+type b1c3
+type e1c1
+type g7f6
+type e8g8
+type h6g7r
+chord m
+key down 3
+key enter
+type f3g1
+type g3h4r
+type f8g8
+key right 3
+wait 150
+touch 153 60
+type d6d2
+type f6e4
+key right 4
+type f2h2
+type e7e8
+key ok
+key ok
+chord m
+key down 0
+key enter
+type h3f2
+type b1b1
+type h3h4
+key up 3
+key left 3
+type e4e3
+type e1g1
+type f2h2
+type a
+key left 2
+type b3e3
+type f3e5
+type b6a8
+key ok
+type f3e5
+type b3b2
+type c3a2
+type d7d8
+type e4e7
+type b5b4b
+type h5h4r
+type e8g8
+key left 1
+type g6g7
+type g8g8
+type b8c6
+type d8h4
+type d3d2
+key up 2
+type g2f1
+type g6h8
+type d7e7
+type b5c4
+type c6b6
+type a7d7
+type c2c1
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+key bksp
+type x
+type h2h5
+wait 150
+touch 1 100
+type f3f2r
+type 8eb1
+key left 1
+type g6f5
+type e3d3
+key enter
+type h8h8
+type f4e6
+chord m
+key down 1
+key enter
+key down 2
+type f8e8
+type c1e3
+key left 1
+key enter
+type h4g3q
+key up 4
+type f2d1
+key ok
+type c3d5
+type a2b2
+type f8e7
+type h6h6
+type e1f1
+type 4b
+type c4b3r
+type d4b5
+type e5c7
+type f2g2
+type e1d3
+type f7f8n
+type e8g8
+key up 1
+key up 4
+wait 150
+touch 285 182
+type f7f8
+type d6d5
+key ok
+chord m
+key down 1
+key enter
+key down 1
+type b8a8
+type d2e4
+type d1b1
+type g4h3
+key left 1
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+key right 1
+type c8e6
+type g1f3
+type b7b6n
+type c3c2n
+type g3f2b
+type f3g5
+wait 150
+touch 125 48
+type c3a3
+type d8d4
+wait 150
+touch 61 109
+key right 1
+type b8c6
+type a1a1
+key up 3
+type h8h8
+type d2d4
+type b7b5b
+type b8a8
+type d1h5
+type g4h3
+type g5h4
+key down 2
+type f1f2
+type h5f4
+key ok
+type g8f6
+type h3h4
+type h7h8
+type abg8r
+type f3d4
+type f8e7
+type a4a5b
+type h1g1
+type d6c8
+type g5h4
+type d8d7
+type g6h5
+key right 3
+type g4g3r
+wait 150
+touch 131 122
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type b5c6n
+type c5d4
+type c7d8
+type a1a3
+type hzexb
+type b4b3b
+type f3e5
+key ok
+type h4h5
+type h8h8
+key bksp 5
+type m
+key down 2
+key enter
+key down 2
+key enter
+type c6d5
+type e1c1
+type dzz
+type d7d8
+key ok
+chord m
+key down 2
+key enter
+type d8h4
+key right 2
+type b1c3
+type b8a8
+type g5f4
+wait 150
+touch 88 53
+type 2rbbe
+type h2h1r
+type h7h8b
+type h5h3
+type f8g8
+key enter
+type h5h8
+wait 150
+touch 217 140
+type e6d4
+type e2h2
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type a8a8
+type h6h5b
+type b3b4
+key ok
+type d8f8
+type e5e6
+chord m
+key down 1
+key enter
+type c1a3
+wait 150
+touch 111 140
+type h8h8
+key left 1
+type c7d8
+type f7f8r
+key ok
+key bksp
+type h8h8
+type g8f6
+type b5c5
+key ok
+key left 1
+type d1f1
+key left 3
+type f2f1b
+type h7f8
+type b5c7
+type c3c2n
+type f1e2
+key enter
+type a4a2
+key bksp
+type g3f2n
+type d2e1
+type d2d1r
+key bksp
+type f7f5r
+type b3a4
+type e3b3
+key left 2
+type e1g1
+type g5g1
+type g7g8
+type d7d8r
+type b1a1
+type f2f3n
+type e8f8
+type g5f3
+type e6d5
+key right 2
+chord m
+key down 0
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type g7g8
+key up 3
+type g7f5n
+type f5g3
+key ok
+key up 2
+wait 150
+touch 82 45
+type g4g7
+type e8g8
+type f7f8
+type e8g8
+type g1f3
+key enter
+type f1c1
+type 1
+type a1a1
+key up 3
+wait 150
+touch 84 62
+type e1g1
+key ok
+type f5g4
+type g5f5
+type f2e3
+type d1d2
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type d7b8
+key ok
+type d1h5
+type e4e5
+type d7e6
+type 8bf
+key enter
+wait 150
+touch 281 192
+key ok
+type f2g1
+wait 150
+touch 10 172
+type a4a5q
+type d5d8
+type b3c1
+type e1g1
+key bksp
+type c5c6n
+type e5e8
+key down 4
+key bksp 5
+type m
+key down 6
+key enter
+key down 5
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type f8e7
+type c4c5
+type c1
+type d8d7
+type e1g1
+type eh
+key right 2
+key up 4
+type f6f7b
+type b8a8
+key up 2
+type e6e5b
+type c5c4n
+wait 150
+touch 50 94
+type a6a6
+type c1c4
+key up 2
+type b2c4
+key ok
+type b
+type e4c5
+type e4d2
+key enter
+type f6d7
+type d8d7
+key down 3
+key right 2
+chord m
+key down 3
+key enter
+type e8h8
+chord m
+key down 2
+key enter
+type a7a6
+type c3d5
+type f46
+type g3e4
+type d7d5b
+type e5d7
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type d5d6
+key down 1
+type e1g1
+type f4f3r
+type g6e5
+type e5f5
+type d1h5
+type e8g8
+key down 3
+type b4b3n
+key ok
+type f2f4b
+type e3f2
+type b5c7
+key bksp
+type c6d5
+type f
+key left 1
+type a6b5
+type c3c4q
+key enter
+key down 2
+type b7b8r
+key ok
+type d2e4
+type d8h4
+key down 4
+type 7nf
+type c4b6
+key ok
+key enter
+type f4d6
+type f7d6
+type g5h5
+type d8d7
+type c7c8
+key down 3
+key bksp
+type d2c3
+wait 150
+touch 307 116
+type c5d3
+type e8g8
+type d8d7
+key left 1
+type h3h2
+type f1e2
+key up 3
+type b8c6
+key left 1
+chord m
+key down 1
+key enter
+type b8c6
+type g6f4
+key right 4
+type e1c1
+key ok
+type h2h3q
+type e2e1r
+type f4g3q
+type c7e6
+type b3a3
+key ok
+type h7h8
+type g8f6
+type c6d4
+key right 1
+type f4f7
+wait 150
+touch 256 158
+type d6c4
+type f3e4q
+type e7e6
+type a2b4
+type b6a8
+type h4h7
+type e4f3n
+type f5e3
+type b2b3
+type a3b2n
+type b5e5
+type d3c4b
+type b6b5r
+type f8f7
+type a3a1
+type h4g2
+type eq5
+key bksp 5
+type m
+key down 6
+key enter
+key down 0
+key enter
+type 1g55a
+type d7c6
+type a7a6
+key ok
+key ok
+key down 1
+type g3h2b
+key enter
+type a8a8
+type 7
+type g6f7
+key down 1
+type g5g8
+type d1f2
+type e4e5
+type h8h8
+type c5c4
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+type a3a2n
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type d8h4
+type h3f4
+key down 4
+type a4c6
+type f3
+type g3g2r
+type d1d2
+chord m
+key down 0
+key enter
+type b1c3
+type g1h1
+type 1
+type a5b6b
+type d3d4q
+type c3d5
+type h2h3b
+type g3g2n
+key down 2
+type a2a3r
+type f8e7
+type d1g1
+key up 2
+type c6d4
+type d6d7q
+type e6g5
+key left 1
+type d3c5
+key ok
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz0.bmp
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type f7f3
+type f8c5
+type d4e3r
+type c5a7
+type b1d3
+type f5h7
+type b7b3
+key bksp
+wait 150
+touch 95 2
+type c2b1r
+key up 1
+type h8h8
+key bksp 5
+type m
+key down 1
+key enter
+key down 5
+key enter
+type b7c6
+type c6d5r
+type f8g7
+type b8c6
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+type b7d8
+type fr7
+type e3e2n
+key ok
+type d2a2
+wait 150
+touch 41 158
+type a5b3
+chord m
+key down 0
+key enter
+type qf6n
+type d8d7
+type h3g4r
+type e7e5q
+type h2h3
+type e8g8
+type f1e2
+key enter
+type b8d8
+type b4e4
+key enter
+key left 3
+type a4a5
+type d1d2
+type d4c3
+type h1f3
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type e7e8b
+type g1f3
+type e3c5
+type a7b5
+key up 2
+type e4e5
+key ok
+wait 150
+touch 271 221
+type f7g6
+key left 3
+type d7e6n
+key down 1
+type a4a5n
+key up 2
+type d2e3
+key down 4
+type f4f3q
+key right 1
+type e
+type d4e2
+type d7d6
+wait 150
+touch 144 99
+chord m
+key down 3
+key enter
+key ok
+type c8e6
+type a6b5q
+key down 1
+key left 1
+type b6d8
+wait 150
+touch 241 196
+type c7d6
+type b8a8
+type h5h4
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+key left 3
+type b4b3
+type c3d5
+type a7a6
+type e8g8
+type e5c6
+type f7e7
+type f58
+type e2f4n
+type f3e5
+type e4e7
+type g7g8
+type e6d6
+type d6e5q
+type e5d4b
+type e1f1
+key ok
+key down 3
+type d5d4b
+type f4e5n
+type d7d3
+type d3f4
+type g5e4
+type c6d7
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type g6f4
+wait 150
+touch 99 192
+type e8c8
+type e8d7
+type c7d6q
+key left 2
+key enter
+type d4e6
+type g7g6q
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+key enter
+key down 2
+chord m
+key down 1
+key enter
+type g1h2
+key down 1
+key ok
+type c7c5
+wait 150
+touch 60 204
+type c7b5
+type a3a4
+type h7h7
+key ok
+type e8c8
+key left 2
+type f5g5
+key left 2
+type h6g6
+type c3c4
+key enter
+key left 1
+key up 3
+type e3d4
+key ok
+type f6f5
+type 4n1
+type f2g4
+type f8c5
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+key ok
+type f1c4
+type f3g3
+type b3c4n
+key right 2
+key right 2
+type c3b2
+key left 4
+type f7f3
+type f4d5
+type gf
+type g7g5q
+type c8f8
+type a8a6
+key down 3
+type a8a7
+type e1g1
+key right 2
+type d2c3q
+type f1e2
+type g2f3
+type g3g2
+wait 150
+touch 9 226
+type xg66z
+type h5g4
+key ok
+wait 150
+touch 24 87
+type g8f6
+type x1
+type h
+chord m
+key down 0
+key enter
+wait 150
+touch 197 151
+type g6g5r
+type c4f4
+key ok
+key right 3
+type c2e3
+type 8d4g
+key left 2
+type g3h5
+wait 150
+touch 12 13
+key ok
+key right 2
+type d2b1
+type e
+type a5a6
+type f1c4
+type e4e5
+type c7c6
+type d1d2
+type 186
+type a4a5
+key down 3
+type c4b3b
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type f3e5
+type b6b5q
+key down 1
+key up 3
+type c3b4r
+type b5b6b
+type g7e8
+key right 3
+type f3e5
+type a5c6
+type f3e5
+key down 2
+type e6f4
+type a1b1
+type gx
+type d6f8
+type h3e3
+key right 3
+type a4b5n
+type e8g8
+key down 3
+type e1c1
+type a3a4
+type f3e4
+wait 150
+touch 285 116
+type cx88d
+type h5h6n
+key left 2
+type h3h4
+type b6b7q
+type a7a8
+type g8f6
+type hh
+wait 150
+touch 175 127
+type c6d4
+type h2h1
+type c1e3
+type c7b5
+type e8c8
+key enter
+type d6c5
+type c2c3n
+type b4b3r
+type c8e6
+type d4d5n
+wait 150
+touch 188 216
+type b6a4
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type c1e3
+type c6d4
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type d8d7
+type b6b7
+type g6g8
+type b8c6
+key ok
+type a6a2
+key right 4
+type f8e6
+type f3e5
+type e3h3
+type b6a7
+wait 150
+touch 199 194
+key up 3
+wait 150
+touch 112 109
+key enter
+type e3d2q
+type a5a4
+type e3g4
+type d1h5
+type g4g5q
+type c2c4
+type h8h8
+key down 1
+type x
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type e3e1
+type f3f2
+wait 150
+touch 110 202
+type 7u65h
+type h4h1
+type e3e4
+type h1h1
+type a6d6
+type b2c1b
+type d3e3
+type f2f4r
+type a5b4
+type b8e8
+type b6c5b
+type b5b4q
+key down 4
+type b7b6
+type d6d8
+type 3x
+wait 150
+touch 262 30
+key down 2
+type e1g1
+type f8d7
+type a4c3
+type g5h7
+type a5a3
+wait 150
+touch 214 130
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type c2c3
+type g4f5
+type f7e7
+type f7f5b
+key up 1
+type d4f5
+key right 1
+key enter
+type c8d7
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type f6e4
+type d6d5
+type g5g6b
+type c4d3q
+type h8h7
+type h6g5q
+key up 2
+type b4a5
+type d4a4
+type c8e6
+key ok
+key up 3
+type e4b4
+type g4f6
+key down 1
+type g5h7
+type f3e2
+type a2a3
+wait 150
+touch 100 158
+type e4f5
+type c2c4
+key ok
+type e6b6
+key ok
+type d7e8r
+type g5e6
+type rxb
+type d1d2
+chord m
+key down 0
+key enter
+type g2g3
+type c5c6
+type c1b1
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+key up 4
+type d4d5b
+key bksp
+key up 1
+wait 150
+touch 84 191
+type e1e2
+type d7d6r
+type d6c5
+type b
+key enter
+type f5d6
+type c3d5
+type g5h5
+type g7g6b
+type g5f4
+key ok
+key ok
+key up 4
+type c1e3
+type b7b6b
+type a5b6
+key ok
+type f6h6
+key down 2
+key enter
+key down 4
+key right 3
+type g2e3
+type c1d1
+type f8c5
+type d6e7
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+key enter
+type 3x7
+key left 2
+wait 150
+touch 32 133
+chord m
+key down 2
+key enter
+type h7g6
+key enter
+key up 2
+type d7c8b
+type c2b1
+type d1h5
+type h2h4
+wait 150
+touch 211 93
+type d3f4
+type d2e1
+type b1c3
+type d7c7
+type d1d2
+type e2e3q
+key right 4
+key left 3
+key ok
+type ncg
+type 7zb
+type d4b6
+type b6d8
+type a3a4b
+key down 1
+type c1e3
+type g7h6r
+key up 4
+key bksp
+key up 2
+type h1h1
+type f3c3
+key right 4
+type an7
+type f1c4
+type e3e2n
+type c5d7
+key ok
+type e3d1
+key up 3
+type d1h5
+type b7c6
+type a7b5b
+chord m
+key down 0
+key enter
+type f6e4
+type h7g5
+type c6d4
+key bksp
+key enter
+type g1g4
+type f7e6r
+key up 3
+type b5b4
+wait 150
+touch 34 1
+type z3fux
+type h4h5
+type h7h8
+type g8h7
+key up 4
+key left 1
+type e2e1
+type c1e3
+key bksp 5
+type m
+key down 6
+key enter
+key down 3
+key enter
+type g8f6
+type e1g1
+type e5e4
+type e8d6
+type e2d1
+key ok
+type g2g1q
+type f7f6r
+wait 150
+touch 195 48
+key down 1
+type h5h4b
+wait 150
+touch 316 25
+key right 3
+type e7e8r
+type b4c3
+type 6g
+type e8c8
+type g4e5
+key left 4
+type c6e7
+type d2c1
+type b1c3
+key bksp 5
+type m
+key down 6
+key enter
+key down 0
+key enter
+type e8c8
+type g1f3
+type e2b2
+key ok
+type d3e2b
+key right 2
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+type d8h4
+type c8e6
+type b3b2n
+type a7a5q
+type b5b4b
+type d8a8
+type e1g1
+type b8c6
+type f3f6
+type h3h4
+type b8c8
+type b3a5
+key left 3
+type g3g2
+type e1g1
+type d3d2r
+type g8g4
+type c3b2b
+type e8d8
+type c8e6
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type d5c7
+wait 150
+touch 123 192
+chord m
+key down 0
+key enter
+type g2g1
+type b1c3
+type e1c1
+type f6e4
+chord m
+key down 1
+key enter
+type e8f8
+type f4g3
+type a7b8
+type f6g6
+type a3b5
+wait 150
+touch 45 15
+type e8c8
+type a6a5
+type a4b2
+type e8g8
+key enter
+type h8h8
+type a4a2
+key ok
+key up 3
+key ok
+type g6g7q
+type a4a5
+wait 150
+touch 71 103
+type e4d5
+type c5e4
+type h1g1
+type f5f6r
+type c6a5
+type f1e2
+type h2h1
+type b6b7
+type g6f8
+type f8f8
+type c6c5
+type a1a2
+type d1h5
+type c3d5
+type b3a4
+key bksp
+key ok
+type f7e8
+wait 150
+touch 210 77
+type c6e8
+type f1e2
+type a8d8
+type e8g8
+key right 3
+type b1c3
+type g1f3
+type d5b6
+type d5c6
+type e3d4q
+type a2a1
+type f8c5
+type h5g4
+wait 150
+touch 241 148
+type c6d4
+type r
+key enter
+chord m
+key down 2
+key enter
+type b5b6
+type f8f8
+key up 2
+key ok
+type f2f1
+key ok
+key enter
+key bksp
+key ok
+key bksp
+type f3d2
+type c7c5r
+type e1f1
+type e2f4r
+type d8h4
+key left 2
+type b2a1
+key enter
+type c8e6
+type g3g6
+type c6a6
+type h2g4b
+type b1c3
+type b1a1
+type br
+key bksp
+type b6b5
+type f4c4
+key bksp
+key enter
+type a8a4
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+wait 150
+touch 261 100
+key ok
+type c6c7r
+type e7d6
+type qz
+type c1b1
+key ok
+type e1g1
+type b6c8
+type h2h4
+chord m
+key down 3
+key enter
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type b1c3
+type c5c4b
+key bksp 5
+type m
+key down 2
+key enter
+key down 3
+key enter
+type g4g5
+type d2d4
+type d8e8
+type b3b2r
+type g8h7
+type e6g8
+wait 150
+touch 147 46
+type c5e4
+type g8f6
+key enter
+type c5a4
+type b5a3
+type n7
+type e1c1
+type g3an3
+key up 4
+key ok
+type e2c3
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type e5d4
+type c4a6
+type b4b5q
+type c2c1
+type f2e3q
+wait 150
+touch 254 6
+type g6h5
+type d8c7
+type g5h6
+type f8c5
+type c4c5q
+wait 150
+touch 95 225
+type h1h2
+type c7d8
+key bksp
+type f6e4
+type b8c8
+type h6f8
+type h2g1
+type a5a6
+type b2d1
+type b4a4
+key up 1
+type c2d4q
+key right 3
+type z
+type f6e4
+type c7a8
+wait 150
+touch 98 88
+type ebcq
+type g2g1b
+type d4f6
+type a2b4n
+type h2h3
+chord m
+key down 2
+key enter
+type g5f6
+key up 2
+type g7g5r
+type 3x4x
+type f3d4
+key up 3
+wait 150
+touch 186 34
+wait 150
+touch 231 36
+type h1e1
+type d2f4
+type d4d5q
+key ok
+type d5d6
+type a4a3
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type b1c3
+type h8g6
+type h7f6
+wait 150
+touch 140 181
+key left 2
+type a1a2
+type f2g3
+wait 150
+touch 189 63
+type g4g3
+type b8c6
+type b5b4
+key ok
+type e5e4r
+type f1e2
+wait 150
+touch 305 235
+key right 2
+type b7a8
+type f2f4
+type d1d2
+type b3a1
+type c4e5
+type f6g5r
+key left 3
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+chord m
+key down 0
+key enter
+wait 150
+touch 117 66
+type h7g7
+type e3f1
+type d7d6
+type e7d8
+key bksp 5
+type m
+key down 5
+key enter
+key down 5
+key enter
+type b5e5
+key ok
+type d3a3
+key enter
+type e1c1
+key right 2
+type a3a2
+wait 150
+touch 136 141
+type c8e6
+type d1d2
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+type b3a4
+key up 2
+chord m
+key down 0
+key enter
+type f8e7
+type e2en
+type f8c5
+key ok
+key right 1
+type c1e3
+type c1d2
+type c3d5
+type a2b1
+type g5g6
+key up 1
+type g7g8
+type g3f1
+type e8g8
+type f5e6
+type g4g5r
+key left 2
+type a3c4
+type h5e5
+key enter
+type b8a7
+wait 150
+touch 189 235
+key right 2
+key up 1
+key up 2
+key bksp 5
+type m
+key down 0
+key enter
+key down 2
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type h8h8
+key bksp 5
+type m
+key down 0
+key enter
+key down 2
+key enter
+type 4
+type f8c5
+type 7
+type h6h7
+key down 4
+type d5d6
+type e7c8
+type 6x
+type 7n6qb
+key up 4
+type h4h5
+type g4g3q
+wait 150
+touch 305 57
+type b3b1
+type a4a3b
+type aaxg7
+key ok
+type c1f1
+type h7h5n
+type g5g6n
+type e7c8
+key left 2
+type g1f3
+type f2h4
+type g4g5
+key up 4
+type d8b7
+type b3a2
+type d4c4
+type f4f5
+type c6c5n
+type h4g2
+key enter
+wait 150
+touch 228 174
+key right 3
+key bksp
+type g4f5
+key up 4
+type e4e5r
+type h4h5n
+type f8c5
+key up 4
+key left 1
+type c3a5
+type c7a8
+type g8g8
+wait 150
+touch 152 132
+type g7h8
+key enter
+key ok
+key ok
+wait 150
+touch 41 147
+type f6f8
+wait 150
+touch 44 149
+type f6h7
+type e2d4
+type a6b7b
+type c7e8
+type d8e8
+wait 150
+touch 45 110
+type e3e4
+key enter
+type f5d6
+type f3h2
+key ok
+type f6e4
+type f3f4n
+type a5a6
+type b5b4
+key ok
+wait 150
+touch 264 224
+type a6d6
+type b7a7
+key up 4
+type f7g6n
+type h7h5r
+type e8c8
+type g1f3
+type d1c1
+type h2h3
+type b7b5q
+type d3d2b
+key enter
+type c3c4
+key enter
+type g8f8
+type n
+type e8g8
+type a6c5
+type c1e3
+type c4e5
+key ok
+type c2d4
+type d1f2
+type c8b8
+type e7e3
+key down 2
+wait 150
+touch 283 36
+key left 4
+type c1e3
+type b7b8
+wait 150
+touch 299 40
+type g3g2b
+key left 1
+type e3e4q
+type e6e5
+type d2d4r
+chord m
+key down 1
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+key ok
+key bksp 5
+type m
+key down 2
+key enter
+key down 4
+key enter
+type h5h6
+type ub
+type c8a8
+key right 3
+key right 3
+type f3d5
+wait 150
+touch 265 195
+type a4
+type c1e3
+wait 150
+touch 288 136
+type d8h4
+key ok
+type e7d7
+type b8c6
+key left 2
+type b4b3
+key enter
+type c6c7
+key up 2
+key up 3
+type c2b4r
+type a4c6
+type d6d7
+type g1f3
+chord m
+key down 2
+key enter
+key left 4
+wait 150
+touch 267 206
+key right 4
+type f1e2
+type f8f7
+type b6b7n
+type h1f1
+type f4h4
+wait 150
+touch 22 210
+type 331
+type a5a3
+type c7d8
+type h5h5
+key left 2
+type e1c1
+key ok
+wait 150
+touch 293 100
+type f1e1
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type a3a2
+type f4h6
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type a2a1
+type a8c8
+key bksp
+type a2a1
+key left 1
+type f1e2
+type b7a5
+type bq8
+type a7a8
+type f2f1
+type a4a5
+key bksp 5
+type m
+key down 6
+key enter
+key down 0
+key enter
+type c7b6
+type g5d5
+type d7d5
+type e1c1
+type bu6e
+type a8a7
+type b1c1
+wait 150
+touch 308 116
+type h1h1
+key left 1
+type b6b5n
+type g2g1
+type c6d4
+type f8c5
+type h5h6
+type b7b8b
+key down 3
+type a4a6
+type b77q
+type a5a3
+type d6b5
+key left 4
+type h5h4
+type h8h6
+wait 150
+touch 99 37
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+key enter
+type d3c2
+type e2g1
+type g2f1
+type z3gx
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+key right 2
+key ok
+type d8d7
+key up 2
+type a2a3
+wait 150
+touch 76 175
+type c3d5
+wait 150
+touch 167 209
+wait 150
+touch 96 204
+type f6e4
+key enter
+key ok
+key left 2
+key right 1
+key bksp 5
+type m
+key down 1
+key enter
+key down 4
+key enter
+key left 1
+type b3b4r
+type b8a8
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type f4h6
+key bksp
+type rh
+key left 1
+type d6d5
+key bksp 5
+type m
+key down 5
+key enter
+key down 5
+key enter
+type a6a8
+type g3e5
+type f2h1
+type e8g8
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+type f6e4
+type b4b5
+key ok
+key up 1
+key ok
+wait 150
+touch 309 149
+type g5g8
+wait 150
+touch 46 116
+key bksp 5
+type m
+key down 6
+key enter
+key down 3
+key enter
+type g2g5
+type a4a5n
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type f3e3
+key enter
+key left 3
+type f6f8
+type b2a1
+type c4d4
+type a6a5
+type b7a7
+type b8c6
+type a7b6r
+type f3e5
+type d8e6
+type h6e6
+type a4a3
+wait 150
+touch 309 151
+key left 4
+key bksp
+type r1
+type d6e6
+type c7f7
+type f4h3
+type h8h4
+key right 2
+key ok
+type r2b53
+type c8a8
+type d8c8
+key up 3
+key down 4
+type 664
+type 2
+wait 150
+touch 148 239
+key right 4
+type g6f7
+key up 3
+type d4f6
+type f1c4
+type d5d4
+key down 2
+key right 3
+key ok
+type f2e4
+key enter
+type b5a4
+type c6f6
+type e2f1
+wait 150
+touch 235 148
+type c8e6
+type h3h2n
+key right 2
+type h3g2
+type g3g2r
+type g2f2
+key down 4
+type f7g8
+type czd
+key ok
+type b2b1
+wait 150
+touch 4 239
+type c6d5
+type h2h1
+type h8h4
+type f1e2
+key enter
+type c6d6
+type df
+type e4h4
+type c4d5r
+key ok
+type c7b6
+key left 1
+type a1a2
+key ok
+type g7h5
+key ok
+type g1h2
+type b
+type b8a8
+type c6e7
+key down 2
+key enter
+type d2c3b
+type e1g1
+type d7b6
+type h3e3
+key up 4
+key left 3
+type a7a8
+type c2d1
+type f5e7
+type d7d8
+chord m
+key down 0
+key enter
+key enter
+type b1c3
+chord m
+key down 0
+key enter
+key down 3
+key bksp 5
+type m
+key down 6
+key enter
+key down 0
+key enter
+type d6d5
+key left 3
+type d8d7
+type c6d4
+type c8e6
+type a3a2
+type b4a3r
+key down 3
+key bksp
+type d4d5q
+key down 4
+type e7e8
+type b6a6
+type b7a8
+type d4a4
+type a8c7
+type g2h4
+type h7h8
+type d1h5
+key up 1
+type a3a2q
+type f5f4
+type c6d4
+type c6c5
+type b1c3
+key up 2
+type e5c4
+key ok
+type 6a
+key bksp
+type c1e3
+type c5c4n
+type c2c4b
+wait 150
+touch 282 26
+key right 4
+type g8f6
+type 7
+key ok
+type d1d2
+type e7e5b
+type e8g8
+type 61bb
+type e6c8
+type f4e2
+key bksp
+key right 3
+type a7d7
+type f5f6q
+type d8d7
+type e4e5r
+wait 150
+touch 116 129
+wait 150
+touch 179 64
+type h2h4b
+type q3bd
+type f5f4q
+type d8h4
+key bksp 5
+type m
+key down 5
+key enter
+key down 3
+key enter
+wait 150
+touch 174 10
+type b4a6
+type a6a5b
+type 4dzrb
+type e1g1
+key enter
+type b2c1r
+type d5f4
+type f4f5
+type b8c6
+key ok
+type h7h6n
+key up 3
+type h6h5n
+type c1e3
+key ok
+type d2e3
+key ok
+type d6d5
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+type x2z
+type h8h8
+type 82
+type h8g8
+type c6a8
+type e8g8
+type e4b4
+type d7e8n
+type a7a7
+chord m
+key down 2
+key enter
+type b4c2
+type b2c1
+key left 1
+type h4h3b
+type f8g8
+type b6b5b
+type a4a7
+type f4f5
+wait 150
+touch 314 105
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+type a6
+wait 150
+touch 217 173
+type f5f6q
+type d2d3
+type c6d4
+type e8f7
+type f6e4
+type e2d4
+wait 150
+touch 25 210
+wait 150
+touch 95 154
+key up 2
+type g6e5
+type d5c4
+type b1c1
+key bksp 5
+type m
+key down 2
+key enter
+key down 3
+key enter
+type b8a8
+key down 2
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type b7b5n
+type c3d5
+type e1g3
+type g8h6
+wait 150
+touch 272 184
+type f6e5
+type c8e6
+type f1e2
+chord m
+key down 1
+key enter
+type d4c4
+type e1d3
+type d8f8
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type b3c4
+key right 3
+key ok
+key ok
+type f8e7
+type b2b1b
+type f7f6b
+type a2a3q
+type f8h8
+type f6g6
+type f8e7
+key bksp
+type c7e6
+type g
+type h7h8r
+key ok
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+key bksp
+key ok
+type b2b1
+type d5e3
+type e8c8
+key left 3
+type d4d1
+type d
+key up 1
+type d8d7
+type d2e2
+type gra
+type g1f3
+type g7g5
+type g6g5
+type h8f7
+type b5c5
+type b7c8
+key up 2
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+key right 2
+key bksp 5
+type m
+key down 5
+key enter
+key down 3
+key enter
+type e1g1
+type e1g1
+type g2g4n
+key right 3
+type e2d1
+key down 2
+chord m
+key down 2
+key enter
+type h4h2
+type f8e7
+type f2h3
+type h2f3
+chord m
+key down 1
+key enter
+type c6c7n
+key right 3
+wait 150
+touch 191 51
+type f4e5b
+key enter
+type e6e5
+type f4g5q
+key ok
+type g5g4
+wait 150
+touch 319 33
+key bksp
+type f8c5
+type d8d7
+type c5c6
+type b6e6
+wait 150
+touch 196 123
+type d8b8
+type e1d1
+type f2f5
+key right 2
+type c3d5
+type a6c5
+type e3g4
+type c5d4
+key ok
+key right 2
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+wait 150
+touch 189 215
+wait 150
+touch 279 117
+type h3h2
+type b1d1
+type e7g6
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+type a4a4
+type f2f4b
+type c7a6
+type g6h8
+key ok
+key bksp
+type e3d3
+type g4f4
+type 5z
+type 1u2b
+type c4c3q
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type h6f7
+type u7
+key up 1
+type h5h4n
+type a5a4r
+type g6g5
+key up 3
+key right 4
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+type a6a7
+type c4d4
+type e6g5
+type b5b6
+chord m
+key down 1
+key enter
+type c2c1
+type d2d4
+type f2g1b
+type g5h7
+type g1g1
+type f2f4b
+type a6a7q
+type h
+key ok
+key ok
+type cd
+key up 4
+type f7f6n
+key ok
+type 8ne3
+type e7d8r
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+chord m
+key down 2
+key enter
+wait 150
+touch 308 135
+type d7d8
+type f8e6
+key ok
+key down 2
+type a3c4
+type c8e6
+type g2g4
+type h1g1
+type b4c6
+type e3e4b
+type b1a1
+type d
+type a4a3
+type g8f6
+type g8f6
+type f8e7
+type 7f
+type e6e5b
+type g4h6
+type f7f8
+type b2b1
+type a5a6
+type dq
+wait 150
+touch 269 171
+type e1g1
+key right 4
+type h5h6
+type a4b3b
+type f2f1n
+type e2e3r
+type e4e5
+type e7d7
+type gb
+key up 4
+type e4d3n
+type 3
+type f8c5
+type b8c6
+type d5a5
+type c3c2b
+type c7d8
+type f6g7
+type b2b4n
+type 6
+type a3a2
+type f2g3b
+type h8h8
+type c5c6q
+type d1h5
+type g8f6
+type h3zx
+type b3b2
+type e4e3b
+type f3f4b
+key ok
+key up 2
+type h4h3q
+type e4g3
+type g1f3
+wait 150
+touch 78 14
+key ok
+type b7b8b
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type b2b4b
+key down 3
+type a7a6
+chord m
+key down 2
+key enter
+type g1h2
+type d1h5
+chord m
+key down 1
+key enter
+type c7b8
+type d3c5
+type e7d6
+type c4c7
+type a4a5b
+type h3h2r
+key down 4
+type c4c3r
+key ok
+key down 2
+type b7c5
+type e5d7
+type f1h1
+key ok
+type f7g5
+type b6b7
+wait 150
+touch 159 228
+wait 150
+touch 242 114
+type f2f3
+type f6d5
+type g5g6b
+type c5a7
+type h4h3
+type c1e3
+key ok
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+key ok
+key down 3
+type c6c5
+type d5d4
+type c3d5
+type g1f3
+wait 150
+touch 215 69
+type b6grb
+wait 150
+touch 104 46
+key down 4
+type d1h5
+type d2b4
+type f8g8
+type e7e5r
+type d3d4
+type a6a7n
+key ok
+type f3e5
+type c3d4
+type h3g3
+type c5c4n
+type a7a7
+type b3a5
+key down 1
+wait 150
+touch 277 162
+key bksp
+type a1a1
+wait 150
+touch 109 102
+type a2a3b
+type a7a6r
+type g4g3n
+key ok
+wait 150
+touch 225 30
+key ok
+key ok
+key up 4
+type a7a8r
+type qrg
+type e1c1
+chord m
+key down 3
+key enter
+type 42rn6
+key ok
+type c8e6
+type b1d3
+type b7b6
+type c5c4
+key ok
+type g7f7
+key right 1
+type c4b5n
+type f8e7
+type c6d5
+type f1e2
+type h2h1q
+type d1d2
+type g6g5n
+wait 150
+touch 197 42
+type c8d8
+type f8e7
+type d7e5q
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz1.bmp
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type d2c2
+key ok
+type f4f1
+key right 4
+type b6d7
+type d1d2
+type e1d3
+type g1f3
+type e8c8
+type f7e6b
+key right 3
+type d4e4
+type g2g4
+type f4d5
+key enter
+type e4f3
+key enter
+type h7h6
+key ok
+key bksp
+type f2f1
+type d6c4
+key enter
+key right 2
+type f1e2
+type ne
+type c3c2
+wait 150
+touch 269 43
+type c3d5
+type a5a5
+type g3g6
+type a7a8b
+key bksp
+type a5a4
+type d6d7b
+type c5b4b
+type b8b4
+key left 4
+key right 2
+type a2d2
+type g8f6
+type c8b8
+type d8h4
+type f5g4
+wait 150
+touch 292 148
+key right 4
+type g4h3
+type e2d1r
+type d7c5
+key right 2
+type e8c8
+wait 150
+touch 22 25
+type d2e1
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+key left 3
+key right 1
+type b1a3
+type d2d3n
+type 555
+key right 2
+type a5a7
+type b8c8
+key right 2
+wait 150
+touch 105 172
+key ok
+key right 1
+type b8a7
+wait 150
+touch 93 16
+type e4e5n
+type c3c4
+key bksp 5
+type m
+key down 1
+key enter
+key down 4
+key enter
+type c4c5
+type c1e3
+type g1f3
+type h6h5r
+type 4
+type h2h4
+key enter
+wait 150
+touch 206 83
+key down 2
+type e8c8
+type ux
+type c6d4
+type e3d2
+key left 1
+key up 1
+type f1e2
+key ok
+type b5b4
+type g8f8
+type 81cgg
+type c6e8
+type e4e3n
+key right 1
+type c7d5
+type 2e
+type c3d5
+type n
+type g5g4b
+key down 3
+key up 4
+type a7a6
+wait 150
+touch 102 94
+type d5b6
+wait 150
+touch 155 156
+type f3g3
+type h6h7
+key up 4
+key bksp
+key ok
+key enter
+type bax
+key down 3
+type a5a5
+type c4c7
+type g1f3
+type c1e3
+type f3f6
+wait 150
+touch 186 30
+wait 150
+touch 319 60
+type 8h
+type c7c6
+key up 1
+key ok
+key enter
+key left 3
+type g1g1
+type f5f6
+type f4f3
+type d8f7
+chord m
+key down 1
+key enter
+type f5b
+type f8e7
+type g4g1
+type e5e6
+key down 2
+type e7d6n
+type b2b4n
+type e8g8
+type a2c1
+chord m
+key down 1
+key enter
+key down 4
+type g7f5
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+key ok
+type a
+chord m
+key down 0
+key enter
+type e7f8n
+type f6c6
+type a3a4b
+type f4f5b
+type a2a3b
+type he7dh
+key enter
+type c7b5n
+type h7h6
+key bksp
+type c4e5
+type e1g1
+chord m
+key down 0
+key enter
+type d8d7
+type ex7dg
+type f6g5r
+wait 150
+touch 129 125
+type a7b6
+key down 4
+type g7g8
+type b4a3q
+type g2f4
+type d2e4b
+type a5a6n
+type b7a6
+type c7d5
+type d8h4
+type f1c4
+key enter
+type h3g1
+type c2c1
+type c7e8
+key down 1
+type e1c1
+type g5h7
+key up 1
+type g5f4
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+type g6g2
+type a3a2
+key enter
+key left 3
+type d1h5
+type f8e7
+chord m
+key down 2
+key enter
+type c6d4
+key right 3
+key enter
+key left 2
+type c6c7q
+type a4a4
+type b3e3
+type e2e3q
+key bksp
+type d5d1
+type c5e4
+type d8d7
+type f4f5
+type c3b3
+type h5h6n
+type b7b5r
+type h2h3r
+key down 4
+type g3g4
+type g2h1b
+type 1a
+type c3c4
+type d2d4b
+type 6ff
+type f3h4
+type e1g1
+type f4d3
+key left 4
+type h2g3
+type h2h1
+key enter
+chord m
+key down 3
+key enter
+key bksp
+wait 150
+touch 248 27
+type h4g5r
+key bksp
+type f6f7
+chord m
+key down 0
+key enter
+type a2a4
+type h7h6
+key right 1
+type c6d4
+type g2h3
+type e6d6
+type 5
+type g7h8
+type a6b7
+type cr1zx
+type b5b6n
+type f3f2
+type b2b1
+key down 2
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+type f8e7
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+key up 1
+type c2b3
+type c1b1
+type b5b6
+type f6e4
+wait 150
+touch 105 102
+key ok
+type c8a8
+type a4b2
+type g5f5
+type b2c1
+type d5d4
+key down 2
+type x4fu
+type e1d1
+key left 2
+type d5d4
+type a5c7
+type b7b6r
+key down 2
+type e1d3
+type f1e2
+type b7a8
+type e8b8
+type f7e6q
+chord m
+key down 2
+key enter
+key down 3
+type c3d5
+type g7g6n
+type a6a5
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+wait 150
+touch 286 183
+type d6d5n
+key up 2
+type c5a4
+type e4e7
+type d3b2
+type b5a3
+chord m
+key down 1
+key enter
+type h8h4
+type b3b4q
+key ok
+key up 4
+key right 2
+type e3d1
+type e3e4b
+wait 150
+touch 104 55
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type c5c4b
+key ok
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type c7d6
+type a2a1
+key enter
+type d7d5b
+type f5c5
+key ok
+type h7h7
+key up 4
+type f8g6
+type e7e8
+type h8h8
+key bksp
+type b6d8
+wait 150
+touch 126 6
+key enter
+type c6c7
+key down 2
+key ok
+type a3a4r
+key right 3
+key ok
+type c4d5
+key down 3
+type b6c7n
+type c4c3n
+key ok
+type b8a8
+type g5g6n
+wait 150
+touch 211 44
+type a5a1
+type g8h6
+key ok
+type 744f
+type g6h5
+key right 4
+type f2d1
+type b2d4
+type b5b4n
+type c3d5
+type f6g8
+type c1e3
+type e4e5
+type auu
+type c2c5
+type d7d8
+key ok
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key down 1
+key left 1
+wait 150
+touch 285 141
+type a6b5
+type h3h4r
+key down 3
+type e2f1
+type e5f7
+type c3f3
+type f4f1
+type g5h6
+type e8c8
+type c1b2
+key enter
+chord m
+key down 2
+key enter
+type e7e8
+type b4c5
+type d6e8
+type f3f4
+type a6a6
+key bksp
+type f8g7
+type f5e4
+type e6c7
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+key left 2
+type 31rgh
+type g5f7
+key ok
+type c3c4q
+type h7g8b
+key up 4
+type b8c8
+type c1a3
+type e3c4
+type e1g1
+key right 3
+type c2c1q
+type h3e3
+type d5c6
+type g3f2r
+type c3b4
+type a6c5
+type d8d7
+type f1c4
+type u3
+type f7f5r
+key ok
+type f8c5
+key enter
+type a7c6
+type c5c4
+key down 2
+type e3f4
+type 5xh
+type e6e2
+key down 2
+type d6d5
+key ok
+key right 3
+chord m
+key down 1
+key enter
+key ok
+type g1f3
+type 47
+type c2c4b
+wait 150
+touch 162 238
+type e4e5q
+type 57n
+type g1h2
+type g
+type f1e2
+key right 3
+type g8f6
+wait 150
+touch 216 83
+type g8f6
+key up 1
+key enter
+wait 150
+touch 161 125
+type c7b5q
+type g5h6
+type c7b8q
+type d7d3
+type e1g1
+key down 4
+type a3a5
+type h2h4
+type g3h1
+wait 150
+touch 299 181
+type a3a3
+type a3a4b
+key ok
+key ok
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+type c2e1
+key enter
+key enter
+type h4f6
+type e1g1
+type e4e5
+type b2b4q
+type g3g6
+type f8e7
+type f6f2
+type g1f3
+type e8c8
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type e8c8
+type d4g4
+key up 3
+type e2d3b
+type a5a4
+type d4e5
+type h6h2
+chord m
+key down 1
+key enter
+type f8c5
+key ok
+type a2a1
+type h7h8
+key ok
+type c6c7
+type b4c3r
+key left 1
+chord m
+key down 2
+key enter
+wait 150
+touch 95 48
+type e
+type f5f4
+key down 2
+wait 150
+touch 292 67
+type e2d3
+type e1d1
+key down 2
+key enter
+wait 150
+touch 230 47
+type b8b7
+type b8c6
+type g5g4
+type a2a1
+type d1h5
+type e8f6
+type f7g5
+type e3f1
+type h7g6
+type c3e4
+type h7e7
+key ok
+type h7h8
+key left 4
+type g7f5
+type d1c3
+type d7d5q
+type f
+type a6c8
+type b8c6
+type h4h3b
+key bksp
+type f3e5
+key up 2
+type ra
+type g7g6
+type a8b8
+type c2a1
+key bksp
+key enter
+type b5b1
+type b3b4b
+type f6e4
+type b8c6
+key bksp 5
+type m
+key down 5
+key enter
+key down 5
+key enter
+key right 2
+type c7b5
+type a4a4
+type b6a7n
+type db
+type d6d7
+type g8f6
+type f7f6b
+type g7g8
+key bksp
+type b1b1
+key right 3
+type f1e2
+key right 3
+type d2d3b
+chord m
+key down 3
+key enter
+key ok
+type a6a8
+type d3c5
+key bksp
+type g7g8
+type a4a5
+type g6f4
+type e2e3n
+wait 150
+touch 308 223
+type f6e6
+type d5d4
+type a7a8
+key right 3
+type d5e3
+key ok
+key bksp
+type d3e3
+type c2f2
+type c1e1
+type d6d7q
+type e8c8
+type 5drb
+key right 1
+type g2g1
+type e6e7n
+key ok
+key left 3
+type c5b4q
+wait 150
+touch 143 118
+type h2g3n
+key left 4
+type a8a8
+type e5b5
+type 8c8
+type d6d7r
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type b5c6n
+chord m
+key down 1
+key enter
+type f5f6
+key left 2
+type g2f3q
+key down 4
+type g7h8q
+type a6a5
+key ok
+type g4d4
+type c3b2
+key right 2
+type g3h2
+type 6f
+key down 3
+type c8e8
+type f8d8
+wait 150
+touch 190 73
+type f3e5
+type b3d4
+key ok
+type d8h4
+type e5b5
+type d4b6
+type h6f5
+type b6a8
+type d5d4
+type g3f4
+type h7h8r
+type g8f6
+wait 150
+touch 194 185
+wait 150
+touch 45 96
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type c3a5
+type b4a6
+key bksp
+type f3g4
+type e3e4
+type d6b5
+type a2a1n
+type c4b5b
+wait 150
+touch 243 175
+key down 4
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type b4zg
+key enter
+type f5g4
+key down 4
+type g3d3
+type f6g7
+type uhu
+type e5d4q
+type d2g2
+type c1a3
+type be62h
+key ok
+key bksp
+type f1c4
+type 6drq
+key up 3
+key ok
+type b3a3
+type f3e5
+key up 1
+type b4b5
+type f1g2
+type b4b3
+type bxb8
+type h6h7
+key right 2
+key down 3
+type g5h5
+key up 3
+type g5g6r
+type e4d2
+type e1c1
+type 43eb
+type 8h
+wait 150
+touch 182 90
+type h3h4n
+type c3b2r
+key ok
+wait 150
+touch 58 153
+type e5e1
+key left 4
+type e6e7r
+type c8e6
+type f6e4
+type c2f2
+type e6g8
+type c1e3
+key bksp
+type f1c4
+type f6e4
+type g4h6
+type h7g5
+type b6d5
+type h4h3
+type e1c1
+key ok
+type a4a7
+key down 2
+type d2c2
+type g6g7
+type b1c3
+type e7d6
+type f6e4
+type a8a8
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+type d2
+type d6c5
+type d5c7
+type e8g8
+type e3f4q
+type b6a5
+key enter
+key up 4
+type c7d7
+type d6e6
+type g7h7
+type d7d5
+type d1d2
+type d1h5
+key bksp 5
+type m
+key down 6
+key enter
+key down 1
+key enter
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+type f4g4
+type e8c8
+type g3g2b
+type c6d4
+type a7a8q
+type f1e1
+key ok
+type h6h5n
+key down 4
+key left 2
+type c4c3
+key bksp
+type b4e4
+key ok
+key down 1
+type c6c5
+type b8c6
+type g6g7b
+key left 3
+key ok
+type e2g1
+key enter
+key left 3
+type a5a6q
+key enter
+type e2e1n
+type e6c7
+type b2b1n
+type a1c3
+type h5f4
+type e5f6
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+key left 3
+key right 3
+key down 3
+type g6h8
+key ok
+type c3d2n
+type c3d2b
+key down 2
+key bksp
+type g3h1
+type h2h3q
+type a7a6q
+type 7a
+key up 4
+type h3h2r
+type c4f4
+type d5c6
+type a3a2
+type b2b4
+type a4c3
+type e1h1
+type e3c2
+type f7f6b
+type g6g2
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type a1b1
+type d4e3
+type c6d4
+type h6h7
+type f3e1
+type f8c5
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+type b8b8
+type e5e4b
+type a4a5
+type e1f2
+type g4h3
+key ok
+key down 4
+type b5b4b
+type d8d7
+type e1d1
+type h2h3
+wait 150
+touch 209 115
+type e4f3
+type d2d4n
+type d4e2
+type d1d2
+type f5g6
+type f1d1
+type c8a8
+type a1b3
+key ok
+type f6e4
+type a5a8
+type e6e5q
+type e5e4
+key ok
+key ok
+key down 2
+key bksp
+type c1e3
+type b5c4
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type h5h1
+type h7h6
+type c2c1
+type a3a4
+key left 3
+type h2h3
+type e5f6
+type c1d1
+key right 1
+type h6g5q
+type d3f4
+type e8e8
+key up 3
+type d8d7
+type g3g4n
+key right 1
+type a6a6
+type d5e4
+type c2c4n
+type g6h4
+key ok
+wait 150
+touch 299 199
+type g4g3r
+type c1e3
+type b3b2b
+type g6h8
+type e3f4q
+type a7a8
+type h5h4n
+key ok
+type h8g7
+wait 150
+touch 283 150
+type e8g8
+type a8a7
+wait 150
+touch 117 63
+type f2f1
+key left 3
+type d4c3
+type c6d4
+type d8d7
+type a7a6r
+key up 3
+type c4c3r
+type e1c1
+key enter
+type d8d7
+type h6h6
+key left 3
+type h5h3
+type a8c7
+type g1f3
+type f3e5
+type b6c8
+type f6e4
+key left 1
+key up 4
+type g8f6
+type c7c5n
+type h4h5n
+type c8e6
+key left 1
+type g4g5r
+type b7c8
+chord m
+key down 0
+key enter
+key left 1
+wait 150
+touch 312 116
+key right 3
+type f3e5
+type g5g4r
+chord m
+key down 3
+key enter
+type a3a1
+type a4a3
+key bksp
+type h7h6b
+type b2a2
+type d4f6
+wait 150
+touch 107 73
+wait 150
+touch 100 41
+type d1d2
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type f8e7
+key bksp
+type d8c8
+type e1g1
+key ok
+type e5d4
+type e3c5
+type e7e6n
+type f6f7
+type b1c3
+type d2d1r
+type e1g1
+key left 1
+type g4h5q
+type h2h3r
+type n255
+key ok
+key bksp
+type g1h1
+type c8e6
+type g5e7
+type cqn2
+key ok
+type a3c2
+type f3e5
+type 336
+type e3e2
+type d1e1
+type a4a5
+type d6d5
+key right 3
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type z45
+key right 3
+type g2g4b
+type b7b5n
+type f7f8q
+type g8e8
+type f5g4
+type r32
+key up 4
+key up 3
+chord m
+key down 3
+key enter
+type c3d4q
+type a5c7
+type c3d5
+type d6d7r
+wait 150
+touch 65 149
+wait 150
+touch 132 148
+type 1cub
+key up 1
+type e4d4
+key left 3
+wait 150
+touch 93 104
+wait 150
+touch 60 40
+key ok
+type e5e4r
+type e4f5b
+chord m
+key down 0
+key enter
+type c6d4
+key enter
+type b1c3
+type f6e4
+type c5c6n
+type e65c7
+key ok
+type h5h7
+type a8c8
+type f1c4
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+key up 4
+type f1e2
+key ok
+type b5e5
+type g1h3
+key left 4
+type b1a2
+type bb43
+type f3f4q
+type b7b5
+type zxfq1
+type f1e2
+key ok
+type f8e7
+type r6fc
+key bksp
+key ok
+type g8f6
+type h2g3
+type b4c4
+type b3a4
+type g4h3
+type h2h3q
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type g1f1
+type b6e6
+wait 150
+touch 225 135
+type gr
+type b8b7
+type rz
+type h1h2
+wait 150
+touch 72 147
+type h5g4
+key ok
+type ggu8
+key enter
+wait 150
+touch 295 74
+type c7b6
+key up 3
+type e5f4
+type a6b5
+key up 1
+type e8c8
+type b7a8
+type b8c6
+type f4f3
+type f5e4
+key ok
+type f7
+wait 150
+touch 222 153
+type c1e3
+type c6d4
+type f7h8
+key up 1
+type d6d5b
+key up 2
+key right 4
+type g1h3
+type d8h4
+type c3d3
+type e5d5
+type h2h1
+type b4a2
+key ok
+type b2c2
+wait 150
+touch 302 42
+type e2f2
+key left 3
+type h3g2b
+type g8f6
+type g7g8b
+type b2b3
+type d6c8
+key left 3
+type b8b4
+type a6b5
+type f3e5
+type f8e7
+key left 2
+type a4a2
+type 8gd5
+type 4d6
+key right 1
+type z
+type c8d7
+type c7c6n
+type d8h4
+type c6c7
+type d8g8
+type f1c4
+type c2c3n
+key left 2
+type b7b8q
+type d3d6
+wait 150
+touch 224 67
+key down 2
+type c7e8
+key down 1
+type de7
+type d8e8
+wait 150
+touch 115 164
+key bksp
+type e2e3
+type b1b2
+wait 150
+touch 152 51
+wait 150
+touch 111 18
+type d2d3n
+key right 3
+type h4h3
+type g6h5
+type e5e4n
+key down 3
+type b7e7
+type b5b6q
+key bksp 5
+type m
+key down 1
+key enter
+key down 5
+key enter
+key enter
+type b8c6
+key left 4
+key right 4
+type g8f6
+type g8e8
+type d3d4
+type g6g5
+type f5f6n
+type f6e4
+key ok
+type a4b6
+type a4b6
+type g
+key ok
+key left 1
+type c6d5q
+type e8g8
+key right 1
+type d8h4
+chord m
+key down 2
+key enter
+type a7a8
+wait 150
+touch 135 117
+type a8a8
+type f6f7
+type dh
+type d1d2
+key ok
+type c1b1
+type e2e1r
+key enter
+type d1e1
+key ok
+type 61
+type c5c4
+type g8f6
+type h4h5
+type f4g3n
+key down 3
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type 8hrh5
+type d1h5
+type h7g5
+type b8a8
+type e1g1
+type c1e3
+key up 1
+type b8a8
+type b6c7
+type h7h5
+type d8h4
+type c6d4
+type n6dd
+type zr4e
+type c6d4
+type g7g3
+type a7a8b
+type h4g3
+type d4e6
+type h7h3
+type c6d8
+type e4e5n
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type d3d4r
+key ok
+type b3c3
+key up 4
+type a6c7
+key right 3
+type e7e5n
+type 1dd53
+type h6h5r
+type f3e5
+type d4f6
+type z58
+type h3h1
+key right 1
+key ok
+type a1a1
+type c6a5
+type e7e5r
+type 7
+type d8d7
+type a5a6
+key up 1
+type g8f6
+type a4a3r
+type b6b7
+type c5b7
+type d2c2
+key bksp 5
+type m
+key down 5
+key enter
+key down 2
+key enter
+type 85naq
+type e7h7
+type a2a3b
+type c7a7
+type d3d6
+type 4
+type d5f7
+type ag3
+key down 3
+key ok
+key right 2
+key ok
+type e8c8
+key bksp
+wait 150
+touch 263 22
+type gb
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+type f5f6
+type d4d3
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+key ok
+type e8g8
+type h6h8
+type f3c3
+type c2d3n
+type d7b8
+key left 2
+key down 1
+type c4e3
+type h8h7
+type g8f6
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type a8b7
+key left 3
+type d6d5b
+type e8d8
+type f8d7
+type f4f3n
+type 3
+key ok
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+type b6b7n
+type e8g8
+type h2f4
+key ok
+type c1b1
+type h6h5
+type c6d8
+type h3h4
+wait 150
+touch 138 61
+type d8f8
+type g3g4q
+key down 4
+key left 2
+type a6b7b
+type a7a8
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+key down 2
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type d1c2
+key left 2
+key bksp
+type f3e5
+key enter
+type e6e5n
+type c7e6
+wait 150
+touch 196 149
+chord m
+key down 3
+key enter
+key ok
+type a2a4
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type d7c8
+type e6e5
+type e7e6
+type b5u
+type d1h5
+type b1a3
+wait 150
+touch 210 163
+key left 4
+type g2f1
+key ok
+key up 2
+type c6d4
+type f6d8
+key down 4
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type e1g1
+key left 2
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type f7e7
+type xgfd
+type g2g1
+wait 150
+touch 292 213
+type d4e6
+type c5c4
+type c2c1
+type f1e2
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type d1d2
+type f8e7
+type zx6xa
+key ok
+type g7g6
+key bksp
+type c2e3
+type c1a1
+wait 150
+touch 122 97
+key up 2
+type c5c4
+type e8g8
+chord m
+key down 0
+key enter
+key left 4
+type f2g1
+type b8e8
+type f7d8
+type f8e7
+type d8f8
+type e2e1
+key ok
+key ok
+type b6b7
+type c7c8
+type f1e2
+type f6e4
+type c2b4
+type f2e2
+type e4d5
+type e8g8
+type e8b8
+type d2d1
+type h7h8n
+key right 3
+type b4b7
+chord m
+key down 2
+key enter
+type c1e3
+type b8
+wait 150
+touch 184 146
+type d1d2
+type c6d5
+type f1c4
+type f1c4
+type d3c5
+key down 1
+key down 2
+type b7a7
+type b7b8
+key up 2
+key ok
+chord m
+key down 1
+key enter
+type d4f5
+type f1e2
+key enter
+key up 3
+type f8c5
+key left 4
+type a3b2
+type a7b7
+type g7h5
+type f5f6n
+wait 150
+touch 308 37
+type d3e4b
+type d7d6
+type g5h5
+key bksp
+type f5g4
+type b8b4
+key up 3
+type a2c1
+type c8b7
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type d8d7
+key up 2
+type b5d4
+type h7h6
+key left 3
+type e1n
+type b6a8
+type h7h5q
+type c3e2
+chord m
+key down 2
+key enter
+type a3b4
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type h7h8
+type h5h6
+type e
+key down 3
+type d1d2
+type c4d3n
+wait 150
+touch 211 197
+key left 3
+key ok
+type 1d
+type e8f6
+type h2g2
+type d7d5r
+type b8b8
+type e2e4n
+type g3h4
+type h3h4n
+type b8c7
+type c4b5b
+wait 150
+touch 241 188
+key enter
+key right 4
+type h3h4q
+key enter
+type b1c3
+type d6c7
+type d8d4
+type g5g4n
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type e1c1
+key left 4
+key down 4
+type d4c3
+type a4a3n
+type d4d5n
+type qx5ze
+type f5f6
+type c2d2
+wait 150
+touch 13 49
+type d1h5
+wait 150
+touch 295 203
+type g5f5
+type f6f7
+key enter
+key ok
+type a1a1
+key up 1
+type a4a3
+type c4a3
+key enter
+type f1h1
+key right 1
+type e3d3
+key up 1
+key ok
+wait 150
+touch 206 89
+type e6d4
+key right 3
+type h6g4
+wait 150
+touch 230 191
+type f8e7
+type r44e4
+key left 4
+type f1c4
+key down 1
+key right 1
+key bksp
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+type b8c6
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+type g1f1
+type e8f8
+type b6d5
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type d2d3q
+type d6e7
+type h5g6
+type b1c3
+type c8e6
+type c2c1
+key ok
+type b3a5
+chord m
+key down 1
+key enter
+type b8a8
+key down 2
+type e7d5
+wait 150
+touch 262 95
+type b7b8
+key ok
+type c2b4
+type h7h6q
+type e7e8
+type d3f4
+type a3a4b
+wait 150
+touch 15 101
+type h7h5
+type h2g1r
+type e7e3
+type 5bfaz
+type e2c4
+wait 150
+touch 47 204
+type f5d4
+type h5f7
+key ok
+key enter
+type f1c4
+type f8h7
+key right 3
+type c3d5
+type e4b4
+type g8f6
+type e5f5
+type e7e6
+type f4d6
+key down 3
+type g2h1
+type g8f6
+type e1c1
+type g1h1
+type crx71
+type d3f5
+type h7h6
+type e7f5
+type g3g6
+key ok
+type c1b2
+type a2a2
+type d6d7
+type b1c3
+type e3h3
+wait 150
+touch 147 1
+key bksp 5
+type m
+key down 0
+key enter
+key down 5
+key enter
+key enter
+wait 150
+touch 277 116
+type f3g3
+type f3f2n
+type b3uff
+type e3f4
+type g6g8
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type f1g1
+type d1d2
+type d8g8
+chord m
+key down 2
+key enter
+type b
+type d1d2
+key ok
+type c7c5
+type c4d3
+wait 150
+touch 5 202
+type 4xd1
+type b
+type c1e3
+type c1d2
+key ok
+type f8d8
+type f7g5
+type f8e7
+type h5h7
+type x
+key ok
+type hc
+key up 1
+type d8d7
+type b6a6
+key enter
+type a2a1
+key down 1
+type c2c4
+type d2e3
+type d1d2
+type c4c7
+type e3c2
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz2.bmp
+key left 1
+key up 1
+type d3d1
+type e7d5
+key ok
+wait 150
+touch 110 112
+type e1g1
+type b8d7
+type a
+type b4b3
+type c5a5
+key down 2
+type g8f8
+key right 3
+type f5f4q
+chord m
+key down 0
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type f7f8b
+type g4g5
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+key left 3
+type a5a7
+type d7b6
+key up 2
+key ok
+type f7c7
+type b8c6
+type c1e3
+type e6c7
+type a4d4
+key up 1
+type f2f1
+type b1
+key ok
+type h1f1
+type c2c3
+type f1f2
+key left 2
+type f4f5q
+chord m
+key down 3
+key enter
+type e5d4
+type f2f4r
+type d3d2r
+key ok
+key ok
+key left 3
+type gb764
+type e7f8
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type f2f1n
+type f3e5
+type e1c1
+wait 150
+touch 165 193
+type a6a8
+type g8f6
+type d8d7
+type f3e5
+type f1c4
+key down 1
+type g8f6
+type a2a5
+key left 4
+type e4
+type qc2
+chord m
+key down 2
+key enter
+type e8c8
+type nn
+key left 3
+type c2c1
+type h1h1
+key left 1
+type f7f6
+wait 150
+touch 303 13
+type g8f6
+type h7h7
+key enter
+type c3d5
+type e4e5q
+type c1e3
+type f1c4
+type b1c1
+key right 3
+type d6d5q
+type f4e5
+key down 4
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type b8c6
+key ok
+type f7d8
+type b2b1r
+type bgzdg
+type h1h1
+type a2a4r
+wait 150
+touch 35 122
+type f7d8
+chord m
+key down 1
+key enter
+type c6b6
+type 684hq
+type b1d2
+type e7e8
+type b5a7
+type h7h5n
+type 15n
+wait 150
+touch 197 168
+type c3d5
+wait 150
+touch 153 108
+type h4g5n
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type d1d2
+type c6a6
+type e6e7
+type e2e1
+chord m
+key down 1
+key enter
+type b6c5n
+type b2b1
+type d3c5
+type c5d5
+type b6a6
+type e1g1
+type h7h8q
+type b7c7
+type h1h1
+type f2f1
+type d3a3
+key left 2
+type d2d1
+key down 1
+type b4d6
+type b3b2n
+type g4f3r
+type eb43n
+type b8c6
+key right 4
+type c3d1
+type a3b2
+type f1c4
+key down 4
+type c6d4
+type a8d8
+type g5f6
+type b4b5r
+type e5d4
+key enter
+type g8f6
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type c8a8
+type g8f7
+type c
+type b7b6
+type c6d4
+type a1a1
+type a7a8
+key left 1
+type e5e4r
+type g8d8
+type c1e3
+type f1h1
+type dze
+type g3d3
+type c2e1
+type h6h5
+key right 3
+type c7d6
+type g5g4
+type e4f4
+type g1e3
+type b3a2
+type 5x7h
+type b4b5
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type d3d2
+type e5e4
+type h4h5
+type g6g7r
+key up 4
+key left 3
+key down 1
+type xqhng
+key down 2
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+wait 150
+touch 30 196
+type g3h1
+type e4d3n
+type a6a7q
+key enter
+type f8c5
+type h4h3
+key right 4
+type n4
+key down 4
+wait 150
+touch 117 174
+key up 3
+type b7c5
+type e2d2
+key bksp
+type e5f5
+type b7d6
+key bksp
+key left 1
+key ok
+key up 3
+type d3d2b
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type c6c5q
+type a7a7
+type d3b5
+type h2h3
+wait 150
+touch 182 48
+type g7h5b
+key right 1
+key ok
+type c8e6
+type d2e4q
+type f7f5q
+key down 4
+type d3d2r
+key right 2
+type b7c8
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+key enter
+type c8a8
+type a3a6
+key bksp
+type f4g5n
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+type h5g4
+type g3g2
+type g4h6
+key up 3
+key ok
+type d1d4
+type n6b
+wait 150
+touch 275 87
+type f6e4
+key ok
+type f6e4
+key ok
+wait 150
+touch 57 210
+type f1c4
+type d5e7
+type f5e4n
+key up 1
+key enter
+key right 3
+key enter
+key right 2
+type c2b4
+type c5b4
+type g2h1n
+type f1e2
+type e7e6b
+key up 2
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type a7a8r
+type c6d7
+key ok
+key ok
+type b5b1
+key ok
+key enter
+key ok
+type h7h8q
+type a2d2
+type c4c5b
+key down 3
+type qq75
+type f7g8
+type 8c2zr
+key ok
+wait 150
+touch 7 29
+type b5a4
+key bksp
+type c3d5
+key up 2
+type d3b5
+type z5
+type g1h1
+type z
+key ok
+type g8f6
+wait 150
+touch 100 228
+type b5b4r
+key right 1
+type a5a6
+type e3c4
+wait 150
+touch 47 213
+key ok
+type g1f3
+type f8g6
+key left 4
+type f4e4
+type e6f7
+type h2h3
+type g5f6
+type c2a4
+type g2g4q
+type g3g4
+type e8c8
+key enter
+type h5h8
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type h4h3q
+type d2d1
+type gq7e1
+key ok
+key bksp 5
+type m
+key down 0
+key enter
+key down 5
+key enter
+key right 4
+type g7d7
+type h3f2
+type h2h1n
+type e8g8
+type b4c4
+type f1e1
+key enter
+type h7h8n
+type f8e7
+type e3e1
+wait 150
+touch 36 109
+type z
+wait 150
+touch 7 86
+type d3e2
+type d5d4
+key right 1
+type h6h7
+type g2h3
+type c8e6
+type b8c6
+type f3e5
+type e2f4
+type b3c5
+type c1a2
+type c6e8
+key up 2
+chord m
+key down 1
+key enter
+type h4h3q
+type e1e1
+key enter
+type h5
+type c3d5
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+key up 2
+type 5
+type c7b6n
+key enter
+type e3e2q
+type g8h8
+type b6b7n
+type h1h3
+wait 150
+touch 92 160
+type e7d6b
+type b7b5b
+key bksp
+type a6a5
+type e1c1
+type c6d4
+type 5
+key bksp
+type f2g1
+type g8h7
+type f7f5r
+type d1c3
+type b7b5b
+key up 2
+key up 2
+type x5afu
+type d4e2
+type d1d2
+type b3c3
+type a6a7n
+type d4e5
+type f6f5b
+key ok
+type x
+type g7f8q
+key right 1
+type c5d7
+type d5f6
+key right 1
+key ok
+key right 1
+wait 150
+touch 209 227
+type h6h8
+type q1b
+type d4c3
+type g3f4
+type c8e7
+type d6e8
+type g2g3b
+key right 1
+wait 150
+touch 209 234
+key down 1
+type f6e4
+type r8an
+type f6d5
+type h7g5
+wait 150
+touch 30 27
+type c1e3
+key ok
+wait 150
+touch 77 200
+type e8g8
+type n
+type e4b4
+type e3e4b
+type e6f6
+type e8e8
+type d2c1
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type c6d4
+type f6e7
+key down 2
+type d3d2n
+type e7f6
+type f4f3r
+type e8g7
+type h8h8
+type c3d5
+type f1e2
+type c5d3
+type g4g3
+type b7a7
+type e8d8
+key bksp 5
+type m
+key down 0
+key enter
+key down 2
+key enter
+wait 150
+touch 298 114
+key up 2
+key right 4
+type c4e5
+type g8f6
+type e1c1
+type b2d8b
+type c6d4
+type f5d6
+key right 4
+type d3d2
+key left 4
+type f7f6q
+type d8a8
+type c1e3
+key right 3
+type e1c1
+type f1e2
+type c2b3q
+type g7f6q
+wait 150
+touch 22 221
+type h7e7a
+type baanx
+type d8d7
+type d3e2n
+type c3d5
+type g7g6r
+type e1g1
+chord m
+key down 2
+key enter
+type g7d7
+type d7e8b
+type h4f6
+type e4e5n
+type c8e6
+type qbe1r
+type a7a8
+type g8f6
+type a6a6
+key up 3
+type e2e5
+type h5h4r
+type c1e3
+type a1a3
+type d1c3
+key down 3
+type h3g2
+key ok
+type b7d8
+key down 2
+key left 3
+type a8a8
+type c4b2
+type g7h5
+type b1a1
+type f8c5
+key left 1
+key ok
+key ok
+type b4b3
+type a4b4
+type b1c3
+type c6a6
+wait 150
+touch 296 193
+key bksp
+type c7c6r
+type f6f5n
+type b4c6
+type c2d3
+type a8b8
+key left 3
+type g3g4q
+type a6a8
+key left 3
+key left 1
+type a4b3
+type e8c8
+type 43gb
+type f8h8
+type xnd
+key ok
+wait 150
+touch 208 8
+type h2f4
+type b6a5
+type b4a5
+type b3b2r
+type f2d3
+key ok
+key up 2
+type c4d4
+type c5b4
+key right 4
+key ok
+type e5f4
+type f1e1
+type b6b5n
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+key right 1
+type b6c5q
+key ok
+type b8a6
+type a2a1
+type f1c4
+type e8g8
+key right 4
+chord m
+key down 0
+key enter
+type f5e7
+type e5e4
+type h5g5
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+chord m
+key down 3
+key enter
+type b3b2q
+wait 150
+touch 84 224
+type g8h8
+type g2g1b
+type d2c3
+key ok
+key down 1
+key left 4
+type b2b5
+type c2c1
+type e8g8
+type b4b1
+type g2e1
+type b1c3
+wait 150
+touch 94 119
+key up 2
+type g2g4b
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type f1c4
+type e5e6b
+type h5h4b
+type c5d5
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+key right 4
+type a5a7
+key bksp
+type f7f5
+type f1h3
+type d1d2
+key up 4
+type e8g8
+key enter
+type g3g2q
+type b4a5
+wait 150
+touch 38 150
+type h1g1
+key ok
+key right 2
+key right 4
+type b1c3
+type f2h1
+chord m
+key down 0
+key enter
+type f2f5
+type h2h3b
+key left 1
+type c1d1
+type a3a5
+type c3d5
+type f2e1
+type f6f5q
+type e8c8
+type f8e7
+type a7a5
+key down 1
+type c4a4
+type h3g5
+key down 1
+type c7d7
+type a2c1
+key bksp
+wait 150
+touch 80 186
+type c5c4
+type c7d6
+type f4f5n
+key ok
+type f8c5
+type h6h7
+type c7c6n
+type g3h2
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type f2c2
+type h2h3
+type g4h3b
+key right 3
+chord m
+key down 1
+key enter
+type c6e8
+type xa
+type f3d4
+key bksp
+type h4h2
+key ok
+type c5e6
+key enter
+type c3d5
+type b4a5b
+type e5e6
+key ok
+type h2h3n
+key down 1
+type fn
+type g8g4
+key ok
+type e4f5
+type e5d7
+key left 1
+key right 2
+key up 2
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+key ok
+type c8d8
+type e4e3r
+type q
+chord m
+key down 0
+key enter
+type a3a2
+type e1c1
+type d2d3
+type c4b5
+key right 2
+type g5h7
+type h6h7
+type h2h1
+key ok
+type f6e4
+type b5b6q
+type a4a5
+type d4d3b
+type d2d3
+key enter
+type f3e5
+type a4a3
+type d6e7n
+type f6e7q
+key bksp 5
+type m
+key down 1
+key enter
+key down 5
+key enter
+type b3c1
+type b6b5n
+wait 150
+touch 5 238
+key left 1
+type b8a7
+type 3xrr
+type f8g7
+type h7f8
+key up 2
+type c4d5
+type d5c4
+type b3c4q
+type a3c2
+type f4h5
+chord m
+key down 3
+key enter
+key down 1
+type e1g1
+key bksp 5
+type m
+key down 6
+key enter
+key down 3
+key enter
+type f7f6n
+type c6f6
+type d5f7
+type a1b1
+wait 150
+touch 24 138
+type e77f
+type e3e4n
+wait 150
+touch 75 115
+type h2h1
+key enter
+wait 150
+touch 48 144
+key bksp 5
+type m
+key down 1
+key enter
+key down 5
+key enter
+key ok
+type h2h1q
+key enter
+type e6g8
+key up 1
+wait 150
+touch 260 125
+type c2c4
+type b2c3
+type h5h4n
+type h4g5
+type c2c3n
+type g4g5
+key right 4
+type 27d
+type a7a6q
+key ok
+type b1c1
+type c3c2q
+wait 150
+touch 309 105
+key down 1
+type b8c6
+key down 4
+type f
+type g2g1n
+type b1c3
+wait 150
+touch 4 190
+type e8g7
+type b5b1
+type f1e2
+type d5e4
+type f1e1
+type e2e3
+type d5c6n
+type f3e5
+key up 2
+type f4h6
+type c8d8
+type b5a5
+key enter
+key left 2
+type g3h4q
+type b6e6
+key bksp
+type b8b8
+type h7g5
+key up 4
+type d7e6
+type b6a7
+key ok
+type c2b2
+wait 150
+touch 30 230
+type d7c5
+type d8d7
+key up 1
+type g4h4
+type e2d2
+type g2g4q
+type c6d4
+key bksp
+type g
+type g2g1
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+key down 4
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type g7h6
+key left 2
+key ok
+type 4
+type a2a3q
+key left 1
+key left 1
+key left 3
+type g4g3
+wait 150
+touch 58 17
+key up 2
+key enter
+type g5h5
+key down 2
+type f2f1
+key bksp 5
+type m
+key down 6
+key enter
+key down 3
+key enter
+chord m
+key down 3
+key enter
+type e3g5
+type e5e1
+type c1d1
+type b5c7
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type f1g1
+type g1h1
+wait 150
+touch 236 50
+key left 2
+type h8h8
+type g1h1
+type f3e3
+type h8f8
+key bksp 5
+type m
+key down 1
+key enter
+key down 5
+key enter
+type e1g1
+type b2c1
+type a4a3b
+type n
+type b6a8
+type rn
+type b4c4
+key up 4
+key bksp
+key ok
+key bksp
+type 6h
+type f2f3q
+type b2b1b
+type xh45
+key ok
+key down 2
+key right 1
+type qac
+key bksp 5
+type m
+key down 2
+key enter
+key down 2
+key enter
+wait 150
+touch 272 215
+type c1e3
+type d8h4
+type f3g4
+type e8c8
+key ok
+type d7e5
+type e7d6
+type g1f3
+type g7h8b
+type d7d8
+type d6d7n
+key ok
+type a1a1
+key ok
+type b6c5
+key down 3
+type zub
+type e7f8q
+type h7h5n
+wait 150
+touch 258 234
+type 54u
+type h7g6
+type a6a7
+type g7g8q
+type g5h7
+type g1d1
+type b7a8n
+type c3c1
+type h5f7
+chord m
+key down 0
+key enter
+type d8d7
+wait 150
+touch 294 68
+type b8a8
+type g8h8
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type b4b5b
+type c8e6
+key right 3
+type f5g7
+wait 150
+touch 178 223
+key left 2
+type e7g6
+type e1e2
+type g5g4q
+chord m
+key down 0
+key enter
+type e1c1
+key ok
+type e3d2
+type e1g1
+type a7c8
+type b6a6
+type e4e3n
+key bksp
+type f3e5
+type g6g5b
+type b4c5q
+key left 3
+type 5
+type d7d8r
+key down 2
+type a2a1
+type b4b7
+wait 150
+touch 184 192
+type d8d8
+type e8h8
+type a8b8
+key ok
+type d6e5
+type d1h5
+type a5a5
+type f4f3n
+key ok
+type g4e5
+type h4f3
+type h3h4
+type b7b8
+type c1e3
+type f2g3
+type e6f6
+type c5b6n
+type d2a2
+type h4e4
+type g3h2b
+key left 1
+type e2f3
+type h7h8
+type h3h4r
+key bksp
+type fr57a
+type f3e5
+type c7b8
+type qdf3f
+type f7f5q
+key ok
+type bahxx
+key left 1
+type f8c5
+key ok
+type d8h4
+key bksp
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type g4e5
+type b8c6
+type d8d7
+type h2h3n
+key down 3
+key right 4
+type a8a8
+key ok
+key left 3
+wait 150
+touch 91 178
+type e4e3r
+key down 2
+type c3d5
+type c4a4
+type e8g8
+key enter
+type c6c5
+wait 150
+touch 294 62
+type b3d5
+type d6c7b
+type eah
+type f7f8
+type h4h3
+wait 150
+touch 48 39
+type b7a5b
+type d6a6
+type h4h5
+key left 1
+key up 1
+type c8e8
+key enter
+type h6g7
+type b3b4n
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type c2c1
+wait 150
+touch 220 105
+key right 2
+type d5e6
+wait 150
+touch 81 24
+key ok
+key left 4
+wait 150
+touch 43 187
+type f6h7
+key left 3
+chord m
+key down 1
+key enter
+type d6d7
+type a2a3
+type d2d3q
+type e4e5
+type f2f1q
+wait 150
+touch 142 45
+type e4e5b
+type d1e1
+type a7a5
+type 2
+chord m
+key down 1
+key enter
+type h1g1
+wait 150
+touch 170 181
+key bksp
+type a5a6
+key ok
+type b7b6
+type c3d2n
+type c8e6
+type b
+type d5e6
+type d3c5
+type e8g8
+type a1a2
+key right 2
+key down 1
+type b4c5
+key right 1
+type e1g1
+type b8c6
+type b8d7
+type e3d2
+type d7d6r
+type h3g2q
+type e8c8
+type c8e6
+type f1e2
+key down 3
+type f8c5
+type r8gg
+key ok
+type g3f4b
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type g4g5
+type d8h4
+key enter
+chord m
+key down 0
+key enter
+type d4b6
+key enter
+type g6h6
+key ok
+key bksp
+type f3e5
+type g7h6
+type h4h3r
+key up 4
+key ok
+key right 3
+key bksp
+chord m
+key down 0
+key enter
+type g7h5r
+key down 4
+type c6b8
+key ok
+type a4b6
+type f6f8
+type g2f4q
+type h2h1
+type h7h6
+type d7e8
+key ok
+type c3b2
+key down 1
+type e8g8
+wait 150
+touch 250 161
+type f3f4n
+type b8c6
+type f1c4
+key left 3
+type b5b4
+key left 1
+key left 2
+type g2g3
+type e7d7
+key ok
+type f5f4q
+key left 3
+type d7d8
+type g3g4
+type f7h7
+type g4h5
+key right 3
+type bzu4u
+type g1f3
+wait 150
+touch 267 123
+type b1c3
+type f1e2
+type c4a4
+key right 2
+type g6h5
+type c6d4
+type a5a6
+type b2d3
+key left 1
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+key bksp
+type d8d7
+type g5h5
+type d5f6
+type h8f8
+type g6f4
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type u
+type h4h7
+type b3b2r
+type f8c5
+type d3c1
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type c8e6
+type d8h4
+type e4h4
+type b4a3b
+key bksp
+key ok
+type a6b5
+type d7d8r
+type g5f3
+key right 1
+key right 2
+type d1f2
+type a1a3
+type f5d7
+type h6g5
+wait 150
+touch 5 116
+key up 1
+type e4e5b
+type c8b8
+key up 3
+wait 150
+touch 241 224
+wait 150
+touch 258 75
+wait 150
+touch 182 104
+type f3h2
+type f1c4
+type d4d3n
+type c8e6
+type x65
+type f2e3
+type f4h6
+type rn6n
+wait 150
+touch 302 164
+type a6a5b
+type d5b7
+wait 150
+touch 182 78
+type c3d5
+type d2e4n
+type a5b6b
+type f5g7
+type c3d5
+type c7c8
+type b7c8
+type c8e6
+type 32gb6
+key down 1
+type c3f3
+type f4d6
+key up 3
+type d5d6b
+type f3e5
+key down 2
+wait 150
+touch 291 221
+type b4b5n
+type c1e3
+type d4e4
+key right 2
+type g6g5b
+type hqhx
+type g8g7
+type b7b8
+type f7g5n
+type f3h5
+type e4e7
+type c5c4
+type d7c8
+key ok
+type f2g3
+key down 2
+wait 150
+touch 25 207
+type b8c6
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+type d3d4
+type d6d5
+type b3a4
+key down 4
+key ok
+type h1h1
+key bksp
+type c8e8
+key ok
+type d5e4r
+type a3a2q
+type e3e4
+type h6h6
+type a4c5
+type e8c8
+type d1f3
+type f1e2
+key ok
+type h2f4
+type e2c1
+type ge
+type 7
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type h2h5
+type h2h3n
+type b6a5
+type h6g8
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type f3e5
+type c1d1
+type f4g6
+key right 1
+type e5f6n
+key down 2
+type r
+type d8f7
+type f8c5
+type e7b7
+type b8c8
+type d5c6q
+type 7quc
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type f1c4
+type h
+key ok
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+wait 150
+touch 121 3
+type d3g3
+type b4c6
+type b3e3
+type a4b5
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key down 1
+type f3e5
+chord m
+key down 2
+key enter
+type a5a6n
+key bksp
+type zz
+type d8e8
+type f6e4
+key ok
+type a2b1
+type d2a2
+type a7a5
+type e1c1
+type c3d5
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type a4a3
+type f8e7
+type d8d7
+type d2f1
+type f8e7
+key right 3
+type c7a7
+type d2f4
+type e8c8
+type f1e2
+type h5g3
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type g4h6
+type f4e5
+type c8e8
+type a1d1
+type h6g8
+key left 2
+key ok
+key bksp 5
+type m
+key down 2
+key enter
+key down 3
+key enter
+type c3d5
+type c5c4q
+type f2c2
+type c6d4
+type a3a2b
+type a5a8
+type f7f6n
+type b1c3
+type e8c8
+type a8a7
+key left 3
+type g8f6
+type f1e2
+type g8h8
+key bksp
+key left 4
+type c4c3
+type f6e4
+key up 3
+type e2e1
+type h3h4
+type 128
+type e3f2
+type g3f1
+wait 150
+touch 316 214
+type c1e3
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type b5a7
+type c2b1
+type gfc
+type b4a3
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type d7d3
+type e6e5
+type g8f7
+type e2e4n
+type g2g3b
+key left 2
+type f7f8q
+type c2c5
+type b3a4b
+key up 3
+type d5c6
+type e4f5q
+key right 4
+key left 3
+type 8
+key ok
+type g1f3
+type g3g4
+type b
+type b8a6
+type g1g4
+type e8f8
+wait 150
+touch 71 235
+key bksp
+key down 2
+wait 150
+touch 154 81
+type e8c8
+type b3b4n
+type a7a6
+type e6e7n
+type b3d2
+key left 4
+type c3d5
+type c6d7
+wait 150
+touch 261 49
+type h7h6q
+type cxcu
+type d8d7
+key left 2
+key ok
+type d8d7
+type c2b2
+type h8h7
+type e8g8
+type c8e6
+type g7g5
+type c3c2n
+type b5b6
+type c5a7
+type a7a8n
+type h5e5
+key ok
+type g6h8
+key down 2
+type a3d7q
+type f3e5
+type 27
+key ok
+type e1g3
+type b3a5
+type g7h7
+type a3a5
+key left 4
+key left 1
+type f6e4
+key ok
+chord m
+key down 2
+key enter
+type f1c4
+type h4h3
+type 5z2
+type c3a4
+type c3e2
+type e2g1
+type g1g2
+key ok
+type e6e7
+type f1e2
+type f8c5
+chord m
+key down 3
+key enter
+type d3b5
+type e7e6n
+key left 1
+key right 2
+type c2b1
+key enter
+type h6h5
+type c4d2
+key up 2
+type c8e6
+type g3f2r
+type e1g1
+type c3d5
+type d7a7
+type d8h4
+type b4c4
+type f8e7
+type d5f6
+type h6h5
+type g7b
+type e3e4b
+type e3f4
+type a5a6
+type e2e1
+type h4h7
+wait 150
+touch 61 151
+type c1e3
+key down 2
+type f1e2
+type b2b1
+type d4e6
+type f6f8
+type a4a3
+type g7h8
+type b1c3
+type c6b7
+type c2a1
+type c7d6n
+type c3d5
+key down 1
+key ok
+type f7f5b
+type c5c8
+type a5b3
+type g2h2
+key up 3
+type a6a4
+key up 4
+key right 4
+type g8f6
+type h2h1r
+key down 2
+type d4b5
+type a3a4q
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type b8c8
+type h4h3
+type a6a7q
+type g8g4
+type d2a2
+type d1h5
+key left 1
+type fa2
+type 8d
+type 3
+type h1h1
+key down 2
+type f1e2
+type e4f5b
+key right 4
+type b8c6
+type b8a7
+key down 1
+type g7h7
+type qzacz
+type c5c6r
+type f3f6
+type 7
+wait 150
+touch 87 189
+type f5f1
+wait 150
+touch 26 117
+key right 1
+type 8527
+type f1c4
+type rng8
+key ok
+key ok
+type c6d4
+type e7f8n
+type f8c5
+type a7a6
+type f8h8
+type c2b1
+key ok
+type e8d6
+key up 2
+type g5e7
+type b8c6
+key bksp
+key ok
+wait 150
+touch 181 19
+type 4
+type f2e3
+type e2e1
+type c7c3
+type g8e8
+wait 150
+touch 145 223
+key ok
+type f3h5
+key down 2
+key bksp 5
+type m
+key down 2
+key enter
+key down 2
+key enter
+type c1e2
+type e5g6
+type f7g7
+type d8h4
+key down 3
+key down 4
+type c1e3
+key enter
+type f4f3
+type a5a6n
+key right 1
+type d1h5
+type 6ar
+type f7f5
+type g1h1
+type f6f5n
+type b2a2
+type h2h1b
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type qbd
+type e8c8
+type d8c8
+type d8g8
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type b8c6
+type b2b3n
+key ok
+key enter
+type b3b1
+key down 1
+key ok
+type e1g1
+type d5c3
+type a7a6b
+type d2d5
+type e5d7
+key ok
+type a4b5b
+key down 4
+type d2e3r
+key right 2
+type b1c3
+type e2d3
+key right 4
+type d1h5
+type f6e4
+key enter
+key up 3
+type c7e6
+type e5d7
+key ok
+type g6h8
+key ok
+type h6h8
+type c8e6
+key left 4
+key ok
+type g1h1
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz3.bmp
+type e3e4
+type b7b6r
+key enter
+type 7
+type b5b6n
+type b1c3
+key bksp 5
+type m
+key down 5
+key enter
+key down 5
+key enter
+type d8d7
+key bksp
+type e6f7r
+type b4b5n
+type h7g5
+type h6f7
+type f1c4
+key right 3
+key right 3
+type b2a3b
+key down 3
+key ok
+type f4f5b
+type c2a3
+key right 4
+key down 3
+type c5c6n
+key ok
+type c3d5
+key right 3
+type e1c3
+type c7a7
+type d6d5
+type h4h4
+key ok
+type f6e4
+type a4a5
+key right 3
+key up 3
+type c1e3
+type d8f7
+type c5c6r
+key bksp 5
+type m
+key down 5
+key enter
+key down 4
+key enter
+type b1c3
+type g6f6
+type c7a6
+wait 150
+touch 315 140
+type f5f6
+type h2h1
+type c7c6n
+type b6b8
+key ok
+wait 150
+touch 192 23
+wait 150
+touch 78 219
+type d5e5
+type f1d3
+type e2c3
+type e6e5
+key enter
+type d7d6r
+type d4d3q
+type x7u8d
+type b1a1
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type f5g4
+type c
+wait 150
+touch 65 153
+wait 150
+touch 100 198
+type f3e5
+key enter
+key bksp
+type a6b7
+key down 3
+wait 150
+touch 186 79
+type d1e3
+type h4h3
+type a8a8
+type c6c7
+key ok
+type f4g3b
+type f6f2
+type g4g5
+type z
+key up 1
+type z4
+key right 1
+type e8c8
+type d5e4
+type e8c8
+key up 2
+type d8d7
+type f3g4
+key down 3
+key bksp
+type c7d8
+type d4e5
+type h2h4
+wait 150
+touch 36 84
+type b6d8
+type g1f3
+type g1f3
+wait 150
+touch 192 10
+type a5c4
+wait 150
+touch 45 149
+type c6d7b
+type f3h4
+type b6b7r
+type h6h5r
+key ok
+type a7a7
+type d1d2
+type d5c6r
+type f3e5
+key enter
+type d2b1
+type d3d4
+type f8e7
+type g4e6
+key up 1
+type e6c8
+type b7a6
+type h3g1
+type d1d2
+wait 150
+touch 65 202
+type h7h6
+type 1
+type b8b8
+key left 4
+key enter
+key down 3
+type g4g5
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type b3b2
+key ok
+type b7a6n
+key ok
+type d3d4
+type f2f1
+key down 3
+type c6c2
+type cqxg
+type r
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type b1c3
+type x1r
+type d6g6
+type b3b2
+key bksp
+type a6a5
+wait 150
+touch 21 207
+type f1g1
+type f8c8
+type e1e1
+type a2a1r
+chord m
+key down 1
+key enter
+chord m
+key down 3
+key enter
+wait 150
+touch 290 18
+key bksp
+key bksp
+type b5e5
+type g4f3
+type g4h6
+type a4a5b
+type b8c7
+type d4d3r
+type g5f7
+type c8b8
+key left 1
+type g5h4
+type 3g61
+type a2a4
+type h7h8b
+type f6g8
+type b4a4
+type a6a5b
+type a7a6
+type b3b4b
+key down 4
+type e5f4r
+key ok
+type e1g1
+type f3g5
+key down 3
+type d4c4
+type e6e5
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type d8h4
+key left 1
+type h7g8
+type g1f3
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+type c2a1
+type c4c3r
+type c6b5
+wait 150
+touch 304 237
+key bksp
+type b2b4
+type b3d2
+wait 150
+touch 156 62
+type a6b7
+type h5g6
+type h5h6
+type e4g5
+type d7c5
+type h6h7n
+type g6g8
+type d1e1
+type a4a2
+key up 2
+type a6a7
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key ok
+type g4h3
+type g3g4
+type h3g3
+key down 1
+key down 1
+type c3a3
+wait 150
+touch 277 1
+type a4a5
+type c6c7
+key up 4
+type b75
+type d8e8
+type h5g6
+type d8b7
+type g5f4b
+type b3b2
+type b2b4q
+type e7e8q
+type a3a5
+type c5c8
+type b5b4r
+type e4d6
+type d4d3q
+key ok
+type a3a4
+type z5h
+chord m
+key down 2
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type c3d5
+type f8g8
+type h2g3
+type f8e7
+type d2a2
+type d5d4
+type g7h8
+type e7f8
+type c3d5
+type b8c6
+type g2g3
+type g3g6
+type f1d1
+type dh
+key right 4
+type h1h2
+type 388
+key ok
+type b1c1
+type d2e4
+key ok
+key bksp 5
+type m
+key down 0
+key enter
+key down 2
+key enter
+type b8c6
+chord m
+key down 0
+key enter
+key bksp
+type b4c4
+type g1f3
+type d1d2
+type b5a7
+type c6d4
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+key down 1
+type g8f7
+type f1e1
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+key ok
+type e6d5n
+type b7b6r
+key left 1
+key right 1
+type d8d7
+key ok
+type c7f7
+key left 4
+key right 2
+type d3a3
+type b2a4r
+key ok
+type e8c8
+type f6e4
+type g
+type g7h7
+type h4e4
+key left 4
+wait 150
+touch 135 117
+type h8g8
+type a1a2
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+type d7f6
+type f3f6
+type c2d2
+type b5b6
+type f7f8b
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+key right 4
+type d4c2
+key up 1
+type g6h7q
+key bksp 5
+type m
+key down 5
+key enter
+key down 2
+key enter
+type a4b4
+type d3b4
+type f3e5
+type a1a1
+type d3d4
+type f1e1
+type f6g7
+key down 2
+key enter
+type c1b1
+key ok
+type a3a3
+key enter
+type h4h5q
+key down 1
+key ok
+type d8d7
+type f4f7
+key ok
+type c4c3r
+key left 4
+key right 3
+type d6d5n
+type f4d3
+type h6g5
+key left 1
+type e8c8
+type h5h6r
+type b3c4n
+key enter
+key up 2
+type a7a8
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+chord m
+key down 3
+key enter
+key up 1
+wait 150
+touch 136 114
+type e8c8
+wait 150
+touch 221 112
+key up 2
+type g4h5
+type h8h8
+type f1c4
+type e4e5
+type a5a7
+type c5b4n
+key right 2
+type f3d5
+key right 3
+type f6e4
+type h7h8
+type d6d8
+type h7h8
+type g4h5b
+key down 1
+key ok
+type b6b5n
+wait 150
+touch 265 197
+wait 150
+touch 67 24
+key right 3
+key right 4
+type c6b8
+type e8g8
+key ok
+type e5c6
+type f1e2
+type e
+key right 2
+key bksp
+type g1g1
+type c7b8
+type d8c8
+type f3h4
+key ok
+type f3e5
+type a5a8
+type b2c1
+type e5e6r
+type a1b1
+type g8f6
+key right 1
+type c8f8
+key down 2
+wait 150
+touch 129 156
+type 7x6
+type xrfr
+type c2d4n
+type g6e5
+type b2a1
+type h6h5
+key right 2
+type b7a6
+key down 4
+type d8d7
+type f4e6
+type q8c3g
+type b4a4
+key ok
+type e6d8
+wait 150
+touch 66 124
+chord m
+key down 1
+key enter
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+type e5e1
+type f8d8
+key ok
+type d2e3
+type f7f6q
+type d3c2r
+key left 3
+type g2f1q
+type d4d3
+type g5f4
+type 7bxa5
+key ok
+key left 3
+type g7h7
+type g4h6
+type g5g4
+type g4h4
+type g4f2
+type 1a67b
+type d1h5
+type g6g5
+type g5h6
+type c6c7
+type c2c4r
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type h5h8
+type d8d8
+key down 2
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+type a2a1
+type f8c5
+type a7a5
+type e1d1
+type g6g5q
+key down 4
+type g6h8
+type e8d6
+chord m
+key down 0
+key enter
+type g7f8
+type f7f5q
+chord m
+key down 0
+key enter
+key ok
+type c3c2
+type c3d5
+type e6e8
+wait 150
+touch 8 100
+type c8e6
+type g8f6
+key down 3
+type h4h5r
+key right 1
+wait 150
+touch 189 140
+key ok
+type f1e2
+type b2a4
+type d3b4
+type b1c1
+type d8d7
+type d3c4b
+key ok
+type e1c1
+key ok
+type h2h1q
+type f2f3r
+type e1e1
+key ok
+type c2a1
+type c5c6r
+key right 2
+type g8f6
+type g2g4
+type e6d5
+wait 150
+touch 259 39
+key right 4
+key right 2
+type a5a6
+key right 2
+wait 150
+touch 71 116
+type c2a4
+key up 4
+key left 4
+type b3a4
+type e6c5
+type c3e5
+type a7a7
+wait 150
+touch 140 137
+type d6d7q
+type a8a8
+type b5b8
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type f3e5
+key down 2
+type f7g5r
+key down 1
+key up 4
+type b5c5
+type e7d6
+type qcxbz
+type q
+type d2e4
+type b5b4
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+key left 4
+key left 2
+type f4e5
+type a8a6
+type g8f6
+type ncx
+type b1a1
+type a4a3
+type d7d5r
+type b
+type f8f8
+type b7b6
+type f1e2
+type a6a5
+type g7g6
+type f2f1r
+key down 1
+key up 4
+key ok
+wait 150
+touch 179 19
+wait 150
+touch 304 99
+type a6a5b
+type z
+key ok
+type c5c4
+type b8c8
+type c1e3
+type f3f4q
+type a3a4
+type e3e2
+key left 1
+type d1d2
+key enter
+type c8e6
+type b5b6
+key bksp 5
+type m
+key down 6
+key enter
+key down 1
+key enter
+key ok
+key right 3
+key down 1
+type e2e4n
+type d3e5
+key ok
+key enter
+type f2h2
+type c3d2q
+type g5h7
+type f1h1
+type 18
+wait 150
+touch 35 140
+type c1e3
+type u
+type d5e5
+type h5h4b
+type f1c4
+type d6d7r
+wait 150
+touch 188 37
+type h5h8
+type 8
+type d8c8
+type d7e8
+type uh7c
+type a3a2
+key right 1
+type c8d8
+key up 3
+type b1c3
+type b1c3
+type 5r7h
+type b2a2
+type e3g4
+type c1e3
+chord m
+key down 3
+key enter
+type g3f1
+type g7f6n
+type e7c8
+type d6d7b
+type 8af
+type g1f1
+key ok
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+key ok
+key ok
+key ok
+type d8c8
+type c3d5
+key bksp
+type 77zb
+type f1h2
+type f5e4
+key bksp
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+chord m
+key down 0
+key enter
+type c4b5
+key down 3
+type f4f3q
+type d5d1
+type f3e5
+key left 3
+type g3h4
+type f4g3
+type 663cd
+type a2a1
+type b4d5
+key up 4
+type g6g5
+wait 150
+touch 0 142
+type d816
+type f4f3q
+key left 3
+key up 3
+type c8a8
+type g2h2
+type c2b3
+type b2z
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type 6q
+type f7f8
+type b8d8
+chord m
+key down 1
+key enter
+key ok
+type h2h1n
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type g3h5
+type d2d4n
+key ok
+type a1a1
+chord m
+key down 3
+key enter
+type g2h4
+type b8b7
+type c3c2
+type a7c8
+type b2a1r
+key right 4
+key down 3
+type a7a5n
+type d1e1
+type f6f7n
+type a5d5
+key ok
+type c1b3
+key enter
+type c7b5n
+type h5h3
+type 2
+key down 2
+type e1e2
+type d6g6
+type d1d2
+type h7h5q
+type e1d1
+type 4d4
+type z2nne
+key bksp
+type d5g5
+type d3b2
+type g4g5q
+type d3d2
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+key up 1
+key up 4
+type f6f5b
+type b7b8
+type a1a2
+type d8a8
+key ok
+type c2e4
+type d4c5
+type b7d8
+type q
+type f7f5
+type d6d5n
+type f6e4
+type b8c6
+wait 150
+touch 130 221
+type q851z
+type e7f8r
+type e1e1
+type d5f7
+type g7f8b
+type d6c4
+key left 3
+type d2d3
+type f8h8
+key bksp 5
+type m
+key down 5
+key enter
+key down 2
+key enter
+type f5d7
+type a5b7
+type h8g8
+key bksp
+type c8e6
+wait 150
+touch 181 93
+type g6f5
+type e1c1
+key up 3
+type ecr5
+type g1h1
+type a3a4q
+type e5e4
+type b5b4
+type a2a4
+type b5c6
+type 4
+key bksp
+key up 1
+type g1h3
+type b6c5n
+type a4a3
+key right 2
+type 31r
+type e2d4
+type a4a5
+type g1f3
+key left 1
+key right 4
+type d8d7
+type f1e2
+type e4e7
+type g1f1
+type b1e1
+key ok
+type e2c1
+type b2b1
+type a3a4b
+key ok
+type b2c4
+key right 3
+type e3b3
+key right 2
+type d2c1
+type c6c7
+type h8h8
+wait 150
+touch 180 226
+type z
+type c8e6
+type c3d5
+type e1c1
+type c8c8
+type b5b6
+type c5c4b
+type f8e6
+type f4g5b
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type e1g1
+key left 1
+type f8e7
+type a5a4
+type c7b8b
+type c3c2q
+type b3d2
+type g6g7q
+type f4f5
+key left 3
+type f1g2
+type g1f3
+type e8c8
+type c7e8
+wait 150
+touch 9 50
+type g2g1
+type g7g5b
+type b4e4
+type d6e7q
+key down 4
+type c3d5
+type a7a6r
+type h3g2
+type a7a8n
+type g8g4
+key enter
+type g5h4b
+type a5b4q
+type d5c3
+type d8c8
+key ok
+key enter
+wait 150
+touch 78 69
+type gebd
+key bksp
+type g1h2
+key bksp 5
+type m
+key down 5
+key enter
+key down 4
+key enter
+type g7g6b
+type e5d5
+type u
+type f7e8
+type f8e7
+type f6e4
+type e1f1
+type d6c7r
+key down 3
+key ok
+type e8c8
+type ez5e
+key up 3
+type 231b3
+type f8f4
+type f5h5
+type g8f6
+type a4b4
+key down 4
+key ok
+type c7c6
+type d8h4
+type c8e6
+type g5f3
+type g2g1b
+key left 1
+key enter
+type e5b5
+type f8c5
+type g3h1
+type g1h2
+type c3c4
+type b6a4
+type e1c1
+type b3b4r
+type d7d6
+type e8c8
+type b5a6
+key up 3
+type b6b7q
+type g5g6
+type d5c6
+type d3c4n
+type 3fb3
+type g1f1
+type d2c1
+key up 1
+key left 4
+key ok
+type c2d3r
+type c2d2
+key left 3
+key down 4
+type f6e4
+type h6f8
+type g2g3
+type e4f6
+key left 1
+type 7n778
+key left 3
+type f3g1
+type b6c5
+type e3e4
+type d1h5
+key bksp
+key right 2
+type 5e
+wait 150
+touch 179 202
+key bksp
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+type c4a3
+type f6e4
+type h6g8
+type g3h2q
+type c1e2
+type a3c2
+key ok
+type d7g7
+type a4c5
+key left 3
+type b3b4
+type g3nqq
+type a7a8n
+wait 150
+touch 81 17
+key bksp
+key bksp
+key left 3
+key ok
+type d1g1
+key bksp 5
+type m
+key down 6
+key enter
+key down 0
+key enter
+type f5b2
+type c3d5
+type a3d3
+type c5a4
+type f3e5
+type e1g1
+key down 1
+type c3d3
+key ok
+type b6b5b
+type c6d4
+type e8c8
+type b4b7
+wait 150
+touch 304 87
+type g6g5
+type f1c4
+key up 4
+type e2f3
+type b4b3r
+key ok
+key ok
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type b1c3
+key ok
+type d3a3
+type d1h5
+type f7f5
+type a2a1n
+type h6h5
+type f3f4
+type g8f6
+type e7g8
+type f2e4q
+type c1d1
+type f1e2
+type e2g3
+type a4d4
+type b7b5b
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type c6e5
+type d8h4
+type f1xzd
+type c1d1
+key bksp
+key left 4
+type 8qzf
+key bksp
+type f4g4
+key up 1
+type g6f6
+type g4e3
+type b4a4
+type f1e1
+type d8h4
+type b4a4
+type 5xgn
+type d6c7
+type c1b3
+type 7d
+type c3d2b
+type g7d7
+key up 2
+type f7g5
+wait 150
+touch 134 78
+wait 150
+touch 186 212
+type a6a5b
+type nf2
+type c6c7
+key ok
+type g4e5
+key left 4
+type a3b1
+type f2e3r
+type f8h8
+type e3b3
+type h4g5
+wait 150
+touch 59 209
+key enter
+type c4b3
+key ok
+wait 150
+touch 277 107
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type b6a6
+type c
+type e8f8
+key up 4
+type e2d1
+type g5g6
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key ok
+key enter
+type a5a4
+type b1c3
+type b4e4
+type c2c3
+type g4f6
+type c4d5
+key up 1
+key ok
+type b4a5
+type h4h5r
+type d3f2
+type a7a5n
+type d4d5q
+type d8h4
+type d4b5
+type d1e1
+key down 1
+key down 2
+type c8c7
+type a2a4b
+key left 2
+type g7h8
+type f2d4
+type e1c1
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type 4
+wait 150
+touch 0 94
+type c4d3q
+type f3g2n
+type b1c3
+type c6d4
+type f8c5
+key ok
+key bksp 5
+type m
+key down 6
+key enter
+key down 0
+key enter
+type f3e5
+type 6brgd
+type g1h1
+type h8e8
+key ok
+type g4f3
+type a7a7
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type a3b4
+type h5h4
+key enter
+type fzf
+type brrz5
+type e
+key right 2
+type guz
+type d7e7
+type g3g6
+key up 3
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type a4a5q
+type g4g5
+type g7f6
+type e7g6
+type ghz5
+key ok
+type f8e6
+type b1c3
+type h3g5
+type e2e3q
+wait 150
+touch 65 122
+wait 150
+touch 231 9
+type f5h5
+type b1c3
+wait 150
+touch 100 21
+type c2c1
+type d4c3
+key ok
+type g3h3
+key up 3
+type b2b1r
+key right 1
+key left 3
+key left 2
+key left 2
+key down 1
+type c6d4
+type e3e2
+type e6f4
+type d7c8
+key bksp
+key up 4
+type bn
+key up 3
+type e4e3q
+type e2c4
+type dqna
+type c2d1
+key ok
+type c2b1
+type c8e6
+type b8a7
+chord m
+key down 2
+key enter
+type d1d2
+type e8g8
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+wait 150
+touch 31 23
+type e3e4q
+key bksp
+type d1c3
+type b3c3
+type c2a1
+type e5h5
+key ok
+key left 3
+key ok
+key ok
+type g8f6
+type h7h5r
+wait 150
+touch 294 107
+type g3f2n
+type b7a8
+type b6c5
+key ok
+type c3d5
+type e6c5
+wait 150
+touch 271 135
+type d8d7
+key ok
+type h7h8
+wait 150
+touch 233 230
+type d2c1q
+type h2h3r
+key ok
+chord m
+key down 1
+key enter
+type f8d7
+type c2c4b
+type f7g5
+type f4f3
+type a5a5
+type f6e4
+key enter
+type g5g4n
+key bksp
+type g8f6
+type d8d7
+key right 3
+type u
+type g3g4r
+type d8f8
+type g4g5n
+type e5e6
+type a2b3
+key left 1
+type f6e8
+key ok
+type b3b4
+type b2b5
+type d8c8
+key down 1
+type d6c5r
+key ok
+type e4e5q
+type fa
+type f4f1
+key ok
+type b8a6
+key enter
+type g7f5q
+key right 1
+type c6d4
+key down 2
+type h1z5z
+type c8e7
+type h4g3
+type aab5
+type e6e5r
+key ok
+type d7d6r
+type c3c4q
+wait 150
+touch 161 167
+type c4d3
+wait 150
+touch 276 157
+key up 1
+type e7e6n
+wait 150
+touch 60 88
+type b6a7
+type b7b8
+key right 2
+type g7f8
+type f2g2
+key left 1
+type b6un7
+type f1c4
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type d5d6r
+key right 1
+type f4e6
+key left 2
+type a3a6
+key ok
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type d8e8
+type f5g6b
+type e4g5
+key right 2
+type e1f1
+key bksp
+type g7g6b
+chord m
+key down 2
+key enter
+chord m
+key down 3
+key enter
+type b5c7
+key enter
+type f2f1r
+type u78x
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+key bksp
+type b1a1
+key right 2
+type b1c3
+key ok
+key down 2
+type d8d7
+type b1c3
+type c6d4
+type c5a7
+type nn
+type f3e5
+type gcna
+type a7b6b
+type g7f8
+type a7a8
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type d5e7
+type d2e3n
+type bx4ub
+type h5f6
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type b2a4
+type a
+type f3h5
+key down 1
+type h7h8
+chord m
+key down 3
+key enter
+type c4c7
+key enter
+type c5d3
+type g7h7
+type e2f4r
+key bksp
+type g5h6
+key ok
+wait 150
+touch 304 199
+type a3c4
+type h7h7
+type a4a3
+type a6b5
+type r84
+type b4b3
+key up 2
+type f8g7
+type f8c5
+type f6e4
+type za
+key ok
+type c6d4
+type c7c5r
+type d1d2
+type a3a3
+type b7a8
+key enter
+type h1h4
+type d1h5
+type h5h6
+key enter
+type c8e6
+type d2d3n
+key enter
+type g6f7
+type f2f3
+key right 3
+key right 1
+key down 2
+wait 150
+touch 79 218
+type d1d2
+type e3b3
+type g5h4
+key ok
+type d1d2
+type e7e8b
+type b5b4r
+type gd5
+type e7e5
+type b8c6
+key bksp
+type z4
+key ok
+type a4c6
+type b1e1
+key down 1
+key ok
+wait 150
+touch 216 35
+type f1g2
+type f8c5
+key right 1
+type d8d7
+type b2b3n
+type h2h4
+key ok
+key left 3
+type f3f2b
+type f4f7
+type e2f1
+type d8e7
+type c5e7
+key ok
+type 42h
+key left 3
+type a6a5q
+type g1f3
+type d6c5q
+type d5e7
+type h6h7
+key enter
+key left 3
+key bksp
+type a3a2q
+key enter
+type d6e7
+type e1g1
+type d3e5
+key enter
+type f7g8
+type f5g4b
+key up 1
+type h6h6
+type g6g2
+type c8e6
+type c8e6
+type d7d8
+type f2f4
+type b1c1
+type e8g8
+type a3a4n
+type c6d7
+type f53
+type b4b5q
+key right 4
+key ok
+wait 150
+touch 203 155
+type e8d8
+type f3c3
+key left 1
+key down 2
+type g8g8
+type d4b3
+key left 2
+key ok
+key down 1
+chord m
+key down 1
+key enter
+type d6d7n
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type nn
+key down 1
+type f6f5b
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type bc
+type e2e4b
+type re6ch
+type f7f6q
+type f3f2
+key up 2
+type b8c6
+key right 1
+type f3c3
+wait 150
+touch 274 203
+type d6d7r
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+wait 150
+touch 141 179
+type e8c8
+type c6a5
+type f3e5
+type aguu
+key up 1
+type urhq
+type a6a7n
+type d1h5
+type g1g1
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type f7e8
+type a2a1
+key bksp
+type cn14n
+type e8c8
+key ok
+type d1h5
+wait 150
+touch 159 177
+type f8c5
+type a6b6
+type e7e8
+type f7f6b
+type e5e4q
+type d4d3
+type h7g8r
+type g7g6
+type d1c1
+type e4e5r
+wait 150
+touch 235 60
+key bksp
+type g3h2q
+chord m
+key down 3
+key enter
+type g8f8
+type f2e1
+key up 4
+type b6b7b
+type d8b8
+wait 150
+touch 248 132
+type b1c3
+type g1f3
+type a3a2r
+type d2d4n
+key ok
+key right 3
+type f3e4
+key right 1
+type d1a1
+wait 150
+touch 200 177
+type a8a8
+key up 1
+type e7f8
+type c2c1
+key right 3
+type h7h7
+type e1c1
+type f1c4
+type b5c6
+type b6d5
+key enter
+wait 150
+touch 253 132
+type d2c3b
+type g8f6
+key up 4
+chord m
+key down 3
+key enter
+type d2b3
+type b1c3
+key left 1
+type b1b1
+type c2c5
+key enter
+type b3a4
+type e1g1
+type d6d5
+type h7h8
+key right 2
+type f3e4b
+key ok
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type b5b1
+key up 3
+type c7b6b
+type a5b5
+type b8c6
+key left 3
+key down 4
+wait 150
+touch 179 44
+type c6c7
+type h5g3
+key right 1
+key enter
+key ok
+type c3d5
+type b2b3q
+type c1d3
+key left 1
+type c8e6
+type h8h4
+type b1b1
+type h4h5n
+type e7e8q
+key right 3
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+key up 3
+wait 150
+touch 133 204
+key left 2
+type b8a8
+type e2e3
+type c8e6
+wait 150
+touch 147 90
+type f6f7n
+type d2d3q
+key right 1
+key up 3
+type a4a5n
+type h4h5r
+chord m
+key down 0
+key enter
+type d2c1
+type e6g7
+key down 1
+type b8c6
+key bksp
+type h4n
+type a5b7
+type c8d8
+key bksp
+type g8f6
+type d3d4
+type g4f5
+type h6h5
+type f6e4
+type e7b7
+key right 3
+type g8f6
+type f5f4
+type crz1
+type b2c3
+type b8a7
+type a8a8
+key down 3
+type b2a2
+type e4g6
+type e8g8
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+key enter
+wait 150
+touch 75 102
+key down 1
+key up 2
+type e1g1
+type d6d7r
+type rg
+key ok
+type d5e3
+key right 2
+key down 1
+type c5b7
+type 3b4h
+type h7g6
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz4.bmp
+key left 4
+type e8c8
+type d3d2
+type d1h5
+type h1e1
+type a3b2
+type a2b2
+type b2d4
+type b5b4n
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+type d5d4q
+type a8c7
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+key up 4
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+type f2g3q
+type z8f
+type g5d5
+type f3e5
+type d6e5b
+key down 1
+type b6b5n
+key ok
+type g5g4q
+type g6f5
+type f2h4
+wait 150
+touch 33 187
+type bcfb
+type d2e1b
+key up 2
+type a4a3q
+type a4b6
+type e5e4
+type d6c8
+key ok
+type a3b3
+type h7g8
+type g4g5q
+key up 3
+type a2a1
+key left 4
+chord m
+key down 2
+key enter
+type e5e4
+wait 150
+touch 306 70
+type g4e5
+type h5h7
+type b1a1
+type d3f4
+type fx7d
+type h3h2
+type b7d8
+key left 3
+type d8h4
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type a4c1
+type 1
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type c6d4
+type 7
+key bksp
+type c4b5
+key left 2
+type h1h1
+type f4d6
+type e1e4
+wait 150
+touch 231 40
+type e2d2
+key ok
+type d2e3
+type d5d4b
+type h2h3
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key right 4
+type f8e7
+key right 1
+type a6a8
+key down 3
+type b1a1
+type e3d2
+type a4a4
+key up 3
+type c6d4
+type ec5b
+type a4a5
+type c7c8
+type c4b3
+type a5a7
+type e8c8
+type g4f5q
+type cahag
+type d2c4
+type c75
+type f5f6n
+type a4b3
+type d1h5
+type a3b4r
+type d1h5
+wait 150
+touch 113 164
+type b2d4
+key right 3
+type f8e7
+type c5c4q
+type a7d7
+key ok
+type xre
+type d6c8
+type b6c6
+key enter
+type f2f3
+type d3d4
+key right 3
+key down 1
+type c7d7
+type b7b6n
+type c7c8
+key ok
+type g4g5q
+type g6f5
+type e1c1
+type g2f4q
+type a4a3r
+type b2a1q
+type f5f4q
+type g5g8
+key ok
+key ok
+type b1c3
+key ok
+type e2g3
+type h6h7
+type g2h3b
+type g4f2
+wait 150
+touch 2 191
+type e2e1
+key bksp
+type g2g1n
+type c3d5
+type f4f3
+type e5c6
+key right 1
+type h6h5n
+type c5c6
+key enter
+type h5h4
+type d1h5
+type 3q
+type d7e8
+type f7g8
+type b1a1
+key ok
+type d5d6b
+type a2a3r
+type c7b7
+type f3f2b
+key ok
+type h7h8b
+type d8d7
+type e6e7
+type d5d6r
+type c5c4b
+type b6a5
+key down 1
+type e8c8
+type e4d4
+type f8c5
+type c5c6b
+type b1c3
+type f5f6n
+type a1b3
+type c4d2
+key left 4
+type b7b3
+key right 4
+key ok
+key right 4
+type f3e4r
+key left 1
+type a3c4
+type d8b7
+type g8f6
+type h4f3
+key down 4
+type c7c6
+type c4c5n
+key left 2
+type d4c6
+type d3f5
+key up 2
+type c2d1
+type d1c3
+type f8c5
+type c2c3b
+key bksp
+type e4d2
+type h3h2
+type g3g4
+type g8f6
+type e2c1
+key ok
+key down 1
+type b1c3
+type c6d4
+type a4a4
+type d3d4n
+key bksp 5
+type m
+key down 5
+key enter
+key down 2
+key enter
+type g5g6
+type br
+key up 3
+type d8d7
+type g8f6
+type b8c6
+type c1c1
+type d8h4
+key up 2
+type e1d1
+type d6e4
+key up 4
+key up 3
+type xxzxb
+key ok
+type f1e2
+chord m
+key down 3
+key enter
+type e7f8
+type 7uuzn
+type e8c8
+key bksp
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type a4a3q
+type a6b6
+type c3d5
+key left 1
+type g7g8b
+type g6h5
+type f1c4
+key right 3
+type a3a4r
+type h4h4
+type d6e6
+type f2g1
+key ok
+type a7b7
+type a7b7
+key right 1
+type f8c5
+type h8h8
+key bksp
+key ok
+type f8f7
+type g8f6
+type d6g6
+type b7c6b
+type c7b8n
+wait 150
+touch 215 150
+type c6a7
+type f8c5
+wait 150
+touch 59 145
+key enter
+type e8c8
+type e1d3
+type c4e6
+key bksp 5
+type m
+key down 6
+key enter
+key down 5
+key enter
+key left 2
+type h5h8
+type a7a6q
+chord m
+key down 2
+key enter
+type f8c5
+key bksp 5
+type m
+key down 6
+key enter
+key down 1
+key enter
+type e6e7
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type e1c1
+type g3f5
+key bksp
+type 2dhg2
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+type f4fg
+type a6a8
+type a5b4
+type h2g4
+type ng3
+type e1g2
+type g1f1
+key enter
+key ok
+key down 2
+type g2g1
+type h3h6
+type d3e2n
+type a1a2
+type a8a8
+key down 1
+type 5
+type 7u7
+type a2b3
+type e2d1
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+wait 150
+touch 107 221
+type e2d3
+key ok
+type e7c8
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type c7b6q
+type b7a6
+key bksp
+wait 150
+touch 233 174
+type d5f4
+key enter
+type d5c6
+type d1d2
+type g2g1n
+type g5g6r
+type c8e6
+type g7g5q
+key left 1
+type c3d5
+type d2c4
+key down 1
+key ok
+key enter
+type f4e3r
+key down 1
+type 53
+type a3a2n
+type a3c5
+type gzf
+type h6f5
+key ok
+type h3f5
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+wait 150
+touch 53 48
+key bksp 5
+type m
+key down 2
+key enter
+key down 3
+key enter
+type d8h4
+type e4d3b
+type f1g1
+type d3e2
+type b4b5
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type e3d4b
+type g1d1
+type e7f5n
+type h6h7
+key ok
+type e5e4
+type c2c3r
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type d4e5r
+key up 3
+type d1d2
+key enter
+type h3h5
+type a5a5
+type h5h5
+type d7d5r
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+type f4f5
+type d4f3
+type g7g8
+type g3h3
+key bksp 5
+type m
+key down 6
+key enter
+key down 5
+key enter
+type e3g4
+type d1e1
+type b5b6
+type f3e5
+type f6e5
+type 86
+type c5c4
+type g6g7
+type g4h6
+type bdz
+type c3b4q
+key down 1
+type b4b3n
+key ok
+type d7f6
+type e7g8
+wait 150
+touch 150 134
+type b7a6
+type d1d2
+type f2g4n
+type h6h7
+type g3d3
+type a6b4
+key ok
+type b7a8
+type d1d2
+type b8a7
+type e6d8
+key down 4
+type e8c8
+key ok
+type b5b6
+type f6e5
+key right 3
+type c2b1
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key ok
+type g2f3b
+type f1g1
+key ok
+type e3d3
+type e2g1
+type b5c6b
+type h8h8
+type e2e4q
+type d8d7
+type c1e3
+key down 2
+type c2c5
+type f1c4
+type a7a8
+key right 4
+type h1f1
+type h4g3
+key up 4
+key ok
+type b4c2
+type e8g8
+type f3h3
+type c1b1
+type g5h6
+key up 3
+type b5e5
+type bhnxc
+type f6g5
+key ok
+key bksp
+type f3e3
+type h7g8
+type g7g5b
+key ok
+key left 2
+key enter
+wait 150
+touch 228 65
+type g3g2q
+type f2e2
+key ok
+type 2h6
+key ok
+type b2c2
+type d2b3
+wait 150
+touch 93 61
+wait 150
+touch 21 21
+type a7c8
+type d6d5r
+key down 3
+type d8e6
+type f1c4
+type b1d2
+type d3f2
+type f8e8
+type e6g8
+type 52e
+type g3g4
+type c7a6
+key down 1
+type f
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type f6g7n
+type b7b8
+type 16
+type 37nb
+key ok
+type d3a3
+type 5
+type a5b7
+type e7d8n
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+chord m
+key down 1
+key enter
+type 217qq
+key left 1
+type f6g7
+type d1h5
+type b2b1
+type e1e1
+type a4b5n
+type d6d5r
+type 6a
+chord m
+key down 2
+key enter
+type c8e6
+key ok
+type g7g5n
+key left 1
+type f5e3
+type g1f3
+type g5h4
+type a2a4n
+type b5d7
+wait 150
+touch 7 120
+key enter
+key ok
+type f1e2
+type d8d7
+key bksp
+type c6b5
+key right 3
+type f3e5
+key ok
+type h4g3
+key up 2
+key right 3
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type h4h2
+chord m
+key down 3
+key enter
+type a2c3
+type d1c1
+key down 4
+key ok
+type e6d5
+type f1c4
+type d1h5
+type h7h7
+key left 3
+type c6c5q
+type b7b3
+type c4c3b
+type c3d5
+type b5b6q
+type c3d5
+type b6a7
+type g8h8
+key right 3
+key left 1
+key ok
+type e1g1
+type 4cb
+type e7c8
+type b5a4
+type e6f5q
+type e4f2
+key enter
+key right 2
+type e1g1
+key ok
+key down 3
+type c5b6
+wait 150
+touch 74 2
+type f5e4
+key up 2
+type g8f6
+type c4c5
+type a4a3
+type g2g3b
+type e1c1
+type b4b5r
+key down 3
+key down 2
+type c3b5
+type e2e1r
+key right 4
+type d5d4
+type e1g1
+type c3e4
+type a4a5b
+type a3a5
+key down 3
+type b5a6
+type c35e
+type d6d7n
+key up 4
+type a3a1
+type a1a1
+type g3f5
+key bksp
+type c6c7
+type e1c1
+wait 150
+touch 4 118
+type c3d5
+type h5h4
+type e7c8
+key ok
+type d3b4
+type 5427
+type g6g8
+type h8g8
+key ok
+key down 4
+type f5g4
+type b7b3
+type 1dh6q
+type f1c4
+type g5f5
+type h8h8
+type g5g4
+type e1f1
+key right 2
+key down 3
+type e2d3
+type c2e4
+type b1c3
+wait 150
+touch 242 174
+wait 150
+touch 270 169
+wait 150
+touch 274 153
+type c6e8
+type f7f5b
+wait 150
+touch 68 226
+type 2
+key bksp
+type a3a4b
+key bksp 5
+type m
+key down 1
+key enter
+key down 5
+key enter
+type f8f8
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type c2c1n
+type b6a7
+type f1c4
+type f4bn5
+type c8b8
+type c5b7
+type f6f5n
+type c1c4
+type e1c1
+type e4g3
+type e7e8
+type e3e2
+type c6d4
+type h4h3q
+wait 150
+touch 271 152
+wait 150
+touch 63 21
+type c3c4
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type h8g8
+key ok
+key right 3
+type h3g4
+type e7b7
+type d2e4
+key ok
+type d1a1
+type c4c5
+type d7e8
+type e1b1
+type c6d4
+type d8d7
+key right 1
+type e2f1r
+type e6g7
+type f4c4
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+key up 1
+type g7d7
+type 8x2
+key down 4
+type g6d6
+key down 1
+key right 3
+chord m
+key down 3
+key enter
+type 5ang
+wait 150
+touch 162 118
+type g5g6
+type a2a3
+key ok
+type c4c3
+key ok
+type a6a5
+type b8a8
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type e3e6
+key ok
+key bksp 5
+type m
+key down 2
+key enter
+key down 4
+key enter
+type g3f2
+type g8e7
+type f5g4
+type e8f6
+type f1c4
+type a8c8
+key left 1
+type x
+type q2e2
+key down 1
+type a5a4b
+type g2h4
+key ok
+key down 3
+type c5b6
+type b2b1b
+key down 1
+type c7b8
+type ra4
+key ok
+type c2a2
+chord m
+key down 1
+key enter
+type f1e2
+type h2f4
+type c5c4
+key ok
+type f
+type e1f1
+type d7c8
+type g8f6
+type d1h5
+type d8d7
+type a3a4r
+key enter
+key up 4
+type f4g6
+key down 3
+type h6f8
+type a5a4
+type g8f6
+wait 150
+touch 100 206
+wait 150
+touch 47 227
+type a7b5q
+type b1c3
+type d2d3
+type g2g3n
+type b1b4
+type c2f2
+key right 3
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+key ok
+type b1gn
+type 2
+type f6f7n
+type d5c3
+type f4f3b
+key bksp
+type b3a2n
+key bksp
+key ok
+type a7b6r
+type d5d6r
+type f3e5
+type g3h3
+type f8e7
+key down 4
+type d4d5
+type g5e6
+type a8a8
+type c5e4
+type b2a1
+chord m
+key down 3
+key enter
+type qzbnn
+type e5e4b
+type d3e4
+type f3g3
+key left 1
+wait 150
+touch 308 90
+type c7c5b
+type e6g8
+type d5c3
+type f8c5
+wait 150
+touch 79 33
+wait 150
+touch 272 148
+type f7f8r
+type h1h1
+type h7g6
+type 4n6
+key ok
+type d1d2
+type g6h6
+type g6h5
+type bdb2a
+type f8e7
+type f1e2
+wait 150
+touch 22 208
+type d1d4
+type d4d5
+type d4c5b
+type c8e6
+type g6f7n
+key right 1
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+key up 2
+key ok
+key enter
+type b8c6
+type e1g2
+type 3uq4
+type d1h5
+type b7b8n
+type c3c2r
+type d7d6
+key ok
+type e2e4b
+wait 150
+touch 101 148
+type b8d8
+type g7g6n
+type d7c5
+type b2c4
+type b8a7
+type g5e7
+type f3e1
+wait 150
+touch 120 68
+type f7g5n
+type d7c6
+type g8f6
+type d5c4r
+type b1c3
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key left 4
+type e5b5
+key down 4
+type g5g8
+key enter
+type f1c4
+key ok
+type f6h6
+type a4a3
+type g5e6
+type b4b5
+key ok
+type 53g5n
+key ok
+type h6g5q
+type b2b1n
+type h5g6n
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type d7b8
+type f4f5
+type c2d2
+key ok
+type d1d2
+type a5a4q
+type e8b8
+type d6c7
+type d2e4q
+type g7h8
+type a6a2
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type d8b8
+key bksp
+type b6b7r
+key down 2
+type h2h3n
+type c1d3
+type f1e2
+type c2c1
+wait 150
+touch 4 113
+type d2c1
+type a4a4
+type c2c5
+type 5b
+type e6e8
+chord m
+key down 3
+key enter
+wait 150
+touch 208 108
+key bksp 5
+type m
+key down 6
+key enter
+key down 5
+key enter
+key bksp
+type hxb
+wait 150
+touch 17 177
+wait 150
+touch 21 186
+type guq
+type e8f7
+key up 1
+type e2f3
+type g6h7
+type h2g2
+type b5b8
+type g8h8
+type f8c5
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+type b7c8
+type b3b2q
+wait 150
+touch 230 204
+type g3f1
+type a7b8
+type d3d2
+key enter
+type f8c5
+key enter
+type c1e3
+key bksp
+type e4d6
+type b5b6r
+type 6b
+type g1h3
+type b5b6r
+key ok
+type b8a7
+type b2c3q
+type d3c4
+type d8h4
+key bksp 5
+type m
+key down 2
+key enter
+key down 2
+key enter
+key ok
+type a15u3
+type a3a2
+type b5d4
+type a1a1
+type e8g8
+type b7a6
+type c1e3
+type h2h4n
+chord m
+key down 1
+key enter
+type hd
+wait 150
+touch 3 111
+type g4f6
+type f3e5
+type b4a2
+type b8c6
+key right 2
+type g6g5
+key down 2
+type c6d5
+type a2a1n
+type f2f1b
+type b2b1
+key ok
+type f2d4
+type b8c6
+type b4b5
+type f1e2
+type c4e3
+type e8c8
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type f7e8
+type d1h5
+type e3e4
+type zq3
+key bksp 5
+type m
+key down 2
+key enter
+key down 3
+key enter
+wait 150
+touch 136 74
+type f8e7
+type f8c5
+type c1e3
+type a6a4
+type c1e3
+type g2g3b
+type e8g8
+type b4a5r
+type e8d7
+type e8g8
+type a1b3
+type f5f4r
+type 63g
+key right 2
+type d
+type b1c3
+type g3h3
+type e8c8
+key bksp
+key bksp
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type d4c3
+type 13cxz
+key up 4
+type a8b8
+type d8c8
+type c4e6
+type d7c6
+type h2g4
+type e1c1
+key enter
+type 4b
+type f4f3b
+type g1f3
+type h2h3q
+wait 150
+touch 9 27
+type b3b1
+type a8a8
+type f2h4
+type c8e6
+type e8c8
+type c7c8q
+key ok
+type f3e5
+type f6c6
+key left 1
+type d6d7q
+type g8g8
+type f3e5
+wait 150
+touch 190 200
+key right 1
+key left 1
+wait 150
+touch 311 82
+type d5e4r
+type c8e6
+type d7c6
+key left 1
+key bksp
+chord m
+key down 3
+key enter
+chord m
+key down 1
+key enter
+type c4a5
+type c2b4
+type h7h8
+type a6a8
+type f3e5
+type e8c8
+type f1f1
+key left 1
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type e8g8
+key ok
+type b8c6
+type e6d7
+key enter
+type h5g4
+type e5d4
+key down 2
+key left 3
+type d8h4
+wait 150
+touch 213 169
+type a6a8
+type a5a7
+type b3b4q
+type b1c3
+type c3a4
+key up 1
+type d2b1
+key ok
+type c3d5
+type d7c7
+type f2f3
+type zhrrc
+type b1b1
+key up 3
+key up 3
+type b5c6
+type a6c5
+type c8e8
+key ok
+type c6d4
+type c3d5
+key down 4
+key ok
+type e4e5b
+key right 4
+type a4a3
+type h6g5
+type c3d5
+type rf8
+type a4b5
+type b3c4
+key enter
+type c1e3
+type g5h4
+key ok
+type d5e3
+type d6g6
+wait 150
+touch 204 16
+type c6c5b
+type f5f4
+wait 150
+touch 77 63
+type f2
+type e7d5b
+key down 3
+type d3d4n
+type d3d4
+key bksp
+type gfz
+key left 4
+type e7e8
+type h2h3
+type f1h2
+key down 3
+type c1c2
+key enter
+type g3f3
+key down 3
+type h6h4
+wait 150
+touch 48 144
+type d1h5
+type f6e7
+key ok
+type d3d4b
+type b2b1
+type 4g
+type h1h3
+key right 2
+type c3d5
+wait 150
+touch 29 180
+key up 3
+type d8h4
+type c1e3
+type a3c5
+type g1e2
+key up 1
+type d8d7
+key right 1
+type h22r
+type a6a8
+type d2d3b
+type d1e1
+type f8e8
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+key right 4
+key enter
+key up 2
+type b6c5
+type b5b4r
+wait 150
+touch 261 38
+type h5h6
+type d1h5
+type f8e7
+type e4g3
+type c1e3
+type f7e6
+type c7c8
+type f1e2
+type g4h6
+type e8g8
+type d8e6
+wait 150
+touch 138 195
+key left 1
+type h7h6
+wait 150
+touch 180 169
+type e1c1
+type e2h2
+type 4a
+type a4b5
+type 4
+type f4g6
+key up 4
+key down 3
+type c1e3
+type a3d81
+type h5h6
+type c8e6
+type e6d5
+type b5d6
+type h6h7r
+key up 4
+type b3a5
+type b8c6
+type e8d8
+type d8h4
+type d1d2
+type e7c6
+type f6e4
+type f5f6
+type b8c8
+type d7e7
+type f3d5
+type naq
+type a6a7
+type f1e2
+type a2a1
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type e8f6
+type f8e7
+key up 4
+type d8d7
+type a5a6n
+type f7e7
+type f2d4
+key up 1
+key ok
+type h7h6
+type b8c6
+type g8f6
+key enter
+wait 150
+touch 137 134
+type c6d4
+type c5c6
+type g2g4b
+key left 1
+type h2g1
+key down 4
+key right 3
+key enter
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type e6f5
+type d8d7
+key right 4
+type f3g4
+key left 3
+type g8g4
+type d2d4n
+key right 4
+type h4h6
+key bksp 5
+type m
+key down 5
+key enter
+key down 5
+key enter
+type f7g8n
+type e2e4
+key bksp
+type c6d4
+type f3e5
+key enter
+key ok
+type f1e3
+wait 150
+touch 66 231
+type b8c8
+type d6c5r
+type g1e2
+type c5c6
+key left 3
+wait 150
+touch 283 132
+wait 150
+touch 29 198
+key enter
+wait 150
+touch 158 193
+chord m
+key down 2
+key enter
+type c8e6
+wait 150
+touch 309 22
+type h2g1
+type f5d6
+key left 4
+type f7f8r
+type h4h3
+type g5g8
+key down 2
+type g8f6
+type e3e2
+type c1e3
+type h2h3
+type h3h4n
+type f6f7n
+key ok
+wait 150
+touch 216 111
+key bksp
+wait 150
+touch 158 200
+type f5c5
+type e4e7
+type g7g6
+key ok
+chord m
+key down 2
+key enter
+key enter
+key right 1
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type g4h4
+type d6c7q
+type h3h5
+type d8h4
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type a7a6n
+key up 3
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type f4g2
+key left 4
+key down 1
+type f2g3
+type e4e5
+wait 150
+touch 299 13
+key bksp
+type b6b5
+type f6e4
+wait 150
+touch 136 138
+type d8h4
+type f1c4
+type g6f7
+type d8d7
+type f5e4
+type g3g4b
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type c6d4
+type d2d5
+type f7f5n
+type h1h1
+type b8a6
+type d1g1
+key bksp 5
+type m
+key down 2
+key enter
+key down 3
+key enter
+key ok
+type f6f7
+type d4d5q
+type b4c2
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type f8c5
+type g6g7
+type e1g1
+type h7g6
+type h1h1
+type d8h4
+key right 4
+type f1c4
+type e8g8
+type d3e2
+type g6g7
+wait 150
+touch 194 180
+type 1an
+key enter
+wait 150
+touch 71 107
+type g4f2
+type 7h
+type b6b7b
+type b2a3
+type d3d4
+type h3g5
+type f
+key bksp 5
+type m
+key down 1
+key enter
+key down 4
+key enter
+type a5a4
+type d7d8q
+type f8e7
+type c6d4
+type a4b2
+type f1e2
+type g8f6
+type 5c8ur
+type a5b4
+key ok
+key bksp 5
+type m
+key down 6
+key enter
+key down 3
+key enter
+type g5g6
+key left 4
+type e2e1b
+type c1c4
+type c2e1
+type h8h8
+chord m
+key down 0
+key enter
+key down 2
+key up 1
+type fq85x
+key bksp
+key up 1
+wait 150
+touch 31 200
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+type c7a7
+type g4h2
+type e6c5
+type h4h3b
+type d4d7
+type e2e1r
+type a2b4
+type d4c3
+key ok
+key up 2
+type g4f5r
+type e6d4
+wait 150
+touch 189 102
+key bksp
+type e6e8
+wait 150
+touch 202 206
+type h2h3
+type h6h2
+type b3b1
+type d1h5
+type 7bax
+type g1f3
+key right 1
+type q
+type c6e5
+type b1d2
+key ok
+key bksp
+key enter
+type d2c3n
+type h1h2
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type a4a5
+wait 150
+touch 274 186
+wait 150
+touch 213 111
+type h6h5
+type g6h5
+type a5d5
+wait 150
+touch 28 24
+type g8f6
+type d2c1
+type h7h6
+key right 4
+type c1e2
+type f5e6
+type f6e4
+type a1a1
+type b5a7
+type f1f1
+type g4g3q
+type c1b3
+type b8b7
+type f3e5
+key up 3
+type d7d5b
+type e8g8
+type d2e1
+type h2h1
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type e6f7
+type g7h8
+type e7d8b
+type h3h4
+key down 4
+type c4c3n
+type g2g4n
+type 3c74
+key enter
+type b8c8
+type g1f3
+type g6h5
+type f7f6q
+type a6a7n
+wait 150
+touch 80 141
+type b1c3
+key ok
+type cua8e
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+type b2b1n
+type a2a3n
+type c7c8n
+type c1e3
+type e4d6
+type b4c6
+type g1f3
+key down 1
+key ok
+type h5h4b
+type e8b8
+chord m
+key down 3
+key enter
+type d1d2
+type d2d3q
+type c6d4
+wait 150
+touch 165 16
+type e8c8
+type qr7r
+type e8b8
+key ok
+type b6d5
+key enter
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type a7a6
+type e5h5
+key ok
+type d7b8
+type e4d4
+type d8f8
+type c7c6r
+type b1c3
+type h8g7
+type h4h4
+type a3a2
+type e1e1
+key ok
+type c8f8
+type h2h4r
+type h5g7
+key down 1
+type e4c3
+key bksp 5
+type m
+key down 6
+key enter
+key down 3
+key enter
+type g6g5
+wait 150
+touch 133 69
+type a3b3
+type f3f1
+type h5h4
+type d4c5
+type d8f7
+type c6b5
+key down 2
+wait 150
+touch 319 44
+type c7b8
+type d1d2
+type d8h4
+key right 1
+type g5g6
+type 7bbf7
+type c6d4
+type b2b4
+key down 2
+key ok
+type h5g6
+key up 2
+key left 3
+type g
+type d1h5
+type d6d7n
+key ok
+type b1c3
+wait 150
+touch 236 232
+type f7d8
+type a4a3q
+type f4f1
+type d7g7
+type f1g3
+type b3b4r
+type e1c1
+key ok
+type f3e5
+type a2c4
+type a3b2
+type g3g4
+type g2g4q
+type 3eg
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type e2c1
+type a5a4n
+key down 2
+type g5e7
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type e1g1
+type b6acg
+type d3b4
+type f8g8
+type a
+type e3c4
+type e1d2
+type a8a4
+type h3h4b
+type dn
+type g3h2
+type c8d6
+type a7a6
+type d3f5
+type d3c4
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+wait 150
+touch 101 148
+key ok
+type fr6a
+key ok
+type c7a8
+type h2g1
+type nruda
+key left 4
+type h7h6
+key down 3
+type e8g8
+type b5d4
+type c7d6
+type e7d5
+type d2b3
+type e1c1
+type f1c4
+chord m
+key down 3
+key enter
+type c4e3
+key ok
+type c3d5
+type b1c3
+type e4g5
+type g8f6
+type g7h8b
+type e3c4
+key ok
+key down 1
+type f6e6
+type d76fg
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz5.bmp
+type e3e2n
+type f8c5
+type g5h3
+key bksp 5
+type m
+key down 1
+key enter
+key down 5
+key enter
+type g2h4
+type b4b3n
+type h4h3q
+type f3d5
+type d8d7
+key right 3
+type d3d6
+type h6f8
+type x4
+type b3a5
+key bksp
+wait 150
+touch 19 157
+type g1h1
+key up 4
+type h3h2
+type g7h7
+type d7d5n
+type f6g4
+type f8e8
+chord m
+key down 0
+key enter
+type b5b6
+type c3d5
+key up 2
+type e2f4
+type d6d7
+type e6b6
+type e8g8
+type c1c1
+type e6e5b
+type a2a4
+type a4a6
+key left 2
+type c6c5r
+type a4c6
+key ok
+type g4g3
+type f6h8
+type e4e5
+type f3f4
+type c1e3
+type a7a8
+type b
+wait 150
+touch 292 206
+type a6a4
+type 7f
+type f4f5r
+type a7b8
+type e2e3q
+type d6c7b
+type b7d8
+type f4f3q
+type g1f1
+type f5e6
+type f1g1
+key right 3
+type h8g8
+key up 2
+key up 1
+key right 1
+type e1z
+type b5b4
+key up 1
+type 441n
+type c7c8
+type a7a6b
+key right 1
+type h4h6
+type bxxq
+type b5a7
+type h4e4
+type c6d7q
+type eb
+key ok
+type a4a3
+type d3d2
+type g1f3
+key bksp 5
+type m
+key down 1
+key enter
+key down 3
+key enter
+type d4d5
+type b1c3
+type h5g5
+type b5b6q
+type b7c6
+type d5d6r
+type c6d5
+type g7g5q
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type g1h1
+key ok
+type e7f8
+wait 150
+touch 214 204
+type e2d2
+key down 3
+type c2c3
+key up 2
+key ok
+type c6d4
+type e3d4n
+type c3c2r
+key left 4
+wait 150
+touch 120 62
+type a5a5
+key ok
+wait 150
+touch 61 13
+type d7f8
+type f8c5
+type a3c2
+type g8f6
+type h4g5b
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type e7g6
+type b6b2
+type h3h4q
+type e2f4n
+type h2g1
+type ee
+type b7c5b
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+type 85gg2
+type b8c6
+key right 1
+type e3e4n
+type b8c8
+key enter
+key up 2
+type d8d7
+type f5f6b
+type b2b4n
+type f6e4
+type c8e6
+key ok
+type h5h5
+type f7f6r
+type a8a8
+type e8d7
+type d7d8b
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type e8c8
+type g8f8
+type f4e6
+key left 1
+type e3e4n
+key left 2
+type 21f
+type f6e4
+key up 1
+type c6d4
+type b7b8
+key right 3
+type d7b6
+type a3a4q
+key up 1
+type f4e5r
+type h3g1
+type d1h5
+type a3d3
+type f3db
+key down 2
+type g5f4
+type e1f3
+type e8c8
+type e1c1
+type e8c8
+type f4e6
+type c7c5b
+type e8g8
+key ok
+type d4d3q
+type d3b5
+type c3d5
+key left 4
+type b6c4
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type d8d7
+type a8d8
+type b8c6
+type a3a4
+type f2f4b
+type b8c6
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+key ok
+key left 2
+type b2a1n
+type f4f5
+key left 1
+key right 1
+type auah
+type c1a3
+key down 4
+type a7b8
+type d8h4
+type x
+key right 1
+type cr6gu
+type g6h5
+type g8e8
+type f1c4
+type g2e1
+type b7b6r
+type a2a4n
+type f6e4
+chord m
+key down 3
+key enter
+type a8b7
+type c8e6
+type b6a5
+type f4f5b
+wait 150
+touch 271 154
+type c2a2
+type fr
+chord m
+key down 3
+key enter
+type h7g5
+type f7f8n
+type f3e5
+key right 2
+key right 1
+type h3h3
+type h8h8
+type g2g3r
+type a7c6
+key ok
+type a6a5b
+wait 150
+touch 7 236
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type c6a8
+type f3g3
+key ok
+wait 150
+touch 261 221
+wait 150
+touch 95 122
+key down 1
+type f6e4
+type g3g2
+type b8c6
+key bksp 5
+type m
+key down 2
+key enter
+key down 4
+key enter
+key down 2
+type e6e5b
+type h4h5r
+type d3e1
+wait 150
+touch 30 201
+type f1d1
+type g1h1
+type e7f6
+type d4d1
+type f4d6
+type d6b5
+type e7e6b
+type b1c3
+type g7g6
+type f5f6
+chord m
+key down 0
+key enter
+type a5a6r
+type 2fac6
+type c5c6
+type c7c8
+type c1e3
+type f8e7
+type f7e8q
+type f6e4
+type d8d7
+key ok
+wait 150
+touch 169 180
+type f5g4
+wait 150
+touch 79 14
+type f1g1
+type h3h4q
+type f6g5r
+type c1e3
+key ok
+key right 3
+type e7d5
+chord m
+key down 2
+key enter
+wait 150
+touch 89 235
+chord m
+key down 1
+key enter
+type g6g5b
+type g1f3
+type 2un
+key bksp
+type d8h4
+wait 150
+touch 101 208
+type b8c6
+type c6b6
+type b7c7
+key down 4
+type a6a7
+type b3b4r
+wait 150
+touch 4 89
+type c2c4n
+key up 1
+key ok
+type e1g1
+key right 1
+type c2a3
+type e1c1
+type d8c8
+key down 3
+type f3e5
+type c7e8
+type g3h2
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+key up 1
+key down 4
+type c5f5
+key left 4
+type ge72
+type a7b8r
+type f6f5n
+type g22
+type d7b8
+type d6f8
+key ok
+type c3d5
+type f8e7
+type c4d4
+type h2h1n
+type a2a1
+type c1e3
+type b3b2r
+wait 150
+touch 288 145
+type e3e4
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+key left 4
+type 66z
+type f4f5r
+type b7b8b
+type d7b6
+type f3h5
+type h6h7r
+key bksp 5
+type m
+key down 2
+key enter
+key down 4
+key enter
+key bksp
+type g8g4
+type d1h5
+type h3f2
+type g3g4n
+type f1e2
+type f6g8
+type h2h3
+type d2a2
+key down 3
+type rfn8
+type c3d5
+key down 4
+type d4c6
+type h1f3
+type c5c6q
+type c1e3
+type b4c4
+type c5a5
+key bksp
+type a1c3
+type a6c8
+type e5
+type f8e7
+key enter
+type b8c6
+type c5c6b
+type a5b5
+type g5g6
+type e1g1
+type h8g7
+key left 1
+type c2c3b
+key enter
+key enter
+type a2b3
+type c4d3n
+type e1d1
+type a7a6
+type nbqa
+type c7b8
+wait 150
+touch 138 6
+key ok
+wait 150
+touch 92 179
+type d8c8
+type b7b6
+type g4h3
+key bksp 5
+type m
+key down 5
+key enter
+key down 5
+key enter
+type q6ab
+key down 3
+chord m
+key down 1
+key enter
+type deeu
+key ok
+type e2d1
+type c6d4
+chord m
+key down 2
+key enter
+type g5h4
+type h1h2
+type h6e6
+key left 2
+type d8h4
+type d1d1
+type h7h6r
+type a4a5
+key right 2
+type f3f2q
+type a2a2
+type e1g1
+type c3c4b
+type b4c5
+key ok
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+key bksp
+type d1h5
+key right 3
+type a4a3
+type h2h3n
+type a6c8
+key enter
+type g8f6
+key right 1
+type f5f4n
+type g2h3
+type d4c4
+type f4e5
+type f5h6
+key enter
+key up 4
+key ok
+type u
+wait 150
+touch 217 9
+type g3g4r
+key bksp
+type f8d8
+key left 3
+type b6a5
+chord m
+key down 2
+key enter
+key right 3
+type c5c6r
+type e5d4
+type b7c8r
+type f7h8
+type a5a7
+type d1d2
+key up 1
+type a2c1
+type a7b8
+type b1c3
+type h8h8
+key bksp
+key down 1
+type c6d4
+chord m
+key down 2
+key enter
+key ok
+type f3f2r
+type h7f8
+type b3b4q
+type d1c1
+type g6h8
+type q
+type b7b5n
+type c5b4n
+key left 3
+type c4b4
+type d6c4
+type f8c5
+type h6e6
+type a1a1
+type e3c2
+type e1g1
+key left 4
+key left 2
+key down 1
+type c1a1
+key enter
+type c6d4
+type f8e7
+type a5c4
+type b8c8
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type u2fq1
+type e4f3
+type f7f6n
+type d3d2q
+key ok
+type c2c1
+type f6e4
+key enter
+key down 2
+type h5h6
+wait 150
+touch 127 3
+key left 2
+type rbr4
+wait 150
+touch 305 143
+type d1d2
+type d2e1q
+type a7a8
+key bksp
+key up 1
+type g
+type g6e8
+type g7g8
+type f1c4
+key ok
+type h6h7
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+wait 150
+touch 265 171
+type a7a6
+type d1d2
+key right 4
+type b8c6
+key enter
+type h7h6b
+type a1a1
+key ok
+type g2h1
+type f8e8
+key ok
+type d8h4
+key ok
+type 3
+type e6e5b
+type f3h5
+type c6d7r
+type e7e8
+key ok
+type c5c6
+type g7g6r
+type g7h5r
+type zxnc
+wait 150
+touch 70 108
+type f8c5
+key left 4
+type c3d5
+key left 3
+type f5h6
+wait 150
+touch 290 102
+type f1e2
+type f5h4
+key right 4
+key right 1
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type b7a8n
+key left 4
+type g1d1
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+wait 150
+touch 215 54
+key ok
+type b7d6
+type f3f4r
+type n
+type g8e7
+type c7c6n
+wait 150
+touch 233 30
+key bksp
+type h7f8
+key ok
+type c4d2
+type h1h1
+type gd3
+type d4e2
+type e4e5q
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type f7f6
+key left 2
+type d5e7
+type e3d4
+type a3d3
+type c2c1
+type b6b7r
+key enter
+type f1e2
+type a1b3
+type f2f3n
+key bksp
+type 8
+key ok
+key enter
+type d3e4
+type 1z7
+type a3c2
+type d8d7
+type e4d3
+type f4d6
+type g1h2
+wait 150
+touch 202 132
+wait 150
+touch 208 121
+type b4b3
+type e3e4r
+key bksp
+type 332q
+type h2h4
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+type 1a
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+key down 1
+type b
+type e5e8
+key right 1
+key right 2
+key left 2
+type zz
+type g6f4
+key bksp
+type e7f6b
+type d1h5
+type g2h1
+type f2f3n
+type h5h4q
+key ok
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type g3f1
+key bksp 5
+type m
+key down 6
+key enter
+key down 5
+key enter
+wait 150
+touch 101 222
+key enter
+type a7a5n
+type e4e5r
+type h6h7
+type d7e8
+type e8c8
+type c3d5
+key down 3
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type g1f3
+type f4f3n
+type g5g6
+wait 150
+touch 269 116
+type f1e2
+wait 150
+touch 20 34
+type 8e
+key ok
+type e6e7q
+key up 3
+type b2c1r
+type h2h2
+key up 4
+type c4b3
+key enter
+key ok
+type h4h3n
+type a7b8b
+type g1f3
+type h3h4
+type g8h8
+wait 150
+touch 282 208
+type 48
+type h2h1
+key down 1
+type d5c4n
+wait 150
+touch 85 103
+key bksp
+type c1e3
+type b2c3
+type b5b4q
+wait 150
+touch 7 173
+key right 4
+type e8c8
+chord m
+key down 0
+key enter
+type e1e4
+type g3e2
+type e3e1
+type a1a1
+type f8e7
+type b7d8
+type d4f6
+type c4c3b
+type d1h5
+type c4e5
+type b6d7
+type d3d1
+type 3f12n
+type a8b8
+key ok
+type b4a2
+type g2h4
+type c6c7
+type h2h4
+type c6d4
+type g8f6
+type e8f6
+wait 150
+touch 313 218
+key left 2
+type h6g5n
+type g
+key right 3
+type d5f6
+key up 1
+type z1z
+key up 4
+type e8c8
+key ok
+type f1e2
+key up 2
+wait 150
+touch 139 77
+key right 1
+key up 4
+type f8d7
+key down 2
+type g8g4
+type c1e3
+type g3g2
+type a7a3
+type c3d5
+key left 1
+key down 1
+type f6f5q
+type e1g1
+type aufgn
+type f1h1
+type h4gn8
+type a1a3
+key left 3
+key ok
+type f3c3
+type c5n
+type e1c1
+key up 4
+type f2f5
+type a3a2q
+key right 1
+chord m
+key down 3
+key enter
+type h4h5n
+chord m
+key down 1
+key enter
+type c2b3r
+key right 4
+type e1e4
+type g6g7b
+type b8a7
+type c2c4
+type c4a4
+key left 3
+key up 4
+key left 3
+type f5e6q
+type e3f2
+type a4a5b
+type h4h5
+type c3d5
+type e6e5
+type b2b3q
+wait 150
+touch 106 75
+key ok
+type d7d5
+type a6a5q
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type e6e7b
+key right 3
+key ok
+type a2a3
+type a8b8
+type g2h3
+type h5g6
+type fr
+key right 2
+type d7d8n
+type 7b
+key up 1
+type g1g4
+wait 150
+touch 182 115
+key enter
+type f3e5
+key ok
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type f1c4
+wait 150
+touch 216 22
+key ok
+type g2g3b
+type f7f5q
+type b8c6
+type b7b5n
+type c7d5
+type c3d2
+type d4f6
+type f1e2
+type 872
+type d4c3
+wait 150
+touch 231 38
+type c3d5
+type f8e7
+type f3f2
+type b5c7
+key right 1
+type h2h4
+key bksp
+key left 2
+type b7a7
+type g4g5r
+key left 1
+type g8f8
+key up 3
+type g7f6r
+type c4d5
+key left 3
+type a2a4r
+type d7c5
+key bksp
+type h5g4
+key ok
+key up 4
+key ok
+type b7b3
+type c4c5q
+key bksp
+key ok
+type a4b4
+key up 2
+type g14
+type b1a1
+type f5f4q
+type f6g4
+type e8c8
+type f1g1
+type e2h2
+type g5h5
+type f6c6
+key up 2
+wait 150
+touch 22 195
+type h1h2
+type e5d5
+type b8c6
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+wait 150
+touch 221 169
+type e1c1
+key down 2
+type b7a6
+type h74b
+type q
+type a6b5r
+wait 150
+touch 71 145
+type e1c1
+type d7e6
+type d1h5
+type nbrd2
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type f8f7
+key bksp
+key ok
+key ok
+type d8d8
+type gh
+key left 2
+type b3b4r
+type c5c6
+type c6a6
+type f8c5
+type c3d5
+type h2h3r
+type c3c4
+type g1f3
+key up 3
+type 6nq1
+type h8h8
+type f4f5
+type xe7qu
+type h7h8
+type d5d1
+type b3c2n
+key right 4
+type c8e6
+type h3h1
+type n37
+type c1e3
+type c7c3
+key up 4
+key ok
+type f6e4
+type f6e4
+type d1c1
+type d8h4
+type d7d8q
+key right 1
+type f7f5n
+type a2b1
+type d4d5b
+type b1a3
+key left 3
+type 8dnb
+type d8d7
+type d1d2
+type c8a8
+type a1d1
+type a7a8
+type d4d5r
+type 7
+type g5e6
+key enter
+type c6a6
+key left 4
+type f1c4
+type f7g7
+type b5a6
+type g6e7
+type 75rr
+type a5a6
+wait 150
+touch 13 37
+type 4geub
+type e8c8
+type c8e6
+type g5g4n
+type 5
+type qhqf
+type c7b6
+type f8c5
+type a4a7
+key up 4
+type c3d3
+type rbua
+type g7g6b
+type c6d4
+type d8h4
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+key up 1
+type d1d2
+type d8h4
+type b8d
+type d3d4
+type c3b1
+key ok
+type r1
+type b8d7
+type c8e6
+type 3
+type f7f8
+type c7b8
+type b
+type e3e4b
+type f1rn1
+type e8g8
+type b4d3
+key right 4
+type g1f3
+type f1c4
+type a2c3
+key bksp
+type a4b2
+type h3g3
+type h1g1
+type f1c4
+key enter
+key left 1
+key up 4
+type h5h4
+key right 2
+type e1f2
+type d2d1b
+type g5g8
+type a4a3q
+type g7g6
+type f3e5
+key ok
+key down 1
+type d8d7
+type g2g3n
+type g3f4
+key ok
+key bksp
+type g3d3
+type e3e4n
+type c7b5q
+key bksp 5
+type m
+key down 5
+key enter
+key down 4
+key enter
+type e8g8
+key enter
+key ok
+type e1g1
+type d5c7
+type f8g8
+type c1d3
+key down 4
+key ok
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+type g1f1
+type c4d5n
+type h1h2
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+type e1c1
+type a4a2
+type b1c3
+type e1c1
+type a5a6r
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type e1c1
+chord m
+key down 2
+key enter
+type d5g5
+type d4d5
+type u
+key down 2
+type g7f5
+key ok
+type d1h5
+type e1e1
+key up 1
+type c6c5b
+type f7g5
+type e5e4
+type f3e5
+type c8c7
+type f3e5
+type e3f1
+type h5h1
+type b2b3b
+type f7f6
+type a7a8n
+key ok
+key ok
+type r8uc
+type c3b5
+key enter
+type d8d7
+type f4d6
+type h1h1
+type h1f3
+type e8c8
+type 5adb
+type e3e2n
+type e8g8
+type e7e6
+key left 2
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type g3f2
+key up 3
+type d2e4q
+type g5f6r
+type g8f6
+type d1f2
+type b1c3
+key ok
+type d7c8
+key right 2
+type g8f6
+type e1g1
+key ok
+key enter
+type f2h2
+type a2a4q
+key ok
+type b4c5
+key ok
+key left 1
+type d4c3n
+type c7b8
+type c4a6
+type g7h7
+type f1g2
+type h4g3
+type c3c2r
+type e4d2
+type c5a7
+type b6b8
+type g3f4b
+type e7e6
+key up 4
+type e3h3
+key bksp
+wait 150
+touch 122 7
+key ok
+type f8c5
+type d2c1
+type g3f2
+wait 150
+touch 1 216
+type g8g7
+type f7f6
+type a2a3
+type fxrc
+key up 4
+wait 150
+touch 28 3
+key down 1
+type d8h4
+type h7h5
+type h8g8
+key bksp
+type b5c6
+type b8c6
+type g4h5
+type g2h4
+type f2e3
+type f7h6
+key right 3
+type h6h7
+key ok
+type c6d7
+type h2g2
+wait 150
+touch 107 122
+key up 3
+key left 4
+type d6c4
+type c3c4r
+type g7h8
+type e6z
+type a7a8
+key up 1
+type b1c3
+type c1b1
+type f8e7
+key right 4
+key ok
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type x1x
+type b7b8
+wait 150
+touch 57 116
+type 2
+type c3d5
+key left 4
+type f5g4
+key ok
+key bksp
+key right 3
+type d2e1
+type e7d8
+type b4b3
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+type a6a7
+type d5c6r
+chord m
+key down 2
+key enter
+type h1h2
+type e7f8
+type a2a4n
+type e6d6
+type f1e2
+type d1d2
+key left 2
+key up 2
+type e3d3
+key ok
+type hu2
+type g4g3q
+key ok
+type b1c3
+key enter
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type d8d7
+key enter
+type h2g1
+key ok
+wait 150
+touch 51 113
+wait 150
+touch 319 164
+type 8er6
+type b7b8b
+key down 3
+key left 2
+type e1g1
+key bksp
+type f2h2
+key up 1
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+key left 3
+type c6c7b
+key ok
+key right 1
+key ok
+type f6e4
+type h1h3
+type f3h2
+wait 150
+touch 280 99
+type d8e6
+key right 4
+type b5c6
+type c5d6
+type e3e2r
+key ok
+type b1c1
+type a6a2
+type f1e2
+type e7g6
+type d8c6
+type g1f3
+type g2e3
+type b8c6
+type e2f3r
+key left 4
+type f7f6r
+type ea
+type f3g2
+type a5a8
+key ok
+type e4g5
+type c6e7
+type b1a3
+type e4e5r
+type a1b2
+type c6d4
+type c1b2
+type h5h6
+type d4c3
+key ok
+type rbx
+type e8f8
+key up 3
+key ok
+type e7e6
+key enter
+key ok
+type 7aacf
+type f6d8
+type h2h1
+type f8
+type b1c3
+type 5b
+type d1g1
+key enter
+type f8e8
+type ha4b
+key enter
+key left 2
+wait 150
+touch 28 192
+type c3d5
+type f1c4
+type 4zd
+key left 2
+type g6f7
+wait 150
+touch 47 179
+key left 2
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type f5g7
+type 68q
+type b5d6
+type e7e8b
+type f1e2
+type g8g7
+key enter
+type f5e6q
+type uz17
+key right 4
+type f8c5
+key bksp
+type c3d5
+type f1e2
+type d4c3
+type h2h1
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type g6h5
+key bksp
+type f2e3
+type c3b4
+wait 150
+touch 122 130
+key down 2
+type e4f5
+type c3b4
+type f7f8b
+type f6d5
+key ok
+type f7g7
+type b3b2
+type e3c2
+type db6ef
+type f8e7
+type h7h6q
+type d7b6
+type nx1
+key bksp 5
+type m
+key down 0
+key enter
+key down 5
+key enter
+type f6g7
+type d4c4
+type f7h7
+type c6e7
+type d8d7
+type d3d2n
+type c4c5q
+type b1c3
+key ok
+type b3b4
+type f8e7
+type h7h5n
+type a1a1
+type c7c6q
+type x
+type f4f3
+type d8d7
+type b8a8
+type d1h5
+type g7g5r
+key enter
+type b7a7
+key up 3
+key right 1
+type b1c3
+type d4e6
+type e3b3
+type c7b6b
+type h1g2
+type a1b1
+type xfeq6
+key left 1
+key enter
+type e3e4q
+type b8c6
+type b3
+type d3a3
+type d1b3
+type g1f3
+key ok
+wait 150
+touch 135 80
+type e8d8
+type f2e1
+type e2g3
+wait 150
+touch 264 58
+wait 150
+touch 150 53
+type g5h6
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+key ok
+key up 3
+type f8g8
+type d4d3
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+key bksp
+chord m
+key down 1
+key enter
+type h4h3n
+type c7d7
+key down 2
+type f8e7
+type a6a5
+type g5g6n
+chord m
+key down 3
+key enter
+type e6u
+key enter
+type g8f6
+type f5g5
+type e5c6
+type d4d3n
+type b2c3b
+key ok
+type b8c6
+type b6a7
+type e6d5b
+wait 150
+touch 30 136
+type 1bb
+type e3c4
+type 8b2uq
+wait 150
+touch 1 144
+type g1h1
+key left 3
+type f4f5
+type e3c2
+type d8d7
+type g1f3
+type d2c4r
+type c6d4
+type b7b8
+type g1f1
+wait 150
+touch 195 196
+type f1c4
+type e2c4
+type a7b8
+key left 4
+type u8b
+key ok
+type e8c8
+wait 150
+touch 129 51
+type e8g7
+type d3f4
+type b5b4b
+type 8bq
+type d2d3n
+type c1b3
+type c5b6b
+type a4a2
+type g8f6
+type f1c4
+type h5h6
+wait 150
+touch 275 107
+wait 150
+touch 56 210
+key up 4
+type c7c6
+key bksp
+key left 1
+type f1e2
+type b7c6
+type h1h2
+type b2
+wait 150
+touch 238 173
+type h2h3b
+type d6e4
+type c6d4
+type e6e7b
+type e6f4
+type f1c4
+type c5d6
+type d3d4
+type h8g8
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+key left 1
+type d8h4
+type d6b5
+key left 3
+type g2e3
+type d7a7
+type g2h2
+type r
+type e3d2
+type g8f6
+key left 3
+type g3g2n
+type f5h5
+key ok
+type b6e6
+type e8g8
+type e2e1n
+type e4e5q
+type c7c6
+type b8b8
+type d8d7
+type a7c8
+type e2g1
+type e8c7
+type d8d7
+key right 4
+type c6c5
+type e7e8
+type d4d3n
+type e5g7
+type f3e4n
+type h8h6
+type f4h4
+type a6a8
+key down 2
+key ok
+type d7b8
+type f3f2
+type g2g4
+type a5b3
+key enter
+type uz
+type h8f8
+key enter
+type r8x7
+type b4a5
+type h7h8n
+type f7e6
+type b3b4n
+key bksp 5
+type m
+key down 6
+key enter
+key down 3
+key enter
+type a5b3
+type f3g2
+key right 3
+key down 3
+type c5c6n
+type a5b5
+type e4g6
+type f3e5
+key right 2
+type b
+type d6b7
+key bksp
+key up 2
+type d8d7
+key up 3
+type c7c8n
+type g3h4
+type b1a1
+type g7h8b
+type b5a3
+type g2f1r
+chord m
+key down 3
+key enter
+type e6f4
+type d1f3
+type h75e
+type 46
+type e8d8
+type d4c2
+type a4a3r
+type c1e3
+type h2h1
+type f3f4
+type e3c4
+chord m
+key down 1
+key enter
+type e3c5
+key ok
+type d6d8
+type a6d6
+wait 150
+touch 248 231
+type c2c1
+type g7h8
+type c4c3n
+type b4a6
+key bksp 5
+type m
+key down 0
+key enter
+key down 1
+key enter
+type f4e4
+type a2a1
+type c6c7r
+type h2h3r
+type h7h6
+type b7a5
+key down 4
+type h3g2
+chord m
+key down 2
+key enter
+key enter
+type f3h2
+key down 1
+type xf
+type g2g1
+type b6a7
+type e2f3
+type c7a8
+type f5e4
+key down 3
+type h2h4
+key down 1
+type g3h3
+type e6f7
+type h1g3
+type h5h4
+type d1d2
+wait 150
+touch 258 59
+key ok
+chord m
+key down 1
+key enter
+type g3g4q
+key ok
+type e4d4
+type c5e6
+type d7c8
+type c
+wait 150
+touch 313 54
+key bksp
+type d3f5
+key ok
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz6.bmp
+type b3b2b
+type f8g8
+type f5f4
+type d8d7
+type c2b1
+type c4a6
+type d2c1b
+type d1h5
+type f6e7q
+key bksp 5
+type m
+key down 6
+key enter
+key down 4
+key enter
+type c7c6
+type e3c4
+type g8f6
+type d8f7
+type h1g2
+type e8d8
+type g8f6
+key left 1
+type g2g3b
+type qbr8e
+wait 150
+touch 222 168
+type d5d4q
+type g7g5r
+type f7f5r
+type h4h5q
+wait 150
+touch 30 115
+key left 3
+wait 150
+touch 302 33
+type d2c3q
+type h2h5
+type b5d6
+type d2d3b
+type a6b7
+type c6c5q
+type d2d3n
+wait 150
+touch 132 195
+key enter
+type a2a4q
+type d1a1
+type e2g4
+type a2a3b
+type a3a6
+type g1f3
+key ok
+type b2a1
+type b6d5
+type d1d2
+type b1b1
+type e1f1
+type h6h8
+key up 1
+type f4f3
+chord m
+key down 1
+key enter
+type b4a5
+type d8a8
+type z
+key up 4
+type b2b4r
+type c6b7b
+key down 2
+type h1g2
+type d5b4
+type g3g4b
+type f7g8
+key down 4
+type d7d8r
+type b7b5q
+type c8b6
+type c6a6
+type h8h7
+key bksp
+key down 2
+type b8a7
+key down 1
+type b4a3
+type a2a1
+type 56
+type g8f6
+type d1d2
+type g6f5
+type d7f8
+type a7a6b
+type d8d7
+type f3e5
+key left 1
+key right 3
+type f8e6
+key ok
+type e1f1
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type c8e6
+type c3d1
+type c4c5
+type f6f7
+type a3a3
+key ok
+key down 3
+type d3f2
+type f2f3r
+type c1e1
+type b2a4
+key up 2
+key ok
+type r3x8g
+type b8c6
+wait 150
+touch 206 191
+wait 150
+touch 67 56
+type h3h6
+key enter
+type c4c5
+type b8c6
+type h2g1
+type a4b4
+type h3h5
+type e1d1
+type r285c
+type c1e3
+type h2e2
+key left 3
+type g3h3
+type g6f7
+type h5f7
+type h7h6
+type f5f1
+type h6f5
+type f4e4
+type d5f4
+type a3a4b
+type c7c5b
+type b2b3
+type c8c8
+type e3e4b
+type e8c8
+type h5h1
+type g4g3
+type g3g2
+wait 150
+touch 114 113
+key left 4
+type d1d2
+key ok
+type d7d6b
+key right 3
+type b4d6
+key right 1
+type a5a4n
+type d7d6r
+type f1c4
+type b8c6
+type b5a4
+type g3h4b
+type g1f3
+type d6d7n
+type g5h7
+type b4b1
+key up 4
+key down 2
+chord m
+key down 1
+key enter
+chord m
+key down 3
+key enter
+wait 150
+touch 139 16
+type b2c1
+type e1g1
+type e8c8
+type h2g2
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type hd1d6
+key bksp
+type nzz
+type g8f6
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type f1c4
+type g7g6
+key left 1
+type c1e3
+type d6c6
+type 2aadf
+type gqf
+key bksp 5
+type m
+key down 1
+key enter
+key down 1
+key enter
+type a2a1r
+type f1e1
+type d3d6
+key down 1
+type b2e2
+type b3b4n
+type h4h3b
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type a5a6
+type c2c3
+type b1a1
+type g4g5n
+type d4e5
+type e8e7
+type g8f6
+type e2e4
+type g6h5
+type h5h4r
+key left 4
+type d3b4
+type f3g5
+key bksp
+type 345
+type f7f5
+key bksp
+type g8f6
+type e7e6
+type f2h4
+key enter
+type a1a3
+type a5a6r
+type d1d2
+type b2b1
+type d5e4
+wait 150
+touch 269 202
+wait 150
+touch 23 228
+type 4hbe
+type f5g3
+type g5e6
+type e5f4n
+type c8e6
+type c7c8b
+type g2g5
+type e8c8
+type d8f7
+key up 3
+key ok
+type e8e8
+type e1g1
+type qx3
+key left 1
+wait 150
+touch 186 176
+key ok
+type d7e8
+type c2c1
+key left 3
+chord m
+key down 2
+key enter
+key bksp
+type f3f4r
+type b2c4
+type h3h1
+type b1c3
+key ok
+type c4c5r
+type e1g1
+key ok
+chord m
+key down 2
+key enter
+key left 3
+key down 2
+key left 1
+type c6c5
+type e1c1
+key left 2
+type 6z
+key down 2
+type x4e
+type b2a4
+wait 150
+touch 126 48
+type e6e7
+type d8h4
+type a2a1r
+key ok
+key down 3
+key left 3
+type h1h1
+key up 1
+type b8c6
+type d1h5
+key bksp
+type a5a3
+type d6b5
+type e8d8
+type f6f5
+type d2d1
+key left 1
+type r78r
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type a8b7
+type 5n1
+type d7d6
+type d8d7
+type e3e4q
+key bksp
+type h7h8
+type f6h8
+wait 150
+touch 118 4
+key left 1
+type b6b5r
+type baxqr
+type n24q
+type e2c3
+type c6d4
+key left 4
+type d2e1
+key left 1
+key right 2
+type h1g1
+type f5d4
+type h3h4r
+type f3g3
+type b8c6
+type f3h4
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type g5h6
+key up 3
+type 8
+type e8g8
+type d1h5
+key ok
+key up 3
+type d8d7
+type f5f4
+type c5b4q
+type h7h6
+type f2f5
+type g6h5
+type a6a5b
+type d1d2
+type a7b8
+key enter
+key ok
+type g3h5
+key enter
+type g2g3
+type c8e6
+type f6h6
+type g2h3
+type c8e6
+type h5h8
+type d1h5
+type a3a2
+key ok
+type c7e8
+type c1b1
+type f4f3
+type b8c6
+type f3e5
+type e2g3
+type e8c8
+key up 3
+type a6a8
+type h8h8
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+wait 150
+touch 273 24
+type h7h6
+key bksp
+type g3e2
+chord m
+key down 3
+key enter
+key left 1
+type 1
+type d3c4
+type d4e6
+type a7a5n
+type d6e6
+type d1d2
+type f8e8
+type f5f6q
+key right 1
+type a5b3
+type e1f1
+key up 2
+type a2a1r
+type f8h8
+type f6e4
+key bksp
+key ok
+type g8h8
+type e2e3q
+type c7c8n
+type g5g4b
+type b3b2n
+type f2f1
+type d8f7
+type d4d3r
+type h7h8b
+type f7e8
+type f8e7
+key left 2
+type e2e4q
+type d6f8
+type d1f1
+type g4f5
+type c3c4b
+type d6c5
+type f6g7
+type a5a4r
+key left 2
+type d7d8q
+type b8c6
+type c1d3
+key enter
+key left 3
+key up 1
+type h5h6r
+key left 4
+type e7d8q
+type d4d5b
+type e7f6
+type d4d5n
+type c1e3
+type c3d5
+type c5c4q
+type 5cb
+type a2d2
+type e7d5b
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+wait 150
+touch 22 16
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type g8f6
+type g8h8
+type f3e5
+key bksp 5
+type m
+key down 0
+key enter
+key down 3
+key enter
+type f1c4
+type a8c7
+type f1e2
+type d1h5
+type c6d4
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type c1e3
+type bz
+type h6h5
+type b1b1
+type d4e6
+type g6h7
+type a4a3q
+type a4a5q
+key ok
+type 7r
+type d1d2
+key bksp 5
+type m
+key down 3
+key enter
+key down 4
+key enter
+type h7h8q
+type g4g3r
+type a1c3
+wait 150
+touch 288 161
+type d5g5
+type f6e7n
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type a1a2
+key bksp 5
+type m
+key down 5
+key enter
+key down 2
+key enter
+type d6d7r
+type rc4
+type c8d8
+type h2h1q
+type g8f6
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+key up 2
+key bksp 5
+type m
+key down 5
+key enter
+key down 4
+key enter
+type c2c4r
+type b5a4
+type e5g6
+key bksp 5
+type m
+key down 5
+key enter
+key down 0
+key enter
+type a4a3
+type a1c1
+type d3e4
+type c1e3
+type c8f8
+type 2
+type e2e4b
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+type e5e1
+type c7e8
+type e4c6
+type e1g1
+key ok
+type e1g1
+key down 4
+type d8h4
+type e5b5
+type b2c3
+type b8d8
+type h6h5
+key right 4
+type d1d2
+type h3h5
+type a6a7q
+key down 3
+type g4h6
+type bu7u
+type d3d4
+wait 150
+touch 117 74
+type b2a4
+type g6g5r
+type a2c3
+type d2b4
+type f3e5
+type b8c6
+type b2b1
+type b1a2
+type d7c8
+chord m
+key down 0
+key enter
+type f2g2
+wait 150
+touch 284 169
+type f1e2
+key down 4
+type f7f8
+key right 4
+type e6h6
+type d7d5b
+type c1e3
+type 853
+key ok
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type g7h7
+type d8h4
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+key down 4
+type f8e7
+type f8e7
+key ok
+key up 4
+key bksp
+key left 4
+key enter
+type cn
+type b4a4
+type f3e5
+wait 150
+touch 264 7
+type e35
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+key ok
+type g4f3
+key enter
+type f5g6
+type 282qf
+key ok
+type 77g
+type a3a2
+type b1b2
+key right 1
+key ok
+type h8h6
+type b6b5q
+type b2c1r
+type d1e1
+key ok
+type a5a3
+key enter
+type e5e4
+type b8c8
+type a7a8
+key ok
+chord m
+key down 1
+key enter
+key ok
+key bksp
+type d4a4
+key bksp 5
+type m
+key down 2
+key enter
+key down 0
+key enter
+type h4h5
+type f6e4
+key right 3
+type h4h3n
+type g8e8
+type e5f6
+type a3a2r
+type g1f3
+type c2c1n
+type e7f7
+type a3a2
+type b4a5
+key ok
+type e2e3
+key left 3
+type h7h8
+type f2g3b
+type c2d4
+type h7
+type g8f6
+type b8c6
+type gnfc
+type g4g5
+type f8e7
+key bksp
+key ok
+type c6c5
+type c8f8
+key right 3
+type c2c3n
+type 51b
+wait 150
+touch 284 123
+type a7b8
+wait 150
+touch 300 92
+type b8b8
+type b3c1
+type f2f1b
+key left 3
+type b3e3
+key down 2
+type f8c5
+type c8a8
+type a3a2
+key right 3
+type f2e4r
+type a6a8
+type 4128r
+type f7g7
+type g1f3
+type c1a3
+type a4a1
+type c6b7q
+type a1a1
+type c7
+type g4g3
+type b5a6
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type f6e4
+type g7h6q
+type c5b4
+type zd
+type a3a4
+type e1c1
+type b5c6
+type f6e4
+type b2a1b
+key ok
+type e8g8
+key left 2
+type d2e1n
+type g7h8
+type g6f5
+type e3b3
+key up 3
+key left 3
+type h4h3
+type h6h6
+key up 1
+type g1f3
+key ok
+type h1g2
+type 4
+type e4g3
+key ok
+type d1h5
+wait 150
+touch 115 217
+type c1c4
+type g4g5
+key down 1
+type f2f1r
+type qhbff
+type h6h7
+type f3e4
+key down 3
+type b1e1
+type f3h3
+wait 150
+touch 284 95
+type h6h7q
+type h8g7
+type b7b5r
+type h6g7b
+key up 4
+type h4h3
+type b4a5
+key up 3
+key left 3
+type d4d3
+type d2d1b
+type g8e8
+key right 3
+type d1f2
+type g1g2
+key ok
+type a7a6b
+type d8d7
+key ok
+key right 3
+type g3h2
+type c6d4
+type b3b1
+type h2h4
+wait 150
+touch 39 65
+type e5d7
+key up 1
+type zgb
+key ok
+type h6h5
+type h3h2q
+key enter
+type f2d4
+wait 150
+touch 312 146
+type e6e7q
+key ok
+type b7b8
+key bksp 5
+type m
+key down 6
+key enter
+key down 2
+key enter
+type h3h4
+key bksp 5
+type m
+key down 5
+key enter
+key down 2
+key enter
+type 37u5x
+type g7g3
+type rx3xb
+type f3f1
+type g3f1
+key down 2
+type e3e2b
+wait 150
+touch 125 76
+type f5e5
+type f1e2
+type h7h8
+type d8h4
+type g
+type f1c4
+key right 3
+type d6d7b
+type f3e5
+type f2e1
+key bksp 5
+type m
+key down 1
+key enter
+key down 4
+key enter
+type c1e3
+wait 150
+touch 129 25
+type g4h6
+type b8c6
+type h2h3
+key left 2
+type e3d2
+type h7f8
+type a2b3
+type b3c3
+key up 3
+key right 2
+type a1c2
+wait 150
+touch 147 119
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type a5b4
+type f2f3q
+key down 2
+type a2a4
+key down 4
+type g1f3
+type e8h8
+type f6f7
+type b1c1
+chord m
+key down 0
+key enter
+type e1d1
+type e5c7
+key down 4
+type g6g7
+type d8a8
+type d7f8
+type d6c4
+key right 4
+type b6b2
+type a6c8
+type c7c5
+wait 150
+touch 174 150
+type c8e6
+key up 1
+type b6e6
+type f8c5
+type b7a7
+type d1h5
+type a2a1
+key up 2
+type g2g5
+key up 4
+type c1e3
+key ok
+type c7f7
+type a6a7
+type f3e5
+type gc
+type a7b8b
+type f7e6
+type c8a7
+type f1f2
+type f1c4
+wait 150
+touch 8 68
+key bksp 5
+type m
+key down 2
+key enter
+key down 4
+key enter
+type c6a7
+type b8c6
+type c7b5
+type c6d4
+type d3f2
+key right 1
+type h3h2r
+wait 150
+touch 194 184
+type e4e7
+key ok
+type e4d6
+type e6h6
+type b6a7q
+type e4f3
+key ok
+key right 2
+type a2a3
+type e3e4
+type d7a7
+type d6c8
+key ok
+type e1c1
+key right 3
+type b2c1q
+key left 2
+type f7f8
+wait 150
+touch 53 126
+type f7g5n
+key left 3
+type en
+type a3b4
+chord m
+key down 3
+key enter
+key up 3
+type g1h1
+type c3c4n
+type b6a8
+type e2e1
+type n55
+type a6a5
+type e3g5
+wait 150
+touch 312 159
+type b8c6
+key left 2
+key up 1
+key ok
+type e1g1
+key down 1
+key down 2
+wait 150
+touch 235 189
+type a7a8
+key left 4
+type cd
+type e1g1
+wait 150
+touch 289 187
+key up 1
+type g4g5n
+type h2h4
+key left 4
+type c5c6q
+type c7b8
+key right 3
+type b1b4
+type g7h8
+type c1b2
+type g3f2
+key ok
+type e2f3
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+type f4d6
+type f3e5
+type c6c5n
+type d6b5
+type f1g1
+type d7c5
+type h8f8
+key ok
+type g1d1
+type g6f5n
+type d1h5
+key left 2
+type d8h4
+type c6d4
+key ok
+type f3d2
+type a7b8
+type z845
+type c5c6q
+type h6h5
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 1
+key enter
+type a3a4q
+type e4e5n
+wait 150
+touch 249 90
+key up 1
+key bksp
+key up 1
+type a3a2q
+key left 1
+type b4a6
+key down 3
+type h8f8
+wait 150
+touch 161 47
+key right 2
+type e6e5q
+type 6b
+type f1c4
+type g5e4
+key bksp 5
+type m
+key down 0
+key enter
+key down 5
+key enter
+type b1a1
+type d1d2
+key down 1
+key left 4
+type d6e5
+type e4e5
+type b1b1
+chord m
+key down 0
+key enter
+type d3d2
+key bksp 5
+type m
+key down 3
+key enter
+key down 5
+key enter
+type ur
+type d1h5
+key right 1
+type d5d8
+type e5e6r
+key down 3
+type c8e6
+key down 3
+type b7c8
+type c1d2
+key right 2
+type f8e7
+type 4cee8
+type xce
+type e8b8
+type e7g8
+type e1c1
+type f3d4
+key enter
+type f1c4
+type c1e1
+type 7f
+type c6d4
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+type h3g2
+key left 3
+key ok
+type a7b8r
+type d2e1
+type g7g6n
+wait 150
+touch 218 227
+type nqbnn
+wait 150
+touch 98 7
+type d7d6
+key up 2
+wait 150
+touch 10 114
+type e4d6
+type b1c3
+type a5a4q
+type c6b7
+type e1d1
+type c6d4
+key bksp
+type b8c6
+type d3e1
+type b5a4n
+key up 1
+key up 4
+wait 150
+touch 10 43
+key bksp 5
+type m
+key down 5
+key enter
+key down 1
+key enter
+type e7c8
+type b7a7
+type d8d7
+key ok
+type e6f5
+type e1g1
+type g7g5b
+type qrz8
+type c3d2
+type b6d8
+type d7c6
+type a7a8
+type e6e7
+type h7h7
+type f6e4
+key ok
+type f4g2
+key right 1
+type c5b5
+wait 150
+touch 6 32
+wait 150
+touch 77 88
+key down 2
+key bksp
+type c6c5
+type f1c4
+type c2b2
+wait 150
+touch 181 235
+type g6g5
+key down 3
+type g6g5
+type f6f5q
+type rb
+type 1ebb
+type d1h5
+key ok
+type h6h7
+type h5g6
+type f7h6
+type c2c1b
+key right 2
+type b1c3
+type b4b5r
+type d6c6
+type g7g8
+type h2g1
+type h6g4
+key left 1
+key left 4
+type g3g2
+key ok
+type d6f8
+type a6b6
+type c8e6
+type e7f8r
+key up 4
+type d5c4b
+wait 150
+touch 58 1
+type a5a1
+key bksp 5
+type m
+key down 0
+key enter
+key down 2
+key enter
+type c7c5r
+type f1h3
+type f6e7b
+type h8g8
+type e5f7
+key ok
+type g3e5
+type b2a3
+key left 3
+type e1g1
+key bksp 5
+type m
+key down 2
+key enter
+key down 5
+key enter
+type f7g5
+key ok
+type g2g3q
+type d5d4r
+type e3e2q
+type f7f6n
+key left 3
+type nuxx
+type e8g8
+type f3e5
+type h5g3
+type f1c4
+key bksp
+type d1h5
+type h8h8
+type f5e7
+key down 3
+type rx
+type f8e7
+type d1h5
+key bksp 5
+type m
+key down 0
+key enter
+key down 4
+key enter
+type c2c3r
+type 1
+key bksp 5
+type m
+key down 0
+key enter
+key down 5
+key enter
+type e6e5
+type h3g3
+type b8e8
+key right 4
+type g5g4b
+type cx2a
+type g2g5
+key up 1
+type f1e2
+type c3d5
+key left 2
+type z5
+type f4h3
+type d4d5
+key enter
+key ok
+chord m
+key down 3
+key enter
+key down 2
+type e5e4
+type e1g1
+type r1
+key up 3
+key right 1
+wait 150
+touch 170 44
+type f1c4
+key bksp
+type e1f1
+type e2e3n
+wait 150
+touch 157 92
+type g5g6r
+type b7b6b
+type c7b5
+type f5f4
+type e2g1
+type d3f4
+key enter
+type e2e3b
+key left 1
+type g3g2
+key up 3
+key left 4
+type b7b6
+type d5d6b
+type b8c6
+type b1c3
+type d4b6
+type rh
+type b7b5q
+key bksp
+key down 2
+type e1d3
+type e1g1
+type d8h4
+type c4b5
+type e8e7
+type f4d6
+type b5a6
+key bksp 5
+type m
+key down 1
+key enter
+key down 2
+key enter
+chord m
+key down 2
+key enter
+type rdb
+type c6d4
+type a3d3
+type c4a3
+type c5c4n
+type b5b6n
+type f7f6r
+key right 4
+key down 4
+type h6h6
+key right 2
+key bksp
+type d1d2
+type g1h1
+type h6h5b
+key down 3
+type d6c7
+type e2f4
+key right 3
+type b2b1
+type f8f7
+type d7d6q
+key enter
+chord m
+key down 3
+key enter
+type f8f8
+wait 150
+touch 174 202
+type e1g1
+chord m
+key down 0
+key enter
+key bksp 5
+type m
+key down 0
+key enter
+key down 2
+key enter
+type b5a5
+type 43a
+key ok
+key ok
+type e8g8
+type e4e3
+key left 2
+type e3g2
+key up 2
+type b6a7
+key ok
+type c7b6b
+wait 150
+touch 165 216
+type a3a4
+type f2f1r
+type a4a3
+type d7d5r
+type g6f7q
+type c3d5
+type f1e2
+type a1
+key ok
+type h4h2
+type g1f3
+type f5g4r
+type e8g8
+type c6
+type f8e7
+type f6f2
+type h6e6
+key right 4
+key up 2
+type d2c2
+type f1e2
+type f5f4
+type b18
+key right 4
+key left 4
+type h6h7r
+type e8g8
+type c1e3
+key ok
+type e5e8
+type b3d2
+type a5b5
+type b8a8
+type b5b6
+type d1h5
+key left 4
+type b5d6
+type f6e4
+type f8c5
+key ok
+type z41
+type f8g8
+key ok
+key ok
+type f3d2
+type d8c8
+wait 150
+touch 241 148
+wait 150
+touch 312 66
+type h3h1
+key up 4
+key up 2
+type e3g5
+type b2b1
+type g7f5
+type f3e5
+type f8c5
+key up 2
+type c4b5b
+type b6a8
+type b8c6
+type h4e4
+type b4b5n
+key down 2
+wait 150
+touch 90 21
+type c5e6
+type g7g5r
+type c4d3
+chord m
+key down 2
+key enter
+type d8h4
+key down 3
+key down 2
+type f7f5
+type c7e8
+key enter
+wait 150
+touch 136 221
+key down 1
+key enter
+type g3h5
+type c2b1
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+key bksp 5
+type m
+key down 3
+key enter
+key down 0
+key enter
+type f6f5b
+type e2f1q
+key ok
+type d4e3
+type f1c4
+type c4c3n
+type c2c5
+type g1f3
+key bksp
+type d6c6
+type h6h5
+type f1e2
+type g7g5r
+key bksp 5
+type m
+key down 4
+key enter
+key up 5
+key enter
+type f6e4
+type c6c5q
+key down 3
+type b4c4
+type e5f3
+type g2g1q
+type f4e5
+type d1h5
+type e1c1
+type h2h4n
+type b5e5
+type h5h6r
+type 77q
+key ok
+type c8e6
+type b5b6r
+key up 3
+type d8h4
+type e1c1
+key up 1
+key bksp
+type f8e7
+type c4e5
+key bksp
+type e7d8
+type e8g8
+type f8h8
+type g8g8
+type c5d6
+key ok
+key up 3
+key down 3
+type b4a6
+type f7f8
+type f8e8
+key enter
+type b8c6
+wait 150
+touch 173 197
+key up 1
+type d2d1
+wait 150
+touch 180 17
+type 7xa
+key enter
+key left 3
+chord m
+key down 0
+key enter
+type b1c1
+type c6b7n
+key left 2
+type d5f6
+key enter
+wait 150
+touch 240 154
+key bksp
+type g7g5r
+key ok
+type b2c1b
+type e4e3
+type h7h8
+type f8e8
+type c5c4r
+key left 4
+type d3c1
+chord m
+key down 1
+key enter
+key bksp
+key bksp
+key down 2
+type b8c6
+key ok
+type e1d2
+type g4e3
+key ok
+key left 1
+type d8h4
+wait 150
+touch 275 76
+key left 4
+type b3b2b
+type h6h8
+type g6f7
+key up 2
+type b7c6q
+type e7e5
+type h5h7
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type g2h4
+key ok
+key right 2
+type e1g1
+type e6d5
+type c2a3
+type f4h4
+chord m
+key down 3
+key enter
+type g2e4
+key left 1
+type 426c
+type e3e2
+type g2g1
+type h2h3n
+wait 150
+touch 91 55
+type 1a
+key right 4
+type e2f4
+wait 150
+touch 315 114
+type e8c8
+type b1c3
+key enter
+type h6h5
+type e5e6b
+type f8h8
+key down 2
+type h7h8
+key enter
+type c3a2
+key up 4
+key right 1
+type g1h1
+wait 150
+touch 171 206
+type a7c8
+type a6a6
+type d8d7
+type g3g2
+key left 2
+key ok
+type c8d6
+type d4d3r
+type a3a3
+key bksp
+type e8c8
+key left 2
+type h8g8
+type b
+type e3f5
+type d8h4
+type b8c6
+wait 150
+touch 251 142
+key enter
+type d8c8
+type d3d6
+key bksp 5
+type m
+key down 0
+key enter
+key down 0
+key enter
+type b2c1
+type d1d2
+key bksp
+wait 150
+touch 260 22
+type d8d7
+type c8d6
+key up 2
+type d3d4b
+type f2f1
+key ok
+type c1d3
+key up 3
+key right 1
+type b1b4
+type e6e5r
+type h1f3
+key bksp 5
+type m
+key down 2
+key enter
+key down 1
+key enter
+type e7e3
+key bksp
+type f3f2n
+type f1c4
+key left 4
+type d3d4b
+type c4b2
+type h7g5
+type d7d5n
+type f6e7
+type n84
+type e6e7q
+type c8a8
+type b2a3q
+type b4b7
+type g3g6
+wait 150
+touch 59 86
+chord m
+key down 2
+key enter
+type c4c5
+type a7b7
+type d6d7q
+key enter
+key ok
+type d2f1
+type a7
+type ha
+type a1
+type e7c8
+type c2c4q
+type e7d5
+type a5b7
+key enter
+type h4h5q
+wait 150
+touch 19 200
+type h4h5
+type f2h3
+key ok
+key ok
+key right 1
+type h4h3
+type h7h8
+wait 150
+touch 278 211
+type b3a2
+key bksp
+type c6d7b
+key ok
+type g4g3
+type e6f7
+type h1f3
+type h4h3
+type c2a4
+chord m
+key down 2
+key enter
+type e1c1
+type g5g4q
+type d6d2
+type g8f8
+type e7d8
+type f6h7
+key ok
+type e2d2
+type b6c5
+type a3b2
+type a6a5
+wait 150
+touch 287 150
+type a3b5
+key down 2
+type h1h1
+type b3a2
+type g6g7n
+type b1c3
+key left 4
+type a4b3
+type g5g6b
+type f1c4
+type d4e4
+type e3d4q
+key ok
+key up 4
+key right 3
+type c8b7
+type d6d7n
+type a46z
+type e3e2r
+key ok
+wait 150
+touch 199 22
+key ok
+key bksp 5
+type m
+key down 3
+key enter
+key down 3
+key enter
+type c6c7
+key ok
+type d1d2
+key left 4
+type f8c5
+key left 3
+wait 150
+touch 302 52
+type a5b3
+type c7a7
+type c4c5q
+type b5b6r
+key left 1
+wait 150
+touch 54 139
+type b5a7
+key ok
+type e1c3
+key bksp 5
+type m
+key down 1
+key enter
+key down 0
+key enter
+type b6b5
+type e5d7
+type d8d7
+key left 1
+type b3a4b
+wait 150
+touch 64 234
+type b1c3
+type f6f7q
+type f8e7
+type c3c2q
+type g7g6n
+type e3g4
+key left 3
+key down 2
+key enter
+type f3e5
+chord m
+key down 1
+key enter
+type e8c8
+type f8e7
+key right 3
+type h3h1
+type c4b4
+type h6g5n
+key enter
+key bksp 5
+type m
+key down 3
+key enter
+key down 2
+key enter
+type b7a8
+type a2a4
+key esc
+key esc
+wait 100
+key bksp 30
+type chess
+key enter
+wait 100
+shot sim/out/chess-fz7.bmp
+key esc
+end

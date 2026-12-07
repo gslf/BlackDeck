@@ -1,0 +1,19 @@
+# part 2, after a restart (no BD_MESH_BULK): same history, log file compacted
+wait 300
+type mesh
+key enter
+wait 300
+shot sim/out/i1-home.bmp
+key enter
+shot sim/out/i2-newest.bmp
+key left 400
+shot sim/out/i3-oldest.bmp
+chord d
+type y
+wait 100
+shot sim/out/i4-oldest-deleted.bmp
+key esc
+key down
+key enter
+shot sim/out/i5-dm.bmp
+end

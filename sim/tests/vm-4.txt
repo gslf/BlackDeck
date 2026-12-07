@@ -1,0 +1,42 @@
+wait 300
+type apps
+key enter
+wait 200
+shot sim/out/vm-e-empty.bmp
+key enter
+wait 100
+shot sim/out/vm-e-menu.bmp
+key enter
+wait 100
+type My Test 1
+wait 100
+shot sim/out/vm-e-new.bmp
+key enter
+wait 200
+key enter
+wait 200
+shot sim/out/vm-e-list.bmp
+key enter
+wait 200
+type Ada
+key enter
+wait 200
+shot sim/out/vm-e-run.bmp
+key enter
+wait 200
+type m
+key down 3
+key enter
+wait 200
+shot sim/out/vm-e-copied.bmp
+wait 2000
+key down
+type m
+key down 4
+key enter
+wait 100
+shot sim/out/vm-e-del.bmp
+type y
+wait 200
+shot sim/out/vm-e-after.bmp
+end

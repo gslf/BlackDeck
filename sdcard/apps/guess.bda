@@ -1,0 +1,61 @@
+# name: Guess
+# desc: Guess my number
+# author: BlackDeck
+# version: 1.0
+
+FILE = "/int/guess.txt"                 # the best score lives here
+best = num(load(FILE))                  # nil if there is no file yet
+
+fn cheer()
+  for i = 0 to 3 do
+    beep(600 + i * 200, 70)
+    sleep(90)
+  end
+end
+
+fn round()
+  local secret = rnd(100) + 1
+  local tries = 0
+  cls()
+  color(2)
+  print("I am thinking of a number, 1 to 100.")
+  color(0)
+  if best != nil then print("Best so far: ", best, " tries") end
+  print()
+  while 1
+    local s = input("Your guess: ")
+    if s == nil or s == "q" then return 0 end       # hold the ball = give up
+    local g = num(s)
+    if g == nil or g < 1 or g > 100 then
+      color(1)
+      print("  a number from 1 to 100, please")
+      color(0)
+      continue
+    end
+    tries += 1
+    local d = abs(g - secret)
+    if d == 0 then break end
+    if g < secret then write("  higher") else write("  lower") end
+    if d <= 3 then print(" - burning hot!")
+    elif d <= 10 then print(" - warm")
+    else print() end
+  end
+  color(2)
+  print()
+  print("  Got it in ", tries, " tries!")
+  color(0)
+  cheer()
+  if best == nil or tries < best then
+    best = tries
+    if save(FILE, best) then print("  New record saved.") end
+  end
+  return 1
+end
+
+while round()
+  print()
+  write("Again? (y/n) ")
+  k = key()
+  if k != 'y' and k != ENTER then break end
+end
+exit()

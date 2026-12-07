@@ -1,0 +1,4 @@
+wait 500
+stat
+shot boot.png
+end

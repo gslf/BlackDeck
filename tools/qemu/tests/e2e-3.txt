@@ -1,0 +1,152 @@
+type games
+key enter
+type 1
+key space
+wait 800
+key up
+wait 500
+key left
+wait 500
+shot g1
+stat
+key esc
+key esc
+key esc
+key esc
+type games
+key enter
+type 2
+key space
+wait 800
+key left 2
+key up
+key down 4
+wait 1500
+shot g2
+stat
+key esc
+key esc
+key esc
+key esc
+type games
+key enter
+type 3
+key space
+wait 800
+key left 3
+wait 1500
+key right 5
+wait 1500
+shot g3
+stat
+key esc
+key esc
+key esc
+key esc
+type games
+key enter
+type 4
+key space
+wait 800
+key ok
+key right 3
+key down 2
+key ok
+wait 300
+shot g4
+stat
+key esc
+key esc
+key esc
+key esc
+type games
+key enter
+type 5
+key space
+wait 800
+key up 2
+wait 1500
+key down 3
+wait 1500
+shot g5
+stat
+key esc
+key esc
+key esc
+key esc
+# settings: every page, change values, save
+type setup
+key enter
+shot s0
+key enter
+shot s1
+key right
+key down
+key right
+key down
+key right
+shot s2
+key esc
+key down
+key enter
+wait 400
+shot p1
+key esc
+key down
+key enter
+wait 400
+shot p2
+key esc
+key down
+key enter
+wait 400
+shot p3
+key esc
+key down
+key enter
+wait 400
+shot p4
+key esc
+key down
+key enter
+wait 400
+shot p5
+key esc
+key down
+key enter
+wait 400
+shot p6
+key esc
+key down
+key enter
+wait 400
+shot p7
+key esc
+key down
+key enter
+wait 400
+shot p8
+key esc
+key down
+key enter
+wait 400
+shot p9
+key esc
+key down
+key enter
+wait 400
+shot p10
+key esc
+key esc
+key esc
+type keys
+key enter
+shot k1
+key esc
+key esc
+chord space
+shot go
+key esc
+stat
+shot end3
+end

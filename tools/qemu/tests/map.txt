@@ -1,0 +1,28 @@
+# MAP on the emulated chip: built-in map only (no SD there), float and double maths on Xtensa
+stat
+type map
+key enter
+shot m1
+type g
+type rome
+key enter
+shot m2
+type +
+type +
+type +
+key up 3
+key left 2
+shot m3
+type -
+type -
+type -
+type -
+type -
+type k
+type test
+key enter
+shot m4
+type w
+key esc
+stat
+end

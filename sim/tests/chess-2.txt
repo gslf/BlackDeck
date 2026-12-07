@@ -1,0 +1,28 @@
+wait 200
+type chess
+key enter
+wait 200
+type m
+key down 4
+key enter
+shot sim/out/chess-2a.bmp
+key up 5
+key enter
+type m
+key down
+key enter
+wait 500
+shot sim/out/chess-2b.bmp
+touch 110 180
+wait 100
+shot sim/out/chess-2c.bmp
+touch 110 130
+wait 500
+shot sim/out/chess-2d.bmp
+type m
+key down 6
+key enter
+wait 1500
+shot sim/out/chess-2e.bmp
+key esc
+end

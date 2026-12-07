@@ -1,0 +1,43 @@
+wait 200
+type chess
+key enter
+wait 200
+type m
+key down 2
+key enter
+type e2e4e7e5g1f3b8c6f1c4f8c5e1g1g8f6d2d4e5d4e4e5d7d5
+shot sim/out/chess-4a.bmp
+type e5d6
+shot sim/out/chess-4b.bmp
+type m
+key down 2
+key enter
+type f2f3e7e5g2g4d8h4
+shot sim/out/chess-4c.bmp
+type e2e4
+shot sim/out/chess-4d.bmp
+type u
+shot sim/out/chess-4e.bmp
+type m
+key down 2
+key enter
+type a2a4b7b5a4b5a7a6b5a6c8b7a6b7d7d6b7a8
+shot sim/out/chess-4f.bmp
+type n
+shot sim/out/chess-4g.bmp
+type h7h5g2g4h5g4h2h3g4h3g1f3h3h2f3g1
+wait 200
+touch 191 172
+wait 300
+touch 167 196
+wait 100
+shot sim/out/chess-4h.bmp
+key down
+key enter
+shot sim/out/chess-4i.bmp
+type m
+key down 5
+key enter
+shot sim/out/chess-4j.bmp
+key esc
+end

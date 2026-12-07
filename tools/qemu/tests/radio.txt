@@ -1,0 +1,16 @@
+type setup
+key enter
+key down 3
+key enter
+key right
+wait 6000
+shot w1
+stat
+key esc
+key down
+key enter
+key right
+wait 6000
+shot b1
+stat
+end

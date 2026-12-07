@@ -1,0 +1,1513 @@
+wait 300
+type mesh
+key enter
+type s
+key right
+key down
+key right
+key bksp
+wait 300
+mesh demo
+wait 6500
+type m
+key right
+key up
+type n
+key up 9
+type +
+type -
+type w
+type -
+key right
+key left 6
+type +
+type w
+key down
+type +
+type -
+type n
+type n
+type -
+key down
+type -
+type w
+type n
+type +
+key left 6
+type -
+key down
+key up 9
+key up 9
+key left 6
+type +
+key left 6
+key left 6
+type n
+type +
+key down
+type +
+type w
+key up
+key left
+type n
+key up
+type w
+type -
+key left 6
+key left
+type w
+key up 9
+key up
+type -
+key left 6
+key left 6
+key up 9
+key down
+key right
+type -
+type w
+type +
+type -
+key left 6
+type +
+key left 6
+key down
+type c
+key up 9
+type w
+type n
+type +
+key right
+type c
+key left 6
+type c
+key right
+key left
+key down
+type +
+key up
+type +
+type +
+key down
+type -
+key left 6
+key left
+type w
+type c
+key right
+type +
+type c
+key left
+key left 6
+type -
+type -
+type w
+type n
+key up
+type +
+key right
+key up
+type c
+type n
+type +
+key up 9
+type -
+type +
+type w
+key left 6
+type +
+key right
+key right
+type +
+key right
+key left 6
+type c
+key left 6
+type +
+type c
+type -
+type -
+key left
+type c
+type +
+key up 9
+type -
+type +
+type +
+type +
+key left
+key up 9
+key left 6
+key up 9
+type c
+key left
+type +
+type n
+key up 9
+key right
+type +
+type c
+key right
+key up
+key left 6
+type -
+type c
+type +
+key down
+type +
+key left
+key up
+type +
+key down
+type n
+type n
+type c
+type -
+key up
+type c
+type n
+type w
+key left
+key up
+type n
+type w
+key left
+type +
+type n
+key right
+key up 9
+type n
+key down
+key up
+type -
+key up
+key up
+key down
+key up 9
+key down
+type +
+type c
+key left 6
+key up
+key left
+key left
+type +
+key up
+type n
+type w
+key right
+key left 6
+key left 6
+key right
+key up
+type +
+type w
+key left 6
+key up 9
+key up 9
+type +
+type +
+type c
+type +
+key up 9
+type +
+type w
+type n
+type n
+type n
+type n
+type -
+type c
+key up 9
+type n
+type +
+key down
+type -
+key down
+type c
+key up
+type -
+key right
+key left 6
+type +
+type -
+type +
+key left 6
+key up
+type w
+type -
+key right
+key left 6
+type +
+type -
+key down
+key left 6
+type n
+key up
+key up 9
+key left
+key right
+key left 6
+key right
+type c
+type -
+type -
+type c
+type c
+type c
+type c
+key left
+type -
+key up
+type -
+type +
+key right
+type +
+key left
+type c
+type +
+key up
+type w
+type +
+key down
+type w
+key right
+key up
+type +
+type w
+type +
+type +
+type w
+key left
+key up 9
+type -
+type +
+key left
+type w
+key right
+key up
+key right
+type +
+key down
+type w
+type w
+type +
+type w
+key right
+key up 9
+key down
+key left 6
+type +
+type +
+type +
+key down
+type +
+key down
+type n
+type +
+type +
+key down
+key down
+type w
+type c
+key right
+type +
+type +
+type +
+type +
+key left
+type c
+key left
+key down
+type +
+key left 6
+key right
+type c
+type +
+type +
+key right
+key right
+type -
+key down
+type -
+key down
+type c
+key down
+key right
+key down
+type c
+key left 6
+key left 6
+type +
+type c
+key up 9
+key right
+type +
+key up 9
+type -
+key up 9
+type -
+type n
+type +
+type +
+type +
+key down
+type c
+key up
+type n
+type +
+key up 9
+key right
+type -
+type +
+type +
+type n
+type c
+type n
+type +
+type -
+type +
+key up
+key up
+key up
+type +
+key up
+key left 6
+type c
+type +
+key up 9
+key up
+key left 6
+key left 6
+type c
+key up 9
+key right
+key up
+type w
+type w
+key up
+type +
+type +
+type +
+type +
+key up 9
+type -
+type w
+type +
+key up
+type n
+key down
+key down
+type +
+key left
+key down
+key left
+type w
+key down
+type +
+key left 6
+key right
+key left
+type w
+type n
+key up
+type +
+type +
+key right
+type c
+key up 9
+key left 6
+type w
+type n
+type w
+key up
+type w
+key up
+type w
+type w
+type +
+type c
+type +
+key up
+key left 6
+type +
+type +
+type +
+key up
+key up
+key up
+type c
+key left 6
+type +
+type -
+type w
+type +
+key right
+key up 9
+type w
+type w
+type w
+type c
+type +
+type +
+type -
+type w
+type +
+key down
+key down
+key left
+type +
+type +
+type -
+type w
+type c
+type w
+type +
+type +
+type -
+type c
+key right
+key left 6
+type w
+key left 6
+type w
+key down
+type +
+key left
+type c
+type w
+type w
+type +
+type c
+type w
+key down
+type +
+type w
+key left
+type w
+key down
+type c
+key up
+type n
+type -
+type n
+type c
+key right
+type -
+key up 9
+key down
+type n
+type -
+key down
+key up 9
+key left
+type +
+type -
+type +
+key up
+type +
+key up 9
+key up 9
+key right
+key up
+key left
+key up
+type c
+key down
+type +
+type -
+type n
+type c
+key up
+key up 9
+key down
+key up
+type +
+type n
+type w
+type n
+key right
+type n
+key down
+key right
+key right
+type -
+type +
+key right
+type +
+key right
+type w
+type c
+type c
+type +
+type +
+type n
+key right
+type w
+key left 6
+key left
+type w
+type -
+type -
+type +
+key down
+type -
+type -
+key left
+key left
+type +
+type +
+key up
+key left
+type +
+key up
+type n
+key up 9
+key left
+type n
+key up
+type w
+type w
+key left 6
+type c
+type +
+key right
+type -
+key left
+type +
+type +
+type +
+key up
+type n
+type -
+key left
+type +
+key up 9
+type -
+type +
+key left
+type -
+key left 6
+key down
+type -
+key left
+type -
+type c
+type +
+key right
+type w
+type n
+key left
+key left 6
+key up
+type +
+type w
+type +
+key down
+type -
+key up
+key left
+type +
+key up
+key down
+key left
+key up 9
+key left
+type w
+type +
+key down
+key left
+type c
+type w
+key up 9
+key up
+key left
+key right
+type +
+type +
+key left
+type +
+type +
+type +
+type +
+type w
+type w
+key down
+type w
+type c
+key down
+type c
+type -
+key up 9
+key up 9
+type n
+key up 9
+type c
+type w
+type n
+type w
+key left
+type +
+key down
+key down
+key right
+key down
+type +
+type +
+key up 9
+key up
+type n
+key right
+type +
+key up
+type +
+type -
+key up 9
+type +
+key left
+type n
+key up
+type +
+type -
+key up 9
+type n
+type w
+key up 9
+key left
+key left 6
+key down
+type +
+key left
+type +
+type c
+key up
+key up
+key left
+type c
+type +
+key left
+key right
+key right
+type w
+key right
+key down
+type +
+key left
+key down
+key right
+key up
+type +
+key right
+type n
+type -
+type c
+key left
+type w
+key up 9
+key down
+key down
+type w
+type +
+type +
+type -
+key left
+type -
+key up
+type n
+key left 6
+type +
+type n
+type +
+key left
+key left
+key up 9
+key down
+type -
+key left 6
+type w
+type +
+key up
+key up 9
+type +
+type +
+key left 6
+type n
+type +
+key right
+type +
+type c
+key up
+key left
+type +
+key left 6
+key up 9
+key up
+type +
+type +
+type w
+key up 9
+type n
+type +
+type +
+type +
+type w
+key up
+type w
+type +
+type w
+key left 6
+type +
+type +
+key up 9
+key left 6
+type +
+type +
+key up 9
+type +
+key up 9
+key down
+type -
+type +
+type +
+key up
+key up 9
+key right
+type -
+type n
+type c
+type w
+type +
+key up 9
+type +
+key up 9
+type w
+key up 9
+key down
+type c
+key left
+type +
+type c
+type +
+type -
+type +
+type w
+type w
+type -
+key up 9
+type w
+type -
+type +
+type +
+type c
+key left
+type +
+type -
+key left
+key down
+type +
+type +
+key down
+key down
+type +
+key up 9
+type c
+type c
+type n
+type -
+type c
+key up 9
+key left
+type +
+type +
+key left 6
+key up 9
+key up 9
+key down
+type -
+key left 6
+key up
+key right
+key left
+key up 9
+type +
+type +
+key left
+key left 6
+key left 6
+key up
+type +
+type c
+type +
+type c
+key left
+key up 9
+type -
+type +
+key down
+key up 9
+type c
+key left
+type +
+type w
+key left
+type c
+type c
+type c
+type +
+type -
+type w
+key down
+key left
+type -
+type c
+type +
+key left
+type c
+type -
+type w
+type c
+key left
+type n
+key down
+key down
+type -
+key left 6
+type -
+key up
+type +
+type w
+key left
+key right
+key up
+key left 6
+key up 9
+type w
+key left
+type -
+type +
+key right
+key down
+type c
+type c
+type n
+type +
+key up
+type +
+type c
+key up 9
+type c
+type n
+key left
+type +
+key up
+type n
+key right
+type n
+key right
+type -
+key right
+type +
+key right
+type +
+key right
+type n
+type -
+key down
+type +
+type +
+type +
+key left
+key left
+key right
+type -
+type n
+type n
+key left 6
+type -
+key right
+type n
+type +
+key left
+type +
+key left
+type -
+type +
+key up 9
+key left
+key up 9
+key up
+key down
+key left
+type n
+type w
+key right
+key down
+type +
+key right
+type +
+type n
+type +
+type +
+type +
+key up 9
+type n
+type w
+type w
+key down
+type +
+type -
+type +
+type +
+type n
+type c
+key left 6
+type +
+key up
+key up 9
+key left
+type c
+type +
+type w
+key up
+key up
+type c
+type n
+key right
+key left
+key left
+key left
+type +
+type +
+key up 9
+key left
+type n
+key up 9
+key down
+key left
+type c
+type w
+key up 9
+type n
+type -
+key up
+key up 9
+key up
+type -
+key down
+type w
+type +
+type c
+type w
+key down
+type c
+key right
+type +
+type c
+type n
+key up
+type w
+key down
+key down
+type -
+key up
+key right
+type w
+type -
+key right
+key down
+key right
+key left
+type +
+key left 6
+key down
+type +
+type +
+type n
+type n
+type n
+type +
+type w
+key down
+type n
+key left
+key right
+type +
+type +
+type c
+key left
+key left 6
+key right
+key up
+key up 9
+type w
+type w
+key up 9
+type +
+key down
+type -
+key left
+key down
+type n
+type n
+key up 9
+type c
+type n
+key left
+type +
+key up
+type +
+type n
+type +
+type +
+type +
+type c
+key left 6
+type c
+type +
+type -
+type n
+type w
+type c
+type c
+key down
+type +
+type -
+key down
+key up
+key up
+type w
+key up 9
+type -
+type +
+type +
+key up 9
+type +
+type c
+type -
+type w
+type +
+type +
+type +
+type +
+key up
+key down
+key left 6
+type +
+key up 9
+type +
+key left
+key up
+key up 9
+key left
+type w
+key up 9
+type n
+type +
+type +
+type -
+type -
+type -
+key left
+type w
+key left 6
+key down
+type n
+key left
+key down
+type +
+key left 6
+type +
+type +
+type w
+key left
+type c
+key left
+key right
+key up 9
+key down
+type c
+type w
+key down
+type w
+key down
+type +
+type n
+type +
+key up 9
+key left
+type +
+type +
+key down
+type c
+key up 9
+key up 9
+type n
+type -
+key left
+key down
+key up 9
+type n
+key right
+key down
+type c
+type +
+type +
+key right
+type +
+type n
+key right
+key up 9
+type n
+key down
+type +
+type +
+key left
+type +
+type w
+type -
+key down
+type c
+key down
+key left
+type +
+key down
+key down
+type c
+key down
+key left
+type +
+key left
+type -
+key left 6
+type c
+key left 6
+key up
+key down
+type c
+type n
+key up 9
+type +
+key left 6
+key up
+type n
+type +
+key down
+type +
+key left 6
+key up
+type n
+type +
+type +
+type +
+key up
+type n
+type c
+type +
+key right
+type +
+type -
+type -
+key up
+key right
+key down
+key up
+key up 9
+type w
+type +
+type c
+type +
+key left
+key up 9
+type +
+type n
+key right
+key right
+type c
+key up
+type -
+type +
+type -
+key left
+type -
+key right
+type n
+type -
+type w
+type +
+key down
+type n
+key right
+type +
+key left
+type +
+type n
+type -
+type +
+type +
+type c
+key down
+key right
+type w
+type c
+key down
+key right
+key right
+type +
+type c
+type +
+key up 9
+type n
+key down
+type +
+key up 9
+type +
+type n
+type +
+type n
+type +
+type c
+type -
+type +
+type +
+key left
+key down
+type +
+type -
+key left 6
+key right
+key right
+key left
+key right
+key left 6
+type +
+key left
+type +
+type +
+type +
+key right
+key left
+key left
+type +
+type +
+type +
+key left 6
+type +
+key up 9
+type -
+type +
+key down
+type -
+type c
+type +
+type c
+type +
+type n
+type +
+key left
+type n
+type c
+key up
+type c
+key up
+type +
+type +
+type +
+key left
+type +
+type +
+key up
+key left 6
+key down
+key right
+key right
+type c
+key right
+type +
+type +
+key left 6
+type -
+type w
+key down
+type n
+type +
+key up
+key down
+type n
+type -
+key up 9
+type +
+type c
+type w
+type w
+key right
+key up
+type n
+type -
+type -
+key left
+key left 6
+type -
+key down
+type -
+type n
+type c
+type +
+type c
+key up
+key down
+key up
+type n
+type c
+key left 6
+key up 9
+key down
+type +
+type w
+type +
+key up 9
+type +
+type -
+type +
+key left
+key left
+key left
+key left 6
+key left
+key right
+key left
+type +
+key left
+key down
+type c
+key down
+key up
+key down
+key down
+key up
+key left
+key left 6
+key down
+key right
+type -
+type n
+key left
+key down
+type w
+type w
+key down
+key up 9
+type +
+type -
+key up 9
+type c
+type +
+type -
+type +
+type c
+key down
+type c
+key right
+type +
+key left
+key down
+type -
+type +
+key down
+key left 6
+key left 6
+key down
+type -
+key right
+type w
+key up
+type c
+key left 6
+key left
+type +
+type +
+key up 9
+type +
+type -
+key up 9
+key left 6
+type +
+key left 6
+key right
+key down
+type +
+key right
+key right
+key up
+type +
+key down
+key left
+type +
+key left 6
+type +
+key up 9
+key down
+type +
+key right
+type n
+key up 9
+key right
+key up
+key left 6
+key left
+type -
+key down
+type +
+type +
+type c
+type w
+type c
+type -
+type n
+type -
+type +
+type n
+key up 9
+type w
+key up
+key up 9
+type w
+type -
+key up 9
+key up
+type n
+type +
+key left
+type n
+key left
+key up 9
+key left
+type n
+type +
+key left
+type +
+key left 6
+key right
+type n
+type n
+type +
+type +
+type +
+key right
+key up 9
+key down
+type n
+type +
+type n
+key down
+type +
+type n
+key up
+type n
+type -
+type -
+type n
+key left 6
+key right
+type c
+type +
+end

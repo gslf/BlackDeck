@@ -1,0 +1,21 @@
+# part 3, after another restart: one node (the contact), no messages; delete all nodes
+wait 300
+type mesh
+key enter
+wait 300
+shot sim/out/f1-home.bmp
+key enter
+shot sim/out/f2-chat.bmp
+key esc
+type n
+shot sim/out/f3-nodes.bmp
+key enter
+key down 6
+key enter
+key down
+key enter
+shot sim/out/f4-confirm.bmp
+type y
+wait 100
+shot sim/out/f5-nodes-empty.bmp
+end

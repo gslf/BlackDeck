@@ -1,0 +1,35 @@
+# long history, part 1: run with BD_MESH_BULK=3200 - the demo delivers 3200 channel messages
+wait 300
+type mesh
+key enter
+type s
+key right
+key down
+key right
+key bksp
+wait 500
+mesh demo
+wait 300
+shot sim/out/h1-home.bmp
+key enter
+shot sim/out/h2-newest.bmp
+key up
+shot sim/out/h3-select-newest.bmp
+key left 40
+shot sim/out/h4-back-40-pages.bmp
+key left 300
+shot sim/out/h5-oldest.bmp
+key up 5
+key right 3
+shot sim/out/h6-forward.bmp
+key right 400
+shot sim/out/h7-newest-again.bmp
+type still typing fine
+key enter
+wait 200
+shot sim/out/h8-sent.bmp
+key esc
+key down
+key enter
+shot sim/out/h9-dm.bmp
+end

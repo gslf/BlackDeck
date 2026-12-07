@@ -1,0 +1,4 @@
+x = 1
+print("before")
+y = [1, 2]
+print(y[5])

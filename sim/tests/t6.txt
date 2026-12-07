@@ -1,0 +1,24 @@
+type life
+key enter
+wait 1500
+shot sim/out/x1.bmp
+chord q
+key enter
+chord A
+type m
+shot sim/out/x2.bmp
+type e
+key enter
+wait 100
+shot sim/out/x3.bmp
+key esc
+key esc
+type files
+key enter
+type s
+key enter
+type a
+key enter
+type  
+shot sim/out/x4.bmp
+end

@@ -1,0 +1,36 @@
+# mesh on the emulated chip: no radio there, but identity, crypto, settings and UI are real
+stat
+# crypto known answers must match tools/mesh/kat.c run on the PC
+raw 1f
+wait 20000
+expect #KAT ed=e4030998 sig=68eaa100 ok=1 bad=0 x=c8feca81 sha=ddafa49f ccm=a4fc3881 mac=31cc350c
+type mesh
+key enter
+shot q1
+type s
+key right
+key down
+key right
+shot q2
+key bksp
+wait 1500
+shot q3
+type m
+shot q4
+type +
+type +
+type +
+key up 3
+shot q4b
+type +
+type +
+type +
+shot q4c
+stat
+key esc
+type n
+shot q5
+key esc
+key esc
+stat
+end

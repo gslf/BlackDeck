@@ -1,0 +1,6 @@
+stat
+fuzz 5000 1
+stat
+key esc 6
+shot fz
+end

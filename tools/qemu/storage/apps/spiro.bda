@@ -1,0 +1,63 @@
+# name: Spiro
+# desc: Spirograph curves
+# author: BlackDeck
+# version: 1.0
+#
+# There are no decimals in this language: sines come from a table of
+# 360 values scaled by 1000 (Bhaskara's approximation).
+
+sn = array(360)
+for a = 0 to 179
+  v = 4000 * a * (180 - a) / (40500 - a * (180 - a))
+  sn[a] = v
+  sn[a + 180] = -v
+end
+
+fn sin(d)
+  return sn[(d % 360 + 360) % 360]
+end
+
+fn cos(d)
+  return sin(d + 90)
+end
+
+fn shade(t, hue)                        # a colour wheel
+  return rgb(140 + sin(t + hue) * 115 / 1000,
+             140 + sin(t + hue + 120) * 115 / 1000,
+             140 + sin(t + hue + 240) * 115 / 1000)
+end
+
+fn figure()
+  local a = rnd(4) + 1                  # how fast the big wheel turns
+  local b = rnd(9) + a + 1              # and the small one
+  local ph = rnd(360)
+  local hue = rnd(360)
+  local cx = W / 2
+  local cy = (H - FH) / 2
+  rect(0, 0, W, H, BG)
+  for layer = 0 to 2
+    local r1 = (cy - 4) * (60 - layer * 14) / 100
+    local r2 = (cy - 4) * (40 - layer * 9) / 100
+    local px = 0
+    local py = 0
+    for t = 0 to 360
+      local x = cx + (r1 * cos(t * a) + r2 * cos(t * b + ph)) / 1000
+      local y = cy + (r1 * sin(t * a) + r2 * sin(t * b + ph)) / 1000
+      if t > 0 then line(px, py, x, y, shade(t + layer * 40, hue)) end
+      px = x
+      py = y
+      if t % 8 == 0 then
+        if inkey() then return end      # a key skips to the next figure
+        sleep(1)                        # lets the screen show the curve growing
+      end
+    end
+  end
+  text(2, H - FH, "wheels " + a + ":" + b + "   key:next  q:quit", DIM)
+end
+
+screen(1)
+while 1
+  figure()
+  k = key()
+  if k == 'q' or k == ESC then break end
+end

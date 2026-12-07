@@ -1,0 +1,685 @@
+wait 300
+type map
+key enter
+type g
+type 45.4642,9.19
+key enter
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+type +
+key left 4
+key right
+type -
+key right
+key down
+type +
+type +
+key left
+key up
+type -
+type g
+type 46.54,12.13
+key enter
+type +
+key right
+type +
+key up
+type -
+type -
+key left 4
+key up 4
+type +
+type +
+type c
+type +
+key left 4
+key up 4
+type +
+type -
+type +
+key up
+type +
+key right 6
+type g
+type 45.07,7.68
+key enter
+key up
+key right 6
+type c
+key up 4
+type +
+type +
+key up
+key down
+type g
+type 46.54,12.13
+key enter
+key down
+type +
+type g
+type 46.54,12.13
+key enter
+key up
+type +
+type +
+key left 4
+key left 4
+type -
+type -
+type g
+type 46.54,12.13
+key enter
+type g
+type 46.54,12.13
+key enter
+type g
+type 45.07,7.68
+key enter
+key up
+key left 4
+key right 6
+type c
+key up
+type +
+type c
+type +
+type g
+type 45.07,7.68
+key enter
+key down
+key left
+key up 4
+key down
+type +
+type -
+type +
+type -
+key right
+key left 4
+type +
+key left 4
+key left
+type g
+type 45.07,7.68
+key enter
+type g
+type 46.54,12.13
+key enter
+key down
+type g
+type 46.54,12.13
+key enter
+type g
+type 45.07,7.68
+key enter
+key left 4
+type +
+key right 6
+type +
+type +
+key left 4
+key right
+type g
+type 46.54,12.13
+key enter
+key down
+type -
+key left
+key left 4
+type +
+key right 6
+type +
+type c
+type +
+type g
+type 46.54,12.13
+key enter
+key up
+key up
+key up
+key left 4
+key up 4
+type +
+type g
+type 41.89,12.49
+key enter
+type g
+type 41.89,12.49
+key enter
+type +
+key left
+type -
+key left
+type g
+type 46.54,12.13
+key enter
+key right
+key left
+type +
+key up 4
+key up 4
+key left 4
+key right
+key left 4
+type g
+type 46.54,12.13
+key enter
+type -
+key up
+type g
+type 45.07,7.68
+key enter
+type -
+key down
+key down
+type -
+key right 6
+key up 4
+type g
+type 46.54,12.13
+key enter
+key right 6
+type g
+type 45.07,7.68
+key enter
+type -
+type +
+key right
+key up
+key left
+key up 4
+type -
+key up
+key right 6
+key left 4
+key left 4
+type +
+key up
+key right 6
+type g
+type 45.07,7.68
+key enter
+type +
+key up 4
+type -
+type -
+key right
+type +
+type g
+type 41.89,12.49
+key enter
+key left
+key up
+type g
+type 41.89,12.49
+key enter
+key left
+type +
+type c
+key left
+type -
+type +
+type -
+type g
+type 41.89,12.49
+key enter
+type +
+type -
+type +
+key up
+type -
+key up
+type +
+type c
+key left
+key up
+key up
+type +
+type g
+type 41.89,12.49
+key enter
+type -
+key left
+type c
+type g
+type 41.89,12.49
+key enter
+key up
+type -
+key up
+type g
+type 45.07,7.68
+key enter
+type +
+type -
+type +
+type g
+type 46.54,12.13
+key enter
+type g
+type 46.54,12.13
+key enter
+type +
+key up
+key up
+key up
+key down
+key right 6
+type g
+type 45.07,7.68
+key enter
+type c
+type g
+type 46.54,12.13
+key enter
+type +
+type +
+type +
+key up
+type +
+type +
+key up
+type -
+type +
+key up 4
+key down
+type -
+type -
+key right 6
+type +
+type g
+type 41.89,12.49
+key enter
+type +
+key left
+key left 4
+key right
+type c
+type +
+type -
+key up 4
+type c
+type g
+type 46.54,12.13
+key enter
+key right 6
+key left 4
+type g
+type 45.07,7.68
+key enter
+key left 4
+key left 4
+type g
+type 46.54,12.13
+key enter
+key up 4
+type c
+key left 4
+key left
+key left
+type -
+type g
+type 41.89,12.49
+key enter
+type -
+key up
+key right 6
+key right
+key down
+type +
+type -
+key right 6
+key left 4
+type g
+type 45.07,7.68
+key enter
+type g
+type 46.54,12.13
+key enter
+type -
+type c
+type +
+type c
+key up
+type -
+key right 6
+type -
+key right 6
+type g
+type 41.89,12.49
+key enter
+type +
+type +
+key left
+type g
+type 46.54,12.13
+key enter
+type +
+key left 4
+type +
+key right 6
+key up 4
+key left
+type -
+key down
+type +
+key down
+type g
+type 41.89,12.49
+key enter
+key up
+key left 4
+key left 4
+type -
+key right 6
+key right
+type +
+type -
+type -
+key right
+key up 4
+key right 6
+type g
+type 41.89,12.49
+key enter
+key right
+type g
+type 46.54,12.13
+key enter
+key up 4
+key up
+type g
+type 45.07,7.68
+key enter
+type g
+type 46.54,12.13
+key enter
+key left
+type +
+type +
+key left 4
+type +
+type g
+type 46.54,12.13
+key enter
+type c
+type +
+type c
+key left 4
+key down
+key down
+key left 4
+key up 4
+type g
+type 46.54,12.13
+key enter
+key up
+type +
+type c
+key right 6
+type +
+type g
+type 41.89,12.49
+key enter
+key up
+type -
+type +
+type c
+type g
+type 45.07,7.68
+key enter
+key right 6
+type -
+type +
+key left 4
+key up
+type g
+type 45.07,7.68
+key enter
+type -
+key right
+type c
+key left
+type -
+key left
+type +
+type -
+key up
+key up 4
+type +
+type +
+key right
+key right 6
+type +
+type g
+type 46.54,12.13
+key enter
+key left 4
+type +
+key left
+key right 6
+type -
+key left 4
+type g
+type 45.07,7.68
+key enter
+key down
+type +
+type g
+type 46.54,12.13
+key enter
+type +
+type -
+type g
+type 46.54,12.13
+key enter
+key down
+type -
+key up
+key right
+key up
+type +
+type g
+type 45.07,7.68
+key enter
+type g
+type 46.54,12.13
+key enter
+key right 6
+key up 4
+type -
+type -
+key left
+type c
+type g
+type 45.07,7.68
+key enter
+type -
+type c
+key down
+key left 4
+type g
+type 45.07,7.68
+key enter
+type +
+key right 6
+key left
+type +
+type -
+key left 4
+key left
+key up 4
+type +
+type +
+type c
+type g
+type 41.89,12.49
+key enter
+key up 4
+type -
+key down
+type -
+key down
+key right 6
+key left 4
+type g
+type 45.07,7.68
+key enter
+type +
+type g
+type 46.54,12.13
+key enter
+type g
+type 45.07,7.68
+key enter
+key right
+key left 4
+key left 4
+key left 4
+key left
+key up 4
+type g
+type 41.89,12.49
+key enter
+key right
+type c
+type c
+key left 4
+key left 4
+key left 4
+key down
+key left
+key up 4
+key left
+key up
+key right 6
+type g
+type 46.54,12.13
+key enter
+key down
+type g
+type 45.07,7.68
+key enter
+type g
+type 45.07,7.68
+key enter
+key left
+key left 4
+type g
+type 46.54,12.13
+key enter
+type +
+key down
+key left 4
+type g
+type 41.89,12.49
+key enter
+type g
+type 41.89,12.49
+key enter
+key down
+type c
+key left 4
+key up
+type -
+key down
+type +
+type -
+type -
+key left
+key left 4
+key right
+key down
+key left 4
+key right
+key right
+type +
+key down
+type -
+key left
+type +
+key up
+key down
+type c
+type g
+type 46.54,12.13
+key enter
+type +
+type g
+type 45.07,7.68
+key enter
+type g
+type 41.89,12.49
+key enter
+type g
+type 45.07,7.68
+key enter
+key left 4
+type g
+type 41.89,12.49
+key enter
+type +
+type -
+key left 4
+key right
+type g
+type 45.07,7.68
+key enter
+type +
+type g
+type 41.89,12.49
+key enter
+type g
+type 41.89,12.49
+key enter
+type g
+type 46.54,12.13
+key enter
+key left 4
+key right
+key down
+type +
+type c
+key up
+type g
+type 46.54,12.13
+key enter
+key left 4
+type c
+key right 6
+key right 6
+key down
+key right
+type g
+type 46.54,12.13
+key enter
+key left
+type c
+type g
+type 41.89,12.49
+key enter
+type g
+type 45.07,7.68
+key enter
+key right
+type g
+type 46.54,12.13
+key enter
+key left 4
+key right
+key up
+type c
+type +
+type -
+key down
+end

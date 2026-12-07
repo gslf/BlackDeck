@@ -1,0 +1,13 @@
+stat
+wait 75000
+stat
+shot off
+key down
+wait 500
+key down
+shot on
+stat
+type notes
+key enter
+shot after
+end

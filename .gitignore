@@ -1,0 +1,42 @@
+# --- build output -----------------------------------------------------------
+.pio/
+build/
+*.o
+*.elf
+*.map
+compile_commands.json
+
+# ESP-IDF: generated configuration (sdkconfig.defaults is the source of truth)
+sdkconfig
+sdkconfig.old
+sdkconfig.tdeck
+sdkconfig.qemu
+managed_components/
+
+# desktop simulator: binaries, screenshots, runtime storage
+sim/build*/
+sim/blackdeck-sim
+sim/out/
+sim/root/
+sim/root-*/
+
+# QEMU test runs
+tools/qemu/out/
+
+# web installer: firmware images are produced by tools/release.sh
+web/firmware/*.bin
+
+# --- large data that is generated or downloaded -----------------------------
+# OpenStreetMap / Natural Earth extracts and the map packs built from them
+maps-src/
+sdcard/maps/*.bdm
+
+# --- local tooling ----------------------------------------------------------
+.claude/
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+*.swp
+*~
+.DS_Store

@@ -1,0 +1,112 @@
+# name: Calc
+# desc: Integer calculator
+# author: BlackDeck
+# version: 1.0
+#
+# A tiny recursive-descent parser written in the app language itself.
+# Type an expression such as (12 + 30) * 2 - 100 / 7 and press enter.
+# The letter a stands for the last answer. An empty line quits.
+
+src = ""
+pos = 0
+err = ""
+ans = 0
+depth = 0
+
+fn peek()
+  while pos < len(src) and src[pos] == ' ' do pos += 1 end
+  if pos < len(src) then return src[pos] end
+  return 0
+end
+
+fn fail(msg)
+  if err == "" then err = msg end
+  return 0
+end
+
+fn factor()
+  local c = peek()
+  local v = 0
+  if c == '-' then
+    pos += 1
+    return -factor()
+  end
+  if c == '(' then
+    depth += 1
+    if depth > 12 then return fail("too many (") end
+    pos += 1
+    v = expr()
+    if peek() != ')' then return fail("missing )") end
+    pos += 1
+    depth -= 1
+    return v
+  end
+  if c == 'a' then
+    pos += 1
+    return ans
+  end
+  if c < '0' or c > '9' then return fail("number expected") end
+  while pos < len(src) and src[pos] >= '0' and src[pos] <= '9'
+    v = v * 10 + src[pos] - '0'
+    pos += 1
+  end
+  return v
+end
+
+fn term()
+  local v = factor()
+  while 1
+    local c = peek()
+    if c != '*' and c != '/' and c != '%' then break end
+    pos += 1
+    local r = factor()
+    if c == '*' then v = v * r
+    elif r == 0 then return fail("division by zero")
+    elif c == '/' then v = v / r
+    else v = v % r end
+  end
+  return v
+end
+
+fn expr()
+  local v = term()
+  while 1
+    local c = peek()
+    if c == '+' then
+      pos += 1
+      v = v + term()
+    elif c == '-' then
+      pos += 1
+      v = v - term()
+    else
+      break
+    end
+  end
+  return v
+end
+
+cls()
+color(1)
+print("+ - * / % ( )   a = last answer")
+print("empty line to quit")
+color(0)
+while 1
+  src = input("> ")
+  if src == nil or src == "" or src == "q" then break end
+  pos = 0
+  err = ""
+  depth = 0
+  v = expr()
+  if err == "" and peek() != 0 then err = "unexpected " + chr(peek()) end
+  if err != "" then
+    color(1)
+    print("  ? ", err)
+    beep(300, 60)
+  else
+    ans = v
+    color(2)
+    print("  = ", v)
+  end
+  color(0)
+end
+exit()

@@ -1,0 +1,118 @@
+wait 300
+type calc
+key enter
+wait 100
+type (12 + 30) * 2 - 100 / 7
+key enter
+type a * a
+key enter
+type 5 / (3 - 3)
+key enter
+type 2 +
+key enter
+type 7 % 4
+wait 100
+shot sim/out/vm-calc.bmp
+key enter
+key enter
+wait 100
+type guess
+key enter
+wait 100
+type 50
+key enter
+type abc
+key enter
+type 25
+key enter
+type 75
+wait 100
+shot sim/out/vm-guess.bmp
+key enter
+key esc
+wait 200
+type timer
+key enter
+wait 100
+key enter
+wait 2300
+type l
+wait 1400
+type l
+wait 700
+shot sim/out/vm-timer.bmp
+type m
+wait 200
+key up 2
+wait 200
+key enter
+wait 3000
+shot sim/out/vm-timer2.bmp
+type q
+wait 200
+type life
+key enter
+wait 1500
+shot sim/out/vm-life.bmp
+key space
+wait 300
+shot sim/out/vm-life2.bmp
+type q
+wait 200
+type spiro
+key enter
+wait 3000
+shot sim/out/vm-spiro.bmp
+key enter
+wait 3000
+shot sim/out/vm-spiro2.bmp
+type q
+wait 200
+type doodle
+key enter
+wait 200
+key right 12
+key down 9
+type c
+key left 20
+key space
+key up 6
+key space
+type c
+key right 5
+touch 250 180
+wait 100
+touch 60 200
+wait 100
+shot sim/out/vm-doodle.bmp
+type q
+wait 200
+type zerr
+key enter
+wait 200
+shot sim/out/vm-err.bmp
+key enter
+wait 100
+type zbad
+key enter
+wait 200
+shot sim/out/vm-bad.bmp
+key enter
+wait 100
+type zloop
+key enter
+wait 1000
+shot sim/out/vm-loop.bmp
+type abc
+wait 300
+chord q
+wait 300
+shot sim/out/vm-loop2.bmp
+type zprint
+key enter
+wait 300
+shot sim/out/vm-print.bmp
+key enter
+wait 300
+shot sim/out/vm-print2.bmp
+end

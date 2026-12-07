@@ -1,0 +1,80 @@
+# Editor selection and clipboard: ^m starts/ends a selection, ^a selects all, ^c copy, ^x cut,
+# ^v paste. With R = the original /sd/docs/readme.txt and S = R from its second line up to and
+# including the word "Caf\xc3\xa9" (wrapped lines, an empty line, a 2-byte character), the files
+# saved in /sd must be:
+#   cl1.txt = R without its first 5 bytes, followed by those 5 bytes     cut "Hello", paste at the end
+#   cl2.txt = R                                                         both undone
+#   cl3.txt = S + "\n" + S                                              pasted twice in a new text
+#   cl4.txt = S[0:2] + "Y" + S[2:] + "\n" + S                           typing / backspace over a selection
+#                                                                       undone; a cancelled selection
+# and the newest note in /int/notes must equal cl4.txt (select all, copy, paste into a new note).
+# Shots: clip1 the selection across wrapped lines, clip2 the menu, clip3 select all, clip4 the note.
+type files
+key enter
+key enter
+type d
+key enter
+key enter
+# cut the first word, paste it at the end
+chord m
+key right 5
+chord x
+chord b
+chord v
+chord w
+type cl1
+key enter
+chord z
+chord z
+chord w
+type cl2
+key enter
+# select from the second line to the middle of the line with accents, copy
+chord t
+key down
+chord m
+key down 4
+key right 4
+shot sim/out/clip1.bmp
+chord c
+key ok
+shot sim/out/clip2.bmp
+key esc
+chord q
+# a new text in EDIT: the clipboard is still there
+chord E
+chord v
+key enter
+chord v
+chord w
+type cl3
+key enter
+# typing replaces the selection (one undo step); backspace deletes it; "back" cancels it
+chord t
+chord m
+key right 2
+type Z
+chord z
+chord m
+key right 3
+key bksp
+chord z
+chord t
+chord m
+key right 2
+key esc
+type Y
+chord w
+type cl4
+key enter
+chord a
+shot sim/out/clip3.bmp
+chord c
+chord q
+# into a new note
+chord N
+type n
+chord v
+shot sim/out/clip4.bmp
+key esc
+end

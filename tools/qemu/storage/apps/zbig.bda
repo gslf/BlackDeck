@@ -1,0 +1,25 @@
+s = ""
+for i = 1 to 300 do s += "row " + i + "\n" end
+write(s)
+write("tail-no-newline")
+k = key()
+t = ""
+for i = 1 to 2000 do t += chr(65 + i % 26) end
+print(t)
+print("after wrap")
+k = key()
+cls()
+color(3)
+at(COLS - 3, ROWS - 1)
+write("END")
+at(0, 0)
+color(2)
+write("top")
+for r = 1 to ROWS - 1
+  at(r, r)
+  color(r % 6)
+  write("row ", r, " ", chr(128 + r), chr(140), chr(152))
+end
+k = key()
+x = input("long prompt that takes most of the line width here ok? ")
+print("[", x, "]")

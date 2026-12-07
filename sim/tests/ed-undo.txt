@@ -1,0 +1,88 @@
+# Editor undo / redo (^z / ^y) on /sd/docs/readme.txt. The text is saved under new names in /sd
+# as the script goes; with R = the original readme.txt the files must be:
+#   un1.txt = R                       typing undone word by word, down to the start of the buffer
+#   un2.txt = "abc X" + R             redo, and a new edit that drops what could be redone
+#   un3.txt = un2.txt                 undo at the end of the text after the cursor went elsewhere
+#   un4.txt = un2.txt + "E\ntail"     the same steps redone
+#   un5.txt = un4.txt                 delete line and a backspace over a 2-byte character undone
+# Shots: undo1, undo2 and undo4 show the title without the "*" (text as saved), undo3 and undo5 with it.
+type files
+key enter
+key enter
+type d
+key enter
+key enter
+# 1. two words typed at the start: two steps; the third ^z has nothing to undo
+type Hello world
+chord z
+chord z
+chord z
+shot sim/out/undo1.bmp
+chord w
+type un1
+key enter
+# 2. redo; typing after an undo drops the redo
+type abc def
+chord z
+chord y
+chord z
+chord z
+chord y
+type X
+chord y
+chord w
+type un2
+key enter
+# 3. at the end of the text: typing, a run of backspaces, Enter, typing = 4 steps,
+#    undone after the cursor (the gap) went back to the top
+chord b
+type END
+key bksp 2
+key enter
+type tail
+chord t
+chord z
+chord z
+chord z
+chord z
+chord w
+type un3
+key enter
+chord y
+chord y
+chord y
+chord y
+chord y
+chord w
+type un4
+key enter
+# 4. the "modified" mark follows undo and redo around the saved state
+chord s
+type Q
+chord z
+shot sim/out/undo2.bmp
+chord z
+shot sim/out/undo3.bmp
+chord y
+shot sim/out/undo4.bmp
+# 5. delete line twice, then backspace over "f" and the 2-byte e-acute of "Cafe": 3 steps
+chord t
+chord k
+chord k
+chord f
+type caf
+key enter
+key right 4
+key bksp 2
+chord z
+chord z
+chord z
+chord w
+type un5
+key enter
+# 6. undo below the saved state, then a new edit: the saved text cannot come back
+chord z
+type W
+chord z
+shot sim/out/undo5.bmp
+end

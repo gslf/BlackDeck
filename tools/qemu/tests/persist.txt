@@ -1,0 +1,12 @@
+# second boot on the same flash image: settings (NVS) and files (FAT) must still be there
+shot r1
+type notes
+key enter
+type n
+type written before the reboot
+key esc
+shot r2
+key esc
+key esc
+stat
+end

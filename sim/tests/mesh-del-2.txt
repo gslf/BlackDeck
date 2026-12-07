@@ -1,0 +1,32 @@
+# part 2, after a restart: everything deleted in part 1 stays deleted; then delete all nodes
+# but the saved contact, and the whole channel history from the chat menu
+wait 300
+type mesh
+key enter
+wait 300
+shot sim/out/e1-home.bmp
+key enter
+shot sim/out/e2-chat.bmp
+key esc
+type n
+shot sim/out/e3-nodes.bmp
+key enter
+key down 6
+key enter
+shot sim/out/e4-which.bmp
+key enter
+shot sim/out/e5-confirm.bmp
+type y
+wait 100
+shot sim/out/e6-nodes-contact-only.bmp
+key bksp
+key enter
+key up
+key ok
+key down
+key enter
+shot sim/out/e7-conv-confirm.bmp
+type y
+wait 100
+shot sim/out/e8-chat-empty.bmp
+end

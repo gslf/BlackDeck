@@ -1,0 +1,76 @@
+# name: Life
+# desc: Game of life
+# author: BlackDeck
+# version: 1.0
+#
+# space: pause/run   s: one step   r: new random world   q: quit
+
+C = 5                                   # cell size in pixels
+GW = W / C
+GH = (H - FH - 2) / C
+N = GW * GH
+cur = array(N)
+nxt = array(N)
+gen = 0
+pop = 0
+paused = 0
+
+fn seed()
+  rect(0, 0, W, GH * C, BG)
+  gen = 0
+  pop = 0
+  for i = 0 to N - 1
+    cur[i] = rnd(4) == 0
+    if cur[i] then
+      pop += 1
+      rect(i % GW * C, i / GW * C, C - 1, C - 1, HI)
+    end
+  end
+end
+
+fn tick()
+  pop = 0
+  for y = 0 to GH - 1
+    local up = (y + GH - 1) % GH * GW   # the world wraps around
+    local dn = (y + 1) % GH * GW
+    local row = y * GW
+    for x = 0 to GW - 1
+      local l = (x + GW - 1) % GW
+      local r = (x + 1) % GW
+      local n = cur[up + l] + cur[up + x] + cur[up + r] + cur[row + l]
+      n += cur[row + r] + cur[dn + l] + cur[dn + x] + cur[dn + r]
+      local was = cur[row + x]
+      local now = n == 3 or (was and n == 2)
+      nxt[row + x] = now
+      pop += now
+      if now != was then                # only repaint what changed
+        if now then rect(x * C, y * C, C - 1, C - 1, HI)
+        else rect(x * C, y * C, C - 1, C - 1, BG) end
+      end
+    end
+  end
+  local t = cur
+  cur = nxt
+  nxt = t
+  gen += 1
+end
+
+fn status()
+  local s = "gen " + gen + "  alive " + pop
+  if paused then s += "  PAUSED" end
+  rect(0, H - FH, W, FH, BG)
+  text(0, H - FH, s, FG)
+  text(W - 21 * FW, H - FH, "space s:step r:new q", DIM)
+end
+
+cls()
+seed()
+while 1
+  status()
+  if paused then k = key() else k = inkey() end
+  if k == 'q' or k == ESC then break end
+  if k == ' ' then paused = 1 - paused end
+  if k == 'r' then seed() end
+  if not paused or k == 's' then tick() end
+  if not paused then sleep(20) end
+end

@@ -1,0 +1,32 @@
+wait 200
+type chess
+key enter
+wait 200
+type m
+key enter
+type m
+key down 4
+key enter
+key down 5
+key enter
+type e2e4
+wait 700
+shot sim/out/chess-5a.bmp
+wait 12000
+shot sim/out/chess-5b.bmp
+type d2d4
+wait 1000
+type m
+wait 300
+shot sim/out/chess-5c.bmp
+key down 6
+key enter
+wait 12000
+type g1f3
+wait 1000
+chord space
+wait 200
+type h
+wait 500
+shot sim/out/chess-5d.bmp
+end

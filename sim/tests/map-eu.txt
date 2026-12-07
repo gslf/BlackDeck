@@ -1,0 +1,18 @@
+wait 300
+type map
+key enter
+type g
+type milan
+key enter
+type -
+type -
+type -
+type -
+shot sim/out/eu0.bmp
+type +
+shot sim/out/eu1.bmp
+type +
+shot sim/out/eu2.bmp
+type +
+shot sim/out/eu3.bmp
+end

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackDeck — ultralight TUI and mesh firmware for the T-Deck Plus</title>
+<meta name="description" content="BlackDeck is an ultralight, type-first, terminal-style firmware for the LilyGO T-Deck Plus: file manager, editor, notes, images, video, chess, retro games and apps installable from SD.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="https://unpkg.com/esp-web-tools@10.1.1/dist/web/install-button.js?module"></script>
+</head>
+<body>
+<div class="scan" aria-hidden="true"></div>
+
+<header class="bar">
+  <span class="bar-l">:#/ BLACKDECK</span>
+  <nav class="bar-n">
+    <a href="#cosa">what</a><a href="#prova">try</a><a href="#tasti">keys</a><a href="#app">apps</a><a href="#installa">install</a>
+  </nav>
+  <span class="bar-r" id="clock">--:--</span>
+</header>
+
+<main>
+  <section class="hero">
+    <pre class="logo" aria-label="BlackDeck">
+█▀▄ █   ▄▀▄ ▄▀▀ █▄▀ █▀▄ ██▀ ▄▀▀ █▄▀
+█▀█ █   █▀█ █   █ █ █ █ █▄  █   █ █
+▀▀  ▀▀▀ ▀ ▀  ▀▀ ▀ ▀ ▀▀  ▀▀▀  ▀▀ ▀ ▀</pre>
+    <p class="tag">Ultralight firmware for the <b>LilyGO T-Deck Plus</b>.<br>No icons, no waiting: just text, keys and a cursor.</p>
+    <div class="cta">
+      <a class="btn" href="#installa">▶ install from the browser</a>
+      <a class="btn ghost" href="#prova">try the launcher</a>
+    </div>
+    <dl class="stats">
+      <div><dt>firmware</dt><dd id="fw-size">1.2 MB</dd></div>
+      <div><dt>static RAM</dt><dd>90 KB</dd></div>
+      <div><dt>interface</dt><dd>53×20 cells</dd></div>
+      <div><dt>dependencies</dt><dd>ESP-IDF only</dd></div>
+    </dl>
+  </section>
+
+  <section id="cosa">
+    <h2><span>01</span> what's inside</h2>
+    <ul class="feat">
+      <li><b>MESH</b><i>LoRa network: talks to <b>Meshtastic</b> or <b>MeshCore</b> nodes (one network at a time). Channels, encrypted direct messages, node list and a vintage vector map with coastlines, borders and cities. On Meshtastic also telemetry, trace route and an MQTT gateway over WiFi.</i></li>
+      <li><b>MAP</b><i>Offline vector map with GPS. Street-level detail from map packs on the SD card (OpenStreetMap), a built-in world map without them. GPX tracks, marks, go-to by city name.</i></li>
+      <li><b>FILES</b><i>Browse the SD card and internal storage. Copy, move, rename, delete. Opens text, images, video and apps.</i></li>
+      <li><b>EDIT</b><i>UTF-8 text editor with word wrap, find, save as. Files up to 512 KB.</i></li>
+      <li><b>NOTES</b><i>Notepad with autosave to the internal flash: works even without an SD card.</i></li>
+      <li><b>IMAGES</b><i>JPEG and BMP with fit to screen, zoom and pan. Purpose-written decoder, 9 KB of state.</i></li>
+      <li><b>VIDEO</b><i>Motion-JPEG (AVI) with pause, ±5 s seek and frame-skip to stay in time. No sound.</i></li>
+      <li><b>CHESS</b><i>Full chess against the on-device computer, 10 levels, from about 1000 to about 2250 Elo. Move with the trackball or type standard notation: <kbd>e4</kbd>, <kbd>Nf3</kbd>, <kbd>exd5</kbd>, <kbd>O-O</kbd>.</i></li>
+      <li><b>GAMES</b><i>Five original retro games: Serpent, Stack, Wall, Mines, Duel.</i></li>
+      <li><b>APPS</b><i>Installable programs: a single <kbd>.bda</kbd> file on the SD card, written in a tiny language.</i></li>
+      <li><b>SETUP</b><i>All the hardware: display, key backlight, trackball, touch, audio, WiFi, Bluetooth, GPS, mesh radio, time, power.</i></li>
+      <li><b>KEYS</b><i>Reassignable global shortcuts: hold the trackball down and press a key.</i></li>
+    </ul>
+  </section>
+
+  <section id="prova">
+    <h2><span>02</span> try the launcher</h2>
+    <p class="note">Real screenshots, taken from the simulator running the same code as the device. Type a name (or click) and press <kbd>enter</kbd>, just like on the T-Deck.</p>
+    <div class="deck">
+      <div class="deck-body">
+        <div class="screen"><img id="shot" src="shots/launcher.png" alt="BlackDeck screenshot" width="640" height="480"></div>
+        <div class="deck-keys" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </div>
+      <div class="term">
+        <ul id="menu"></ul>
+        <label class="prompt">&gt; <input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="command" placeholder="type: chess"></label>
+        <p class="cap" id="cap">launcher — type to filter, enter to open</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasti">
+    <h2><span>03</span> keys</h2>
+    <p class="note">The T-Deck has no Esc and no Ctrl: BlackDeck uses the <b>microphone key</b>, left of the space bar, as the modifier (<kbd>^</kbd>): hold it and press another key. Keyboards with firmware older than June 2025 cannot report that key; there you hold the trackball (●) instead.</p>
+    <table class="keys">
+      <tr><td><kbd>●</kbd> roll</td><td>move the cursor</td></tr>
+      <tr><td><kbd>●</kbd> click</td><td>select / context menu</td></tr>
+      <tr><td><kbd>●</kbd> hold ½ s</td><td>back</td></tr>
+      <tr><td><kbd>^</kbd>+<kbd>space</kbd></td><td>GO menu: jump anywhere with one letter</td></tr>
+      <tr><td><kbd>^</kbd>+<kbd>Shift</kbd>+<kbd>letter</kbd></td><td>direct jump (F files, E editor, N notes, C chess…)</td></tr>
+      <tr><td><kbd>^</kbd>+<kbd>s</kbd> / <kbd>f</kbd> / <kbd>q</kbd></td><td>in the editor: save / find / close</td></tr>
+      <tr><td><kbd>^</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd></td><td>screenshot to SD</td></tr>
+    </table>
+  </section>
+
+  <section id="app">
+    <h2><span>04</span> apps in a single file</h2>
+    <div class="two">
+      <div>
+        <p>A BlackDeck app is <b>a <kbd>.bda</kbd> text file</b>. Copy it to <kbd>/sd/apps</kbd> and it shows up in the launcher. No toolchain: you can write and edit it on the device itself, with the built-in editor.</p>
+        <p>The firmware compiles it to bytecode and runs it in a virtual machine with memory limits, bounds checking on every access and an interrupt that is always available (<kbd>^</kbd>+<kbd>q</kbd>). A faulty app cannot hang the device.</p>
+        <p class="note">Text, pixels, keys, files, sound, time: the full list is in <kbd>docs/APPS.md</kbd>.</p>
+      </div>
+<pre class="code"><b># name: Dice</b>
+<b># desc: Roll two dice</b>
+fn roll()
+  return rnd(6) + 1
+end
+
+cls()
+while 1
+  a = roll()
+  b = roll()
+  print("You rolled ", a, " + ", b)
+  if key() == 'q' then break end
+end</pre>
+    </div>
+  </section>
+
+  <section id="installa">
+    <h2><span>05</span> install</h2>
+    <div class="two">
+      <ol class="steps">
+        <li>Open this page with <b>Chrome</b> or <b>Edge</b> on a computer (Web Serial is required).</li>
+        <li>Connect the T-Deck Plus over USB-C and power it on.</li>
+        <li>If it is not detected: power off, hold the <b>trackball</b> down and power back on (download mode), then try again.</li>
+        <li>Press the button, choose the port, confirm. About a minute.</li>
+        <li>When it finishes press <b>reset</b>. Welcome to the launcher.</li>
+      </ol>
+      <div class="flash">
+        <esp-web-install-button manifest="manifest.json">
+          <button slot="activate" class="btn big">▶ INSTALL BLACKDECK</button>
+          <span slot="unsupported" class="warn">This browser does not support Web Serial. Use Chrome or Edge on desktop, or flash by hand: <kbd>pio run -t upload</kbd>.</span>
+          <span slot="not-allowed" class="warn">HTTPS (or localhost) is required to use the serial port.</span>
+        </esp-web-install-button>
+        <p class="note" id="fw-ver">version —</p>
+        <p class="note">Installing replaces the current firmware (Meshtastic, MeshCore…). Files on the SD card are not touched. To go back, just reflash the previous firmware.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="note">
+    <h2><span>06</span> things to know</h2>
+    <ul class="plain">
+      <li>Designed for the <b>T-Deck Plus</b> (ESP32-S3, 16 MB flash, 8 MB PSRAM). On the T-Deck without GPS it works the same way, the GPS entry stays empty.</li>
+      <li><b>Mesh</b>: choose network and <b>region</b> in SETUP &gt; Mesh radio; without a region the radio does not transmit. Meshtastic and MeshCore cannot be used together: there is only one radio. With the mesh off the LoRa radio stays asleep.</li>
+      <li>Mesh support is verified with protocol tests and in the simulator, <b>not yet on air</b> against real devices.</li>
+      <li>Videos must be converted to Motion-JPEG 320×240: <kbd>tools/mkvideo.sh film.mp4 film.avi</kbd>.</li>
+      <li>Progressive JPEG and PNG are not supported; neither are audio in videos and the microphone.</li>
+      <li>Source code, desktop simulator and documentation are in the repository.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="hint"><span>BLACKDECK <span id="fw-ver2"></span></span><span>made of text · Spleen font (BSD)</span></footer>
+<script src="app.js"></script>
+</body>
+</html>

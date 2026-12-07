@@ -1,0 +1,33 @@
+type files
+key enter
+shot sim/out/f1.bmp
+key enter
+key enter
+shot sim/out/f2.bmp
+key enter
+shot sim/out/f3.bmp
+key down 3
+type XY
+key enter
+key up 2
+type !
+shot sim/out/f4.bmp
+chord b
+type END
+key ok
+shot sim/out/f5.bmp
+key esc
+chord s
+shot sim/out/f6.bmp
+chord q
+type  
+shot sim/out/f7.bmp
+key esc
+chord N
+type n
+type My first note
+key enter
+type second line
+key esc
+shot sim/out/f8.bmp
+end

@@ -1,0 +1,15 @@
+type setup
+key enter
+type g
+key enter
+key enter
+wait 3000
+shot sim/out/s6.bmp
+key enter
+chord G
+wait 200
+shot sim/out/g1.bmp
+key enter
+wait 600
+shot sim/out/g2.bmp
+end

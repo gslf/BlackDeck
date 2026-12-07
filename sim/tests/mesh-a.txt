@@ -1,0 +1,17 @@
+wait 300
+type mesh
+key enter
+type s
+key right
+key down
+key right
+key bksp
+wait 500
+type a
+wait 20000
+key enter
+type Hello from the first radio
+key enter
+wait 15000
+shot sim/out/ma1.bmp
+end

@@ -1,0 +1,4 @@
+wait 200
+chord U
+wait 200
+end

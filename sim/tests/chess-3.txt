@@ -1,0 +1,15 @@
+wait 200
+type chess
+key enter
+wait 300
+shot sim/out/chess-3a.bmp
+type g8
+shot sim/out/chess-3b.bmp
+type f6
+wait 500
+shot sim/out/chess-3c.bmp
+type u
+wait 300
+shot sim/out/chess-3d.bmp
+key esc
+end

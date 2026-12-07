@@ -1,0 +1,48 @@
+type setup
+key enter
+shot sim/out/s1.bmp
+key enter
+key right 2
+key down
+key right
+shot sim/out/s2.bmp
+key left
+key down
+key right
+shot sim/out/s3.bmp
+key left
+key bksp
+type w
+key enter
+key enter
+key down 3
+key enter
+shot sim/out/s4.bmp
+key enter
+type password
+key enter
+wait 2500
+shot sim/out/s5.bmp
+key bksp
+type g
+key enter
+key enter
+wait 3000
+shot sim/out/s6.bmp
+key bksp
+type d
+type d
+key enter
+shot sim/out/s7.bmp
+key bksp
+chord K
+key down 4
+shot sim/out/s8.bmp
+key enter
+type x
+key down 14
+shot sim/out/s9.bmp
+chord G
+wait 300
+shot sim/out/g1.bmp
+end

@@ -1,0 +1,7 @@
+wait 200
+type chess
+key enter
+wait 300
+shot sim/out/chess-6.bmp
+key esc
+end

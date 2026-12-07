@@ -1,0 +1,89 @@
+# name: Dice
+# desc: Dice and coin flip
+# author: BlackDeck
+# version: 1.0
+
+S = 52                  # size of a die in pixels
+n = 2                   # how many dice
+vals = [1, 2, 3, 4, 5]
+DY = (H - 2 * FH - S) / 2
+
+fn pip(x, y, col, row)
+  disc(x + S / 2 + (col - 1) * 15, y + S / 2 + (row - 1) * 15, 4, BG)
+end
+
+fn die(x, y, v)
+  rect(x + 2, y, S - 4, S, FG)
+  rect(x, y + 2, S, S - 4, FG)
+  if v % 2 then pip(x, y, 1, 1) end
+  if v > 1 then
+    pip(x, y, 0, 0)
+    pip(x, y, 2, 2)
+  end
+  if v > 3 then
+    pip(x, y, 2, 0)
+    pip(x, y, 0, 2)
+  end
+  if v == 6 then
+    pip(x, y, 0, 1)
+    pip(x, y, 2, 1)
+  end
+end
+
+fn center(y, s, c)
+  rect(0, y, W, FH, BG)
+  text((W - len(s) * FW) / 2, y, s, c)
+end
+
+fn draw(final)
+  local x0 = (W - n * S - (n - 1) * 10) / 2
+  local total = 0
+  rect(0, 0, W, H - FH, BG)
+  for i = 0 to n - 1
+    die(x0 + i * (S + 10), DY, vals[i])
+    total += vals[i]
+  end
+  if final then center(DY + S + 12, "total " + total, HI) end
+end
+
+fn roll()
+  for f = 1 to 8
+    for i = 0 to n - 1 do vals[i] = rnd(6) + 1 end
+    draw(f == 8)
+    beep(400 + f * 90, 15)
+    sleep(40 + f * 8)
+  end
+end
+
+fn coin()
+  local side = rnd(2)
+  rect(0, 0, W, H - FH, BG)
+  for f = 0 to 9                        # the coin spins: its width shrinks and grows
+    local w = abs(4 - f % 9) * 9 + 4
+    rect(W / 2 - 46, DY - 20, 92, S + 40, BG)
+    rect(W / 2 - w, DY - 14, 2 * w, S + 28, DIM)
+    sleep(45)
+  end
+  rect(W / 2 - 46, DY - 20, 92, S + 40, BG)
+  disc(W / 2, DY + S / 2, 40, HI)
+  circle(W / 2, DY + S / 2, 34, BG)
+  if side then text(W / 2 - 5 * FW / 2, DY + S / 2 - FH / 2, "HEADS", BG, HI)
+  else text(W / 2 - 5 * FW / 2, DY + S / 2 - FH / 2, "TAILS", BG, HI) end
+  beep(1200 + side * 400, 60)
+end
+
+cls()
+text(0, H - FH, "enter:roll  </>:dice  c:coin  q:quit", DIM)
+draw(0)
+center(DY + S + 12, "press enter to roll", DIM)
+while 1
+  k = key()
+  if k == 'q' or k == ESC then break end
+  if k == ENTER or k == OK or k == ' ' then roll() end
+  if k == 'c' then coin() end
+  if k == LEFT or k == RIGHT or k == UP or k == DOWN then
+    if k == RIGHT or k == UP then n = min(n + 1, 5) else n = max(n - 1, 1) end
+    draw(0)
+    center(DY + S + 12, str(n) + " dice", DIM)
+  end
+end

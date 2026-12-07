@@ -1,0 +1,14 @@
+type files
+key enter
+key enter
+key esc
+shot d1
+key esc
+shot d2
+key esc
+shot d3
+type chess
+shot d4
+key enter
+shot d5
+end

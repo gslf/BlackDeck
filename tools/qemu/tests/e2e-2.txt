@@ -1,0 +1,108 @@
+# images and video from the flash filesystem
+type files
+key enter
+key enter
+type m
+key enter
+shot m0
+key enter
+wait 1500
+shot i1
+type +
+wait 800
+shot i2
+key esc
+type w
+key enter
+wait 1500
+shot i3
+key esc
+type c
+key down
+key enter
+wait 4000
+shot v1
+stat
+key esc
+key esc
+key esc
+# five games, a few seconds each
+type games
+key enter
+type 1
+key space
+wait 2500
+key left
+wait 1500
+shot g1
+key esc
+key esc
+type 2
+key space
+wait 1500
+key left 2
+key down 3
+wait 1500
+shot g2
+key esc
+key esc
+type 3
+key space
+wait 3000
+shot g3
+key esc
+key esc
+type 4
+key ok
+key right 3
+key ok
+wait 500
+shot g4
+key esc
+key esc
+type 5
+key space
+wait 3000
+shot g5
+key esc
+key esc
+key esc
+key esc
+stat
+# script apps, including hostile ones
+type life
+key enter
+wait 3000
+shot a1
+chord q
+wait 300
+type spiro
+key enter
+wait 3000
+shot a2
+chord q
+wait 300
+type zloop
+key enter
+wait 2500
+shot a3
+chord q
+wait 500
+key enter
+type zbig
+key enter
+wait 3000
+shot a4
+key enter
+chord q
+wait 300
+key esc
+type zerr
+key enter
+wait 1000
+shot a5
+key enter
+key esc
+stat
+shot end2
+end

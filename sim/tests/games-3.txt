@@ -1,0 +1,53 @@
+wait 300
+type games
+key enter
+wait 200
+type s
+type s
+wait 100
+shot sim/out/games-q0.bmp
+key enter
+wait 300
+chord space
+wait 200
+type g
+wait 300
+shot sim/out/games-q1.bmp
+type 4
+wait 200
+key space
+wait 200
+chord space
+wait 200
+type h
+wait 300
+shot sim/out/games-q2.bmp
+type games
+key enter
+type 3
+wait 200
+key space
+key space
+wait 800
+type p
+wait 100
+chord space
+wait 100
+type h
+wait 300
+shot sim/out/games-q3.bmp
+type games
+key enter
+touch 100 150
+wait 300
+key ok
+wait 200
+touch 100 100
+wait 100
+touch 100 100
+wait 300
+shot sim/out/games-q4.bmp
+hold 700
+wait 300
+shot sim/out/games-q5.bmp
+end

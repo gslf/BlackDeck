@@ -1,0 +1,5 @@
+# name: Bad
+print("a")
+if x then
+  print(1
+end

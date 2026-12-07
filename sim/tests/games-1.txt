@@ -1,0 +1,53 @@
+wait 300
+type games
+key enter
+wait 200
+shot sim/out/games-menu.bmp
+type 1
+wait 300
+shot sim/out/games-serpent-intro.bmp
+key space
+wait 600
+key up
+wait 400
+key left
+wait 300
+shot sim/out/games-serpent.bmp
+type p
+wait 200
+shot sim/out/games-serpent-pause.bmp
+type p
+wait 6000
+shot sim/out/games-serpent-over.bmp
+key enter
+wait 500
+key esc
+wait 200
+key down
+key enter
+wait 300
+shot sim/out/games-stack-intro.bmp
+key space
+wait 300
+key left 3
+key up
+wait 200
+shot sim/out/games-stack1.bmp
+key space
+key right 4
+key space
+key up
+key left 5
+key space
+key space
+key right 2
+key space
+wait 1500
+shot sim/out/games-stack2.bmp
+key space 30
+wait 500
+shot sim/out/games-stack-over.bmp
+key esc
+wait 200
+shot sim/out/games-menu2.bmp
+end

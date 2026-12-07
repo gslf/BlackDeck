@@ -1,0 +1,24 @@
+type files
+key enter
+key enter
+type m
+key enter
+type c
+key enter
+shot sim/out/v1.bmp
+type +
+shot sim/out/v2.bmp
+type +
+key right
+shot sim/out/v3.bmp
+key esc
+type e
+key enter
+shot sim/out/v4.bmp
+key esc
+type w
+key enter
+shot sim/out/v5.bmp
+key ok
+shot sim/out/v6.bmp
+end

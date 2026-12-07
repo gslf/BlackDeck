@@ -1,0 +1,76 @@
+# name: Clock
+# desc: Big clock with date
+# author: BlackDeck
+# version: 1.0
+#
+# Seven-segment digits drawn with rect(). Any key exits.
+
+# segments lit for 0..9, one bit each: a=64 b=32 c=16 d=8 e=4 f=2 g=1
+seg = [126, 48, 109, 121, 51, 91, 95, 112, 127, 123]
+days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
+months = ["January", "February", "March", "April", "May", "June", "July",
+          "August", "September", "October", "November", "December"]
+
+DW = 46                 # digit width
+DH = 84                 # digit height
+T = 9                   # segment thickness
+GAP = 10
+TOTAL = 4 * DW + 4 * GAP + T
+X0 = (W - TOTAL) / 2
+Y0 = (H - DH) / 2 - FH
+
+fn bar(on, x, y, w, h)
+  if on then rect(x, y, w, h, HI) else rect(x, y, w, h, BG) end
+end
+
+fn digit(x, d)
+  local m = seg[d]
+  local v = (DH - 3 * T) / 2            # length of a vertical segment
+  bar(m / 64 % 2, x + T, Y0, DW - 2 * T, T)
+  bar(m / 32 % 2, x + DW - T, Y0 + T, T, v)
+  bar(m / 16 % 2, x + DW - T, Y0 + 2 * T + v, T, v)
+  bar(m / 8 % 2, x + T, Y0 + 2 * T + 2 * v, DW - 2 * T, T)
+  bar(m / 4 % 2, x, Y0 + 2 * T + v, T, v)
+  bar(m / 2 % 2, x, Y0 + T, T, v)
+  bar(m % 2, x + T, Y0 + T + v, DW - 2 * T, T)
+end
+
+fn center(y, s, c)
+  rect(0, y, W, FH, BG)
+  text((W - len(s) * FW) / 2, y, s, c)
+end
+
+fn two(n)
+  if n < 10 then return "0" + n end
+  return str(n)
+end
+
+cls()
+last = -1
+lastday = -1
+cx = X0 + 2 * DW + 2 * GAP
+while 1
+  s = clock(2)
+  if s != last then
+    last = s
+    h = clock(0)
+    m = clock(1)
+    digit(X0, h / 10)
+    digit(X0 + DW + GAP, h % 10)
+    digit(cx + T + GAP, m / 10)
+    digit(cx + T + GAP + DW + GAP, m % 10)
+    bar(s % 2 == 0, cx, Y0 + DH / 3 - T / 2, T, T)
+    bar(s % 2 == 0, cx, Y0 + 2 * DH / 3 - T / 2, T, T)
+    # seconds: a thin bar that fills up every minute
+    rect(X0, Y0 + DH + 8, TOTAL, 3, DIM)
+    rect(X0, Y0 + DH + 8, TOTAL * s / 59, 3, FG)
+    text(X0 + TOTAL - 2 * FW, Y0 + DH + 14, two(s), DIM)
+    if clock(3) != lastday then
+      lastday = clock(3)
+      center(Y0 + DH + 14 + FH, days[clock(6)] + " " + clock(3) + " " + months[clock(4) - 1] + " " + clock(5), FG)
+    end
+  end
+  awake()                               # a clock should not let the screen sleep
+  if inkey() then break end
+  sleep(100)
+end

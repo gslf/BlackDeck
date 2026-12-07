@@ -1,0 +1,45 @@
+wait 300
+shot web/shots/launcher.bmp
+type setup
+key enter
+type g
+key enter
+key right
+key bksp
+key esc
+type mesh
+key enter
+type s
+key right
+key down
+key right
+key bksp
+wait 500
+mesh demo
+wait 6500
+shot web/shots/mesh.bmp
+key enter
+type I am heading up at 10, bringing lunch
+key enter
+wait 300
+shot web/shots/chat.bmp
+key esc
+type n
+shot web/shots/nodes.bmp
+type t
+shot web/shots/trace.bmp
+key bksp
+key down 4
+key enter
+key down 2
+key enter
+shot web/shots/telemetry.bmp
+key enter
+key esc
+type m
+wait 300
+type n
+shot web/shots/map.bmp
+type w
+shot web/shots/world.bmp
+end

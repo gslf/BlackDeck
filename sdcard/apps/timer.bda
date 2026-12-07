@@ -1,0 +1,116 @@
+# name: Timer
+# desc: Stopwatch and timer
+# author: BlackDeck
+# version: 1.0
+#
+# enter: start/stop   l: lap   r: reset   m: stopwatch/countdown
+# up/down: countdown minutes   q: quit
+
+# 3x5 pixel digits, 15 bits each, top-left pixel first
+font = [31599, 9362, 29671, 29647, 23497, 31183, 31215, 29257, 31727, 31695]
+SC = 9                                  # size of one font pixel
+X0 = (W - 27 * SC) / 2
+Y0 = FH + 10
+mode = 0                                # 0 stopwatch, 1 countdown
+running = 0
+base = 0                                # ticks() when started
+acc = 0                                 # milliseconds counted before that
+minutes = 3
+laps = []
+shown = ["", "", "", "", ""]
+
+fn big(x, d)
+  local v = font[d]
+  for i = 0 to 14
+    local p = 14 - i
+    local c = BG
+    if v % 2 then c = HI end
+    rect(x + p % 3 * SC, Y0 + p / 3 * SC, SC - 1, SC - 1, c)
+    v = v / 2
+  end
+end
+
+fn fmt(ms)
+  local s = ms / 1000
+  local t = "" + s / 600 + s / 60 % 10 + ":" + s % 60 / 10 + s % 10
+  return t + "." + ms / 100 % 10
+end
+
+fn elapsed()
+  if running then return acc + ticks() - base end
+  return acc
+end
+
+fn show(ms)
+  local s = ms / 1000
+  local d = [s / 600 % 10, s / 60 % 10, s % 60 / 10, s % 10, ms / 100 % 10]
+  local xs = [0, 4, 10, 14, 20]
+  for i = 0 to 4
+    if shown[i] != d[i] then
+      shown[i] = d[i]
+      big(X0 + xs[i] * SC, d[i])
+    end
+  end
+end
+
+fn frame()
+  cls()
+  shown = ["", "", "", "", ""]
+  rect(X0 + 8 * SC, Y0 + SC, SC - 1, SC - 1, FG)
+  rect(X0 + 8 * SC, Y0 + 3 * SC, SC - 1, SC - 1, FG)
+  rect(X0 + 18 * SC, Y0 + 4 * SC, SC - 1, SC - 1, FG)
+  if mode then text(X0, 2, "COUNTDOWN  up/down: minutes", DIM)
+  else text(X0, 2, "STOPWATCH", DIM) end
+  text(0, H - FH, "enter:go/stop l:lap r:reset m:mode q", DIM)
+  for i = 0 to len(laps) - 1
+    text(X0, Y0 + 6 * SC + 4 + i * FH, "lap " + (i + 1) + "  " + fmt(laps[i]), FG)
+  end
+end
+
+fn reset()
+  running = 0
+  acc = 0
+  laps = []
+  frame()
+end
+
+frame()
+while 1
+  ms = elapsed()
+  if mode then
+    ms = minutes * 60000 - ms
+    if ms <= 0 then                     # time is up
+      show(0)
+      for i = 1 to 4
+        beep(1800, 120)
+        sleep(240)
+      end
+      reset()
+      continue
+    end
+  end
+  show(ms)
+  if running then awake() end
+  k = inkey()
+  if k == 'q' or k == ESC then break end
+  if k == ENTER or k == OK or k == ' ' then
+    if running then acc = elapsed() else base = ticks() end
+    running = 1 - running
+    beep(1000 + running * 500, 20)
+  end
+  if k == 'r' then reset() end
+  if k == 'm' then
+    mode = 1 - mode
+    reset()
+  end
+  if k == 'l' and mode == 0 and running then
+    if len(laps) == 4 then laps = [laps[1], laps[2], laps[3]] end
+    push(laps, ms)
+    frame()
+  end
+  if mode and not running and (k == UP or k == DOWN) then
+    if k == UP then minutes = min(minutes + 1, 99) else minutes = max(minutes - 1, 1) end
+    acc = 0
+  end
+  sleep(40)
+end

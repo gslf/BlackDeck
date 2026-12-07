@@ -1,0 +1,101 @@
+# name: Doodle
+# desc: Pixel drawing pad
+# author: BlackDeck
+# version: 1.0
+#
+# arrows/trackball move   space or click: pen up/down   c: next colour
+# x: clear   touch: line to that point   q: quit
+
+screen(1)                               # full screen, no bars
+C = 4                                   # one cell = 4x4 pixels
+TOP = FH + 2                            # room for the status line
+GW = W / C
+GH = (H - TOP) / C
+pal = [FG, HI, rgb(255, 64, 64), rgb(64, 200, 255), rgb(80, 220, 100), DIM, BG]
+grid = array(GW * GH, len(pal) - 1)     # palette index of every cell
+x = GW / 2
+y = GH / 2
+pen = 1
+col = 0
+
+fn cell(cx, cy)
+  if cx >= 0 and cy >= 0 and cx < GW and cy < GH then
+    rect(cx * C, TOP + cy * C, C, C, pal[grid[cy * GW + cx]])
+  end
+end
+
+fn plot(cx, cy)
+  if cx < 0 or cy < 0 or cx >= GW or cy >= GH then return end
+  grid[cy * GW + cx] = col
+  cell(cx, cy)
+end
+
+fn stroke(x0, y0, x1, y1)               # Bresenham line on the grid
+  local dx = abs(x1 - x0)
+  local dy = -abs(y1 - y0)
+  local sx = 1
+  local sy = 1
+  if x0 > x1 then sx = -1 end
+  if y0 > y1 then sy = -1 end
+  local e = dx + dy
+  while 1
+    plot(x0, y0)
+    if x0 == x1 and y0 == y1 then break end
+    local e2 = 2 * e
+    if e2 >= dy then
+      e += dy
+      x0 += sx
+    end
+    if e2 <= dx then
+      e += dx
+      y0 += sy
+    end
+  end
+end
+
+fn around()                             # repaint the cells under the cursor frame
+  for j = y - 1 to y + 1 do
+    for i = x - 1 to x + 1 do cell(i, j) end
+  end
+end
+
+fn status()
+  local s = " pen up  "
+  if pen then s = " pen DOWN" end
+  rect(0, 0, W, TOP, BG)
+  text(0, 0, s, HI)
+  text(10 * FW, 0, "space:pen c:col x:clr q:quit", DIM)
+  rect(W - 2 * FW, 1, 2 * FW - 2, FH - 2, pal[col])
+  box(W - 2 * FW, 1, 2 * FW - 2, FH - 2, FG)
+  line(0, TOP - 1, W, TOP - 1, DIM)
+end
+
+status()
+while 1
+  box(x * C - 1, TOP + y * C - 1, C + 2, C + 2, HI)
+  k = key()
+  around()
+  ox = x
+  oy = y
+  if k == 'q' or k == ESC then break end
+  if k == UP then y = max(y - 1, 0) end
+  if k == DOWN then y = min(y + 1, GH - 1) end
+  if k == LEFT then x = max(x - 1, 0) end
+  if k == RIGHT then x = min(x + 1, GW - 1) end
+  if k == ' ' or k == OK then
+    pen = 1 - pen
+    if pen then plot(x, y) end
+  end
+  if k == 'c' then col = (col + 1) % len(pal) end
+  if k == 'x' then
+    for i = 0 to GW * GH - 1 do grid[i] = len(pal) - 1 end
+    rect(0, TOP, W, H - TOP, BG)
+  end
+  if k == TOUCH and ty() >= TOP then
+    x = min(tx() / C, GW - 1)
+    y = min((ty() - TOP) / C, GH - 1)
+    if pen then stroke(ox, oy, x, y) end
+  end
+  if pen and (x != ox or y != oy) then plot(x, y) end
+  status()
+end
