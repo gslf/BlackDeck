@@ -3,20 +3,9 @@
 Ultralight, type-first, terminal-style firmware for the **LilyGO T-Deck Plus** (ESP32-S3).
 Written from scratch in C on ESP-IDF: no graphics library, no UI framework, a single task.
 
-```
- :#/ BLACKDECK                              87% 21:39
- > FILES        browse storage                      F
-   MESH         LoRa chat and map                   M
-   MAP          offline maps and GPS                O
-   EDIT         text editor                         E
-   NOTES        quick notepad                       N
-   CHESS        play the machine                    C
-   GAMES        retro arcade                        G
-   APPS         installed programs                  A
-   SETUP        hardware settings                   S
-   KEYS         shortcuts                           K
- > _
-```
+<p align="center">
+  <img src="web/shots/launcher.png" width="640" alt="BlackDeck launcher">
+</p>
 
 ## Features
 
@@ -32,6 +21,37 @@ Written from scratch in C on ESP-IDF: no graphics library, no UI framework, a si
 
 The full user manual (keys, mesh details, map packs, test status, known limitations) is in
 [docs/MANUAL.md](docs/MANUAL.md).
+
+## Screenshots
+
+Taken in the desktop simulator, which runs the same code at the T-Deck's 320×240.
+
+<table>
+  <tr>
+    <td align="center"><img src="web/shots/mapstreets.png" width="320" alt="Street-level map of Milan"><br><b>MAP</b> · streets and their names</td>
+    <td align="center"><img src="web/shots/mapalps.png" width="320" alt="Map of the Dolomites with peaks"><br><b>MAP</b> · peaks, passes and huts</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="web/shots/mapregion.png" width="320" alt="Main roads around Milan"><br><b>MAP</b> · main roads and towns</td>
+    <td align="center"><img src="web/shots/map.png" width="320" alt="Mesh nodes on the map"><br><b>MESH</b> · nodes on the map</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="web/shots/chat.png" width="320" alt="LoRa channel chat"><br><b>MESH</b> · channel chat</td>
+    <td align="center"><img src="web/shots/telemetry.png" width="320" alt="Node details and telemetry"><br><b>MESH</b> · node details and telemetry</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="web/shots/edit.png" width="320" alt="Text editor"><br><b>EDIT</b> · UTF-8 text editor</td>
+    <td align="center"><img src="web/shots/chess.png" width="320" alt="Chess against the engine"><br><b>CHESS</b> · play the machine</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="web/shots/image.png" width="320" alt="JPEG viewer"><br><b>FILES</b> · JPEG viewer</td>
+    <td align="center"><img src="web/shots/stack.png" width="320" alt="Stack, a falling-blocks game"><br><b>GAMES</b> · five arcade games</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="web/shots/paper.png" width="320" alt="Paper theme in the display settings"><br><b>SETUP</b> · themes and fonts</td>
+    <td align="center"><img src="web/shots/go.png" width="320" alt="Go menu over the launcher"><br><b>GO</b> · jump anywhere</td>
+  </tr>
+</table>
 
 ## Build and flash
 
@@ -93,3 +113,7 @@ radio protocols are young, so expect rough edges on real hardware. Known limitat
 
 [Spleen](https://github.com/fcambus/spleen) font (BSD 2-Clause, [tools/fonts/LICENSE-spleen](tools/fonts/LICENSE-spleen)).
 Map data © OpenStreetMap contributors (ODbL) and Natural Earth (public domain).
+
+---
+
+<p align="center"><a href="https://gslf.it"><code>:/# GSLF</code></a> - <a href="https://gslf.it">https://gslf.it</a></p>
