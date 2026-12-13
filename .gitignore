@@ -25,6 +25,7 @@ tools/qemu/out/
 
 # web installer: firmware images are produced by tools/release.sh
 web/firmware/*.bin
+web/apps.zip
 
 # --- large data that is generated or downloaded -----------------------------
 # OpenStreetMap / Natural Earth extracts and the map packs built from them

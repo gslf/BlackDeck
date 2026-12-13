@@ -11,7 +11,7 @@
  * ^m start/end a selection (then every cursor movement extends it), ^a select
  * all, ^c copy, ^x cut, ^v paste, ^f find, ^n find next, ^t top, ^b end,
  * ^u / ^d page up / down, ^k delete line, ^i info, ^q close. The trackball
- * click opens the same commands as a menu. */
+ * click or microphone tap opens the command menu. */
 #include <ctype.h>
 #include "apps/editor/editor_i.h"
 
@@ -51,7 +51,7 @@ static void draw(ed_t *e)
     ed_sel_range(e, &sel_a, &sel_b);              /* stays empty if nothing is selected */
     snprintf(title, sizeof title, "%s%s", e->path[0] ? fs_base(e->path) : "untitled", e->dirty ? " *" : "");
     snprintf(hints, sizeof hints, "%s %3d%%",
-             e->sel ? "^c:copy ^x:cut ^v:paste ^m:end" : "\xE2\x80\xA2:menu ^s:save ^z:undo ^q:quit",
+             e->sel ? "^c:copy ^x:cut ^v:paste ^m:end" : "^:menu ^s:save ^z:undo ^q:quit",
              len ? (int)((uint64_t)e->gs * 100 / len) : 0);
     scroll_to_cursor(e);
     ui_frame(title, hints);
@@ -183,7 +183,7 @@ static int ask_leave(ed_t *e)
     return r == 1 ? 1 : 0;
 }
 
-/* The trackball click menu: returns the key chord of the command chosen, -1 if none. */
+/* The command menu: returns the key chord of the command chosen, -1 if none. */
 static int command_menu(void)
 {
     static const char *const it[] = {
@@ -225,7 +225,7 @@ static void ed_run(const char *vpath, bool autosave)
         ed_selfcheck(e);
 #endif
         draw(e);
-        int k = in_get(e->autosave ? AUTOSAVE_IDLE_MS : -1);
+        int k = in_get_ex(e->autosave ? AUTOSAVE_IDLE_MS : -1, IN_MIC_MENU);
         size_t len = ED_LEN(e);
         if (e->autosave && e->dirty && (k == K_NONE || hal_ms() - last_save > AUTOSAVE_EVERY_MS)) {
             ed_save(e);
@@ -244,7 +244,7 @@ static void ed_run(const char *vpath, bool autosave)
             }
             break;
         }
-        if (k == K_OK) {
+        if (k == K_OK || k == K_MENU) {
             k = command_menu();
             if (k < 0)
                 continue;

@@ -100,7 +100,7 @@ static void show_info(void)
 /* The key help page. */
 static void show_help(void)
 {
-    ui_msg("MAP", "Trackball: move      + -: zoom\nc or click: my position (follows the GPS)\n"
+    ui_msg("MAP", "Trackball: move   pinch or + -: zoom\nc or click: my position (follows the GPS)\n"
                   "g: go to a city or to lat,lon\nk: mark this place   j: marks   x: delete mark\n"
                   "r: record a GPX track (keeps going in the background)\n"
                   "w: whole world        p: packs and GPS\n\n"
@@ -304,7 +304,7 @@ void app_map(void)
             draw_view(fix, gps_lat, gps_lon);
             redraw = false;
         }
-        int k = in_get(IDLE_MS);
+        int k = in_get_ex(IDLE_MS, IN_PINCH);
         if (k == K_NONE)
             continue;
         redraw = true;

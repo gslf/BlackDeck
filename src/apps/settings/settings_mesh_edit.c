@@ -1,10 +1,12 @@
-/* BlackDeck - SETUP: the dialogs of the Mesh radio page.
+/* BlackDeck - MESH: the dialogs of the Mesh radio page.
  *
  * The action rows of the page in settings_mesh.c open these: the node name,
  * the Meshtastic channels and their keys, the MeshCore radio preset and
  * channel list, the MQTT server. Each one edits mcfg directly and calls
  * settings_mesh_touch() so the page restarts the mesh when it closes. */
+#include <ctype.h>
 #include "apps/settings/settings_i.h"
+#include "mesh/crypto/crypto.h"
 
 #define MC_MENU_PRESETS 12                   /* MeshCore radio presets offered in the menu */
 #define MC_KEY_LEN      16                   /* a MeshCore channel key is 16 bytes (32 hex digits) */
@@ -62,7 +64,8 @@ static int hex_decode(const char *s, uint8_t *out, int max)
     unsigned v;
 
     while (s[0] && s[1]) {
-        if (n >= max || sscanf(s, "%2x", &v) != 1)
+        if (n >= max || !isxdigit((unsigned char)s[0]) || !isxdigit((unsigned char)s[1]) ||
+            sscanf(s, "%2x", &v) != 1)
             return -1;
         out[n++] = (uint8_t)v;
         s += 2;
@@ -77,12 +80,12 @@ void settings_mesh_name(void)
     char name[sizeof cfg.devname], short_name[5];
 
     bd_strlcpy(name, cfg.devname, sizeof name);
-    if (ui_input("NODE NAME", name, sizeof name) && name[0]) {
-        bd_strlcpy(cfg.devname, name, sizeof cfg.devname);
-        cfg_save();
-        settings_mesh_touch();
-    }
-    if (mcfg.mode != MESH_MT)
+    if (!ui_input("NODE NAME", name, sizeof name) || !name[0])
+        return;
+    bd_strlcpy(cfg.devname, name, sizeof cfg.devname);
+    cfg_save();
+    settings_mesh_touch();
+    if (!settings_mesh_is_mt())
         return;                              /* the 4-letter short name exists only on Meshtastic */
     bd_strlcpy(short_name, mcfg.short_name, sizeof short_name);
     if (ui_input("SHORT NAME (4 letters)", short_name, sizeof short_name) && short_name[0]) {
@@ -223,7 +226,7 @@ void settings_mesh_mc_preset(void)
 }
 
 /* Action "Channels" (MeshCore): show the channels, with entries to add one
- * (name and 16-byte key in hex) or remove the last one. Picking an existing
+ * (hashtag or private name and 16-byte key in hex) or remove the last one. Picking an existing
  * channel does nothing. */
 void settings_mesh_mc_channel(void)
 {
@@ -235,7 +238,8 @@ void settings_mesh_mc_channel(void)
     int r;
 
     for (int i = 0; i < mcfg.mc_nchan; i++) {
-        snprintf(lines[i], sizeof lines[i], "# %s", mcfg.mc_chan[i].name);
+        const char *label = mcfg.mc_chan[i].name;
+        snprintf(lines[i], sizeof lines[i], "%s%s", label[0] == '#' ? "" : "# ", label);
         items[n++] = lines[i];
     }
     if (mcfg.mc_nchan < MESH_CHANS)
@@ -247,16 +251,48 @@ void settings_mesh_mc_channel(void)
         return;
     if (!strcmp(items[r], "Remove the last one")) {
         mcfg.mc_nchan--;
+        memset(&mcfg.mc_chan[mcfg.mc_nchan], 0, sizeof mcfg.mc_chan[0]);
         settings_mesh_touch();
         return;
     }
     if (!ui_input("CHANNEL NAME", name, sizeof name) || !name[0])
         return;
-    if (!ui_input("KEY, 32 hex digits", key, sizeof key))
+    if (!ui_input("KEY 32 hex (empty = open)", key, sizeof key))
         return;
-    if (hex_decode(key, key_bytes, MC_KEY_LEN) != MC_KEY_LEN) {
-        ui_msg("CHANNEL", "The key must be exactly 32 hex digits (16 bytes).\nNothing changed.");
+    if (!key[0]) {
+        /* MeshCore hashtag channels use the first 16 bytes of SHA-256("#name").
+         * Store the actual key so the radio and companion app use the same bytes. */
+        uint8_t hash[32];
+        size_t len = strlen(name);
+        if (name[0] != '#') {
+            if (len + 2 > sizeof name) {
+                ui_msg("CHANNEL", "Open channel names can have at most 22 letters after #.");
+                return;
+            }
+            memmove(name + 1, name, len + 1);
+            name[0] = '#';
+        }
+        if (!name[1] || strchr(name, ' ')) {
+            ui_msg("CHANNEL", "Enter a hashtag without spaces.");
+            return;
+        }
+        for (char *p = name + 1; *p; p++)
+            *p = (char)tolower((unsigned char)*p);
+        bd_sha256((const uint8_t *)name, strlen(name), hash);
+        memcpy(key_bytes, hash, MC_KEY_LEN);
+    } else if (hex_decode(key, key_bytes, MC_KEY_LEN) != MC_KEY_LEN ||
+               !memcmp(key_bytes, (uint8_t[MC_KEY_LEN]){ 0 }, MC_KEY_LEN)) {
+        ui_msg("CHANNEL", "Use a nonzero 32-digit hex key or leave it empty for an open channel.");
         return;
+    }
+    /* A phone may have added a channel while either dialog was open. */
+    if (mcfg.mc_nchan >= MESH_CHANS)
+        return;
+    for (int i = 0; i < mcfg.mc_nchan; i++) {
+        if (!memcmp(mcfg.mc_chan[i].key, key_bytes, MC_KEY_LEN)) {
+            ui_msg("CHANNEL", "Already joined this channel.");
+            return;
+        }
     }
     bd_strlcpy(mcfg.mc_chan[mcfg.mc_nchan].name, name, sizeof mcfg.mc_chan[0].name);
     memcpy(mcfg.mc_chan[mcfg.mc_nchan].key, key_bytes, MC_KEY_LEN);

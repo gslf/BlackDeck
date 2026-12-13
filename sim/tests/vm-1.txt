@@ -33,7 +33,7 @@ shot sim/out/vm-dice.bmp
 type c
 wait 1500
 shot sim/out/vm-coin.bmp
-type q
+chord q
 wait 200
 shot sim/out/vm-home.bmp
 end

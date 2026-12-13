@@ -152,8 +152,9 @@ bool meshui_conv_delete(const meshui_conv_t *c)
     } else {
         const mesh_proto_t *p = mesh_proto();
 
+        const char *name = p ? p->chan_name(c->chan) : "";
         yes = ui_confirm("Delete the history of #%.30s?\n%d message%s will be erased.",
-                         p ? p->chan_name(c->chan) : "", count, count == 1 ? "" : "s");
+                         name[0] == '#' ? name + 1 : name, count, count == 1 ? "" : "s");
     }
     if (!yes)
         return false;

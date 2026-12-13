@@ -34,7 +34,7 @@
 
 #define BD_NAME    "BLACKDECK"
 #define BD_LOGO    ":#/"                     /* shown before the name in the top bar */
-#define BD_VERSION "0.3"
+#define BD_VERSION "0.4"
 #define LCD_W 320                            /* screen width in pixels */
 #define LCD_H 240                            /* screen height in pixels */
 #define PATH_MAX_BD 256                      /* longest virtual path, including the NUL */
@@ -184,6 +184,7 @@ enum {
     K_OK,           /* trackball click */
     K_TOUCH,        /* tap: in_tx / in_ty */
     K_QUIT,         /* app must unwind now (global app switch) */
+    K_MENU,         /* microphone tap, when requested */
     K_CHORD = 0x200 /* trackball held + key: CHORD('s') */
 };
 
@@ -198,6 +199,9 @@ extern int in_tx, in_ty;                     /* pixel position of the last K_TOU
  * Returns a key code, or K_NONE when the time is up. A long press of the
  * trackball, or of the keyboard's modifier key on its own, arrives as K_ESC. */
 int  in_get(int timeout_ms);
+/* Allow a standalone mic tap, map gestures, or the VM's unconditional ^q interrupt. */
+enum { IN_MIC_MENU = 1, IN_PINCH = 2, IN_KEEP_QUIT_CHORD = 4 };
+int  in_get_ex(int timeout_ms, int flags);
 
 void in_activity(void);                      /* keep the screen awake */
 

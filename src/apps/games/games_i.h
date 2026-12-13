@@ -8,9 +8,8 @@
  *   mines.c         MINES    (minesweeper)
  *   duel.c          DUEL     (paddle duel against the machine)
  *
- * Every game is full screen on the framebuffer, draws only what changed, runs
- * on taps (there is no key-release and no auto-repeat) and uses nothing but
- * the four theme colors. */
+ * Every game is full screen on the framebuffer, draws only what changed and
+ * uses the four theme colors. */
 #ifndef BD_GAMES_I_H
 #define BD_GAMES_I_H
 
@@ -28,7 +27,7 @@ typedef struct {
 
 extern const game_info_t games_info[N_GAMES];
 
-#define G_DOT "\xE2\x80\xA2"                 /* UTF-8 bullet: the "hold" key glyph in hints */
+#define G_DOT "\xE2\x80\xA2"                 /* UTF-8 bullet: separator and life counter */
 #define G_TOP (FH + 4)                       /* first playfield pixel row under the HUD */
 #define G_FRAME_MS 20                        /* frame period of the real-time games (50 fps) */
 
@@ -50,7 +49,7 @@ static inline bool games_is_go(int k)
 }
 
 /* Swallow input for `ms` milliseconds (animations, anti-mash).
- * Returns false when the app must quit. */
+ * Returns false on back or an app switch. */
 bool games_nap(int ms);
 
 /* -------------------------------------------------------------- drawing */
@@ -69,10 +68,6 @@ void games_hud_reset(void);
 /* Top status line: the game name as an inverted tag on the left, the printf
  * formatted text right-aligned. Repaints only when the text changed. */
 void games_hud(const char *name, const char *fmt, ...) __attribute__((format(printf, 2, 3)));
-
-/* Centered message box: a title and up to three lines (NULL = unused).
- * When there is more than one line the last one is dimmed. */
-void games_panel(const char *title, const char *l1, const char *l2, const char *l3);
 
 /* --------------------------------------------------------- common screens */
 

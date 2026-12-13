@@ -311,9 +311,9 @@ the internal storage (always there, even without a card).
 
 ## Errors, interruption and limits
 
-**Stopping an app**: trackball pressed + `q` always interrupts, even an infinite
-loop. The quick app switch (trackball + space) closes the running app.
-It is good manners to also quit on `q` or `ESC`, as the examples do.
+Press `^q` (microphone + `q`) to interrupt a running app, even inside a loop.
+The VM handles this shortcut. Full-screen apps can show `^q:quit` themselves.
+Apps with the standard bars already have this hint. The quick app switch (`^space`) also closes the running app.
 
 **Errors**: both the ones in the source (found before starting) and the ones at
 run time show a box with file, line and explanation, then you go back

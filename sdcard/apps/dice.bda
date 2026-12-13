@@ -1,7 +1,7 @@
 # name: Dice
 # desc: Dice and coin flip
 # author: BlackDeck
-# version: 1.0
+# version: 1.1
 
 S = 52                  # size of a die in pixels
 n = 2                   # how many dice
@@ -73,12 +73,12 @@ fn coin()
 end
 
 cls()
-text(0, H - FH, "enter:roll  </>:dice  c:coin  q:quit", DIM)
+text(0, H - FH, "enter:roll  </>:dice  c:coin", DIM)
 draw(0)
 center(DY + S + 12, "press enter to roll", DIM)
 while 1
   k = key()
-  if k == 'q' or k == ESC then break end
+  if k == ESC then break end
   if k == ENTER or k == OK or k == ' ' then roll() end
   if k == 'c' then coin() end
   if k == LEFT or k == RIGHT or k == UP or k == DOWN then

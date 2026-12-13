@@ -10,7 +10,7 @@
  *   settings_display.c  Display, Keyboard & input, Sound
  *   settings_wifi.c     WiFi
  *   settings_radio.c    Bluetooth, GPS
- *   settings_mesh.c     Mesh radio: the page itself (settings_mesh, also opened from the MESH app)
+ *   settings_mesh.c     Mesh radio: the page itself (settings_mesh, opened from the MESH app)
  *   settings_mesh_edit.c  the dialogs of the Mesh radio page (names, channels, keys, MQTT server)
  *   settings_system.c   Date & time, Power, Storage
  *   keys.c              the KEYS app (shortcut editor), independent of the rest
@@ -68,6 +68,7 @@ enum { SETTINGS_N_IDLE = 7 };
 extern const char *const settings_idle_names[SETTINGS_N_IDLE];
 
 /* ---- Mesh radio page ---- */
+bool settings_mesh_is_mt(void);             /* protocol selected on the settings page */
 void settings_mesh_touch(void);              /* settings_mesh.c: a mesh setting changed, restart on leaving */
 void settings_mesh_name(void);               /* settings_mesh_edit.c: the dialogs behind the action rows */
 void settings_mesh_mt_channel(void);

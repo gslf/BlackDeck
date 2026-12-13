@@ -1,5 +1,5 @@
 /* BlackDeck - MESH: chats, nodes and a vector map for the LoRa mesh
- * (Meshtastic or MeshCore, whichever is selected in SETUP).
+ * (Meshtastic or MeshCore, whichever is selected in MESH > s).
  *
  * This file is the home screen of the app: a status banner (network, radio
  * state, frequency, packet counters) above the list of conversations - the
@@ -50,7 +50,7 @@ static void banner(int row)
                  (unsigned)mesh_stat(0), (unsigned)mesh_stat(1), (unsigned)(air_ms / 1000),
                  (unsigned)(air_ms / 100 % 10));
         tui_textn(1, row + 1, COLS - 2, line, A_DIM);
-        if (mcfg.mqtt_on)
+        if (p == &mesh_mt && mcfg.mqtt_on)
             tui_printf(COLS - 18, row, mesh_mqtt_up() ? A_HI : A_DIM, "MQTT %.12s", mesh_mqtt_status());
     } else {
         const char *hint = mcfg.mode == MESH_OFF ? "press s to choose a network and a region"
@@ -71,8 +71,10 @@ static int home_collect(const mesh_proto_t *p)
     int n_orphans;
     int n = 0;
 
-    for (int i = 0; i < p->chan_count() && i < MESH_CHANS; i++)
-        convs[n++] = (meshui_conv_t){ false, 0, i };
+    for (int i = 0; i < p->chan_count() && i < MESH_CHANS; i++) {
+        if (p->chan_name(i)[0])              /* the phone can leave gaps between channel slots */
+            convs[n++] = (meshui_conv_t){ false, 0, i };
+    }
     for (int i = 0; i < mesh_node_count(); i++) {
         const mesh_node_t *nd = mesh_node_at(i);
 
@@ -106,8 +108,9 @@ static void home_draw_conv(const mesh_proto_t *p, const meshui_conv_t *c, int r,
         tui_textn(3, r, 14, meshui_node_label(c->peer, label, sizeof label), at);
     } else {
         unread = mesh_chan_unread(c->chan);
+        const char *name = p->chan_name(c->chan);
         tui_text(1, r, "#", sel ? A_INV : A_HI);
-        tui_textn(3, r, 14, p->chan_name(c->chan), at);
+        tui_textn(3, r, 14, name[0] == '#' ? name + 1 : name, at);
     }
     tui_textn(18, r, COLS - 23, last, sel ? A_INV : A_DIM);
     if (unread)
@@ -183,6 +186,8 @@ void app_mesh(void)
             meshui_map_view(0);
         } else if (k == 's') {
             settings_mesh();
+            if (mesh_proto() != p)
+                l = (ui_list_t){ 0 };        /* start at the new network's first channel */
         } else if (k == 'd') {
             if (l.sel < n_conv)
                 meshui_conv_delete(&convs[l.sel]);

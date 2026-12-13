@@ -242,7 +242,7 @@ void mesh_poll(void)
         proto->tick(now);
         mesh_tx_pump(now);
         mesh_nodes_autosave(now);
-        if (mcfg.mode == MESH_MC && mc_ts_get() && mc_ts_get() + TS_MARGIN_S > ts_reserved) {
+        if (proto == &mesh_mc && mc_ts_get() && mc_ts_get() + TS_MARGIN_S > ts_reserved) {
             ts_reserved = mc_ts_get() + TS_RESERVE_S;   /* written an hour ahead: one small write per hour */
             fs_write_all(TS_FILE, &ts_reserved, 4);
         }

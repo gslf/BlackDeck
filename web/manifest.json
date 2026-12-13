@@ -1,7 +1,7 @@
 {
   "name": "BlackDeck",
-  "version": "0.3",
-  "size_kb": 1475,
+  "version": "0.4",
+  "size_kb": 1476,
   "new_install_prompt_erase": true,
   "builds": [
     {

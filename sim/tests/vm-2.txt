@@ -48,7 +48,7 @@ wait 200
 key enter
 wait 3000
 shot sim/out/vm-timer2.bmp
-type q
+chord q
 wait 200
 type life
 key enter
@@ -57,7 +57,7 @@ shot sim/out/vm-life.bmp
 key space
 wait 300
 shot sim/out/vm-life2.bmp
-type q
+chord q
 wait 200
 type spiro
 key enter
@@ -66,7 +66,7 @@ shot sim/out/vm-spiro.bmp
 key enter
 wait 3000
 shot sim/out/vm-spiro2.bmp
-type q
+chord q
 wait 200
 type doodle
 key enter
@@ -85,7 +85,7 @@ wait 100
 touch 60 200
 wait 100
 shot sim/out/vm-doodle.bmp
-type q
+chord q
 wait 200
 type zerr
 key enter

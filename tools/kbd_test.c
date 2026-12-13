@@ -22,6 +22,9 @@ int main(void)
     CHECK(kbm_mode() == KBM_PROBING);
     tap(1, 0);                                     /* e: a key outside column 0 settles it at once */
     CHECK(kbm_mode() == KBM_RAW); CHECK(no == 1 && out[0] == 'e');
+    key(0, 3, 1); poll_raw(60, 10); CHECK(kbm_held('a') && !kbm_held('d'));
+    key(0, 3, 0); key(1, 2, 1); poll_raw(60, 10); CHECK(!kbm_held('a') && kbm_held('d'));
+    key(1, 2, 0); poll_raw(60, 10); CHECK(!kbm_held('d')); drain();
     no = 0; tap(0, 0); tap(0, 3); tap(0, 5);       /* q a space */
     CHECK(no == 3 && out[0] == 'q' && out[1] == 'a' && out[2] == ' ');
     no = 0; key(1, 6, 1); tap(2, 0); key(1, 6, 0); poll_raw(30, 10);          /* shift+r */

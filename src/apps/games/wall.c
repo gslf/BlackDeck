@@ -298,10 +298,12 @@ static bool wall_play(void)
                 games_slide_step(&wl.pad, -WL_PAD_NUDGE);
             } else if (k == K_RIGHT) {
                 games_slide_step(&wl.pad, WL_PAD_NUDGE);
-            } else if (k == 'a' || k == 'j') {
-                games_slide_glide(&wl.pad, -1);
-            } else if (k == 'd' || k == 'l') {
-                games_slide_glide(&wl.pad, 1);
+            } else if (k == 'a' || k == 'j' || k == 'd' || k == 'l') {
+                int dir = (k == 'a' || k == 'j') ? -1 : 1;
+                if (hal_kbd_held(k))
+                    games_slide_glide(&wl.pad, dir);
+                else                         /* short tap or classic keyboard */
+                    games_slide_step(&wl.pad, dir * WL_PAD_VGLIDE);
             } else if (k == K_TOUCH) {       /* the bat goes under the finger */
                 games_slide_glide(&wl.pad, 0);
                 wl.pad.tgt = CLAMP(in_tx - WL_PAD_W / 2, wl.pad.lo, wl.pad.hi);
@@ -312,7 +314,10 @@ static bool wall_play(void)
             }
         }
 
-        /* advance one frame */
+        /* Stop on release, before moving the bat again. */
+        if ((wl.pad.glide < 0 && !hal_kbd_held('a') && !hal_kbd_held('j')) ||
+            (wl.pad.glide > 0 && !hal_kbd_held('d') && !hal_kbd_held('l')))
+            games_slide_glide(&wl.pad, 0);
         games_slide_tick(&wl.pad, WL_PAD_VMAX, WL_PAD_VGLIDE);
         if (wl.stuck) {
             wl.bx = (wl.pad.pos + WL_PAD_W / 2 - WL_BALL / 2) << 8;
@@ -359,8 +364,8 @@ static bool wall_play(void)
 void games_run_wall(void)
 {
     static const char *const help[] = {
-        "left right|nudge the bat", "a   d|glide left / right", "s|stop",
-        "space|serve", "p   hold" G_DOT "|pause   leave",
+        "left right|nudge the bat", "hold a / d|move left / right",
+        "space|serve", "p|pause",
     };
     if (!games_intro(G_WALL, help, ARRAY_N(help))) {
         return;

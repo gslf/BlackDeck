@@ -12,12 +12,12 @@ Written from scratch in C on ESP-IDF: no graphics library, no UI framework, a si
 - **MESH** – Meshtastic or MeshCore over LoRa: channels, contacts, direct messages, node list, traceroute, node map
 - **Phone apps** – the official Meshtastic and MeshCore apps can connect over Bluetooth LE
 - **USB drive** – the SD card shows up on a computer when the device is plugged in
-- **MAP** – offline vector maps with GPS, map packs on the SD card, marks, GPX tracks
+- **MAP** – offline vector maps with GPS, pinch zoom, map packs on the SD card, marks, GPX tracks
 - **FILES / EDIT / NOTES** – file manager, UTF-8 text editor, autosaving notes
 - **Images and video** – JPEG, BMP and Motion-JPEG viewers
 - **CHESS / GAMES** – a chess engine with ten levels and five arcade games
 - **APPS** – small programs in a built-in scripting language (`.bda` files)
-- **SETUP** – display, input, sound, WiFi, Bluetooth, GPS, mesh radio, time, power, storage
+- **SETUP** – display, input, sound, WiFi, Bluetooth, GPS, time, power, storage
 
 The full user manual (keys, mesh details, map packs, test status, known limitations) is in
 [docs/MANUAL.md](docs/MANUAL.md).
@@ -62,9 +62,10 @@ pio run -e tdeck -t upload
 ```
 
 If the serial port does not show up, power the device off, hold the trackball down and power it on again.
-Then copy the contents of `sdcard/` to a FAT32 SD card to get the example apps.
+Copy the contents of `sdcard/` to a FAT32 SD card to install or update the example apps.
+Flashing the firmware leaves the apps on the card unchanged.
 
-A browser installer lives in `web/`; `tools/release.sh` builds the firmware and copies the images there.
+A browser installer lives in `web/`; `tools/release.sh` builds the firmware and copies the images and an archive of the SD apps there (requires `zip`).
 
 ## Desktop simulator
 
@@ -75,7 +76,7 @@ make -C sim run
 ```
 
 Arrow keys are the trackball, `Ctrl` is the trackball button, `Esc` goes back, the mouse is the touch screen.
-Scripted, headless runs (used by the tests in `sim/tests/`) are described in the manual.
+Scripted, headless runs (used by the tests in `sim/tests/`) are described in the manual. Run `python3 sim/tests/v04.py` after building the simulator for the v0.4 regression checks.
 
 ## Source layout
 

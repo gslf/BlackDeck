@@ -152,7 +152,7 @@ int vm_read_key(Vm *vm, bool block)
     for (;;) {
         if (vm->kq_n)
             break;
-        int k = in_get(block ? -1 : 0);
+        int k = in_get_ex(block ? -1 : 0, IN_KEEP_QUIT_CHORD);
         vm->last_poll = hal_ms();
         if (!vm_take_key(vm, k))
             return K_NONE;
@@ -182,5 +182,5 @@ bool vm_poll(Vm *vm)
     if (now - vm->last_poll < SC_POLL_MS)
         return true;
     vm->last_poll = now;
-    return vm_take_key(vm, in_get(0));
+    return vm_take_key(vm, in_get_ex(0, IN_KEEP_QUIT_CHORD));
 }

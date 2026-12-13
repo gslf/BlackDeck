@@ -102,7 +102,7 @@ static void new_note(void)
 /* Draws the list: title on the left, creation date (from the file name) on the right. */
 static void draw_list(const note_t *notes, int n, const ui_list_t *l, int rows)
 {
-    ui_frame("NOTES", "n:new enter:open d:delete ^q:back");
+    ui_frame("NOTES", "^:menu n:new enter:open d:del ^q:back");
     if (!n) {
         tui_text(2, BODY_ROW + 1, "No notes yet.", A_NORM);
         tui_text(2, BODY_ROW + 2, "Press n and start typing.", A_DIM);
@@ -141,7 +141,14 @@ void app_notes(void)
         while (!reload) {
             ui_list_fix(&l, rows);
             draw_list(notes, n, &l, rows);
-            int k = in_get(-1);
+            int k = in_get_ex(-1, IN_MIC_MENU);
+            if (k == K_MENU) {
+                static const char *const items[] = { "New note", "Open note", "Delete note" };
+                int action = ui_menu("NOTES", items, n ? ARRAY_N(items) : 1, 0);
+                if (action < 0)
+                    continue;
+                k = action == 0 ? 'n' : action == 1 ? K_ENTER : 'd';
+            }
             if (k == K_QUIT || IS_BACK(k) || k == K_BKSP) {
                 free(notes);
                 return;

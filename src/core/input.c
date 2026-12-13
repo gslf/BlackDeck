@@ -88,9 +88,51 @@ void in_activity(void)
     last_act = hal_ms();
 }
 
+/* Maps defer a single-finger tap until release. Once a second finger
+ * joins, neither finger can recenter the map as the gesture ends. */
+static void poll_touch(int flags, uint32_t now)
+{
+    static bool pending_tap;
+    static int span_sq;
+    hal_touch_t t = cfg.touch_on ? hal_touch_read() : (hal_touch_t){ 0 };
+    bool pinch = (flags & IN_PINCH) != 0;
+    if (!pinch || !cfg.touch_on)
+        pending_tap = false;
+    if (!pinch || t.count < 2)
+        span_sq = 0;
+    if (!t.count) {
+        if (pending_tap)
+            push(K_TOUCH);
+        pending_tap = touch_was = false;
+        return;
+    }
+    if (pinch && t.count >= 2) {
+        pending_tap = false;
+        /* A change of roughly 40% in distance steps one zoom level.
+         * Ignore nearly coincident contacts and rebase after each step. */
+        if (t.span_sq >= 16 * 16) {
+            if (!span_sq)
+                span_sq = t.span_sq;
+            else if (t.span_sq >= 2 * span_sq || 2 * t.span_sq <= span_sq) {
+                push(t.span_sq > span_sq ? '+' : '-');
+                span_sq = t.span_sq;
+            }
+        }
+        last_act = now;
+    } else if (!touch_was && now - touch_t > TOUCH_GAP_MS) {
+        in_tx = t.x;
+        in_ty = t.y;
+        pending_tap = pinch;
+        if (!pinch)
+            push(K_TOUCH);
+    }
+    touch_t = now;
+    touch_was = true;
+}
+
 /* Read the keyboard, the trackball and the touch screen once and queue the
  * resulting keys. */
-static void poll(void)
+static void poll(int flags)
 {
     uint32_t now = hal_ms();
     int dx = 0, dy = 0, c;
@@ -98,8 +140,9 @@ static void poll(void)
     hal_ball_read(&dx, &dy, &pressed);
 
     /* keyboard */
+    bool typed = false;
     for (int i = 0; i < KBD_READS_MAX && (c = hal_kbd_read()) != 0; i++) {
-        mod_used = true;                                  /* any key cancels the modifier's long press */
+        typed = true;
         if (c >= 0x100) {                                 /* chords made by the keyboard, simulator shortcuts */
             push(c);
             continue;
@@ -124,10 +167,14 @@ static void poll(void)
         mod_down = true;
         mod_t = now;
         mod_used = false;
-    } else if (!mod && mod_down) {
+    }
+    mod_used |= typed;                       /* includes a chord in the first sample of a press */
+    if (!mod && mod_down) {
         mod_down = false;
         if (!mod_used && now - mod_t >= CLICK_MAX_MS)
             push(K_ESC);
+        else if (!mod_used && (flags & IN_MIC_MENU))
+            push(K_MENU);
     }
 
     /* trackball button */
@@ -171,19 +218,7 @@ static void poll(void)
         }
     }
 
-    /* touch: one K_TOUCH when a finger lands */
-    if (cfg.touch_on) {
-        int x, y;
-        bool t = hal_touch_read(&x, &y);
-        if (t && !touch_was && now - touch_t > TOUCH_GAP_MS) {
-            in_tx = CLAMP(x, 0, LCD_W - 1);
-            in_ty = CLAMP(y, 0, LCD_H - 1);
-            push(K_TOUCH);
-        }
-        if (t)
-            touch_t = now;
-        touch_was = t;
-    }
+    poll_touch(flags, now);
 
     if (q_head != q_tail || pressed)
         last_act = now;
@@ -200,14 +235,14 @@ static void screen_sleep(void)
     hal_cpu_mhz(SLEEP_CPU_MHZ);
     for (;;) {                                /* everything pauses until a key or the ball */
         hal_nap(SLEEP_NAP_MS);
-        poll();
+        poll(0);
         sys_tick(false);
         if (q_head != q_tail || ball_down)
             break;
     }
     while (ball_down) {                       /* wait for the button to be released */
         hal_sleep(20);
-        poll();
+        poll(0);
     }
     q_head = q_tail = 0;                      /* the waking input is swallowed */
     sys_wake();
@@ -238,9 +273,14 @@ void in_screen_off(void)
  *
  * Global shortcuts are consumed here and never reach the app: CHORD(' ') opens
  * the GO menu and CHORD of an upper-case letter runs the action bound to that
- * letter in cfg.act_key. CHORD('q') is returned as K_ESC, so it goes back
- * wherever a long press does. */
+ * letter in cfg.act_key. CHORD('q') is returned as K_ESC unless the script
+ * interpreter requests the original chord to interrupt a running program. */
 int in_get(int timeout_ms)
+{
+    return in_get_ex(timeout_ms, 0);
+}
+
+int in_get_ex(int timeout_ms, int flags)
 {
     uint32_t t0 = hal_ms();
     gfx_flush();
@@ -249,7 +289,7 @@ int in_get(int timeout_ms)
             return K_QUIT;
         int k = pop();
         if (k == K_NONE) {
-            poll();
+            poll(flags);
             k = pop();
         }
         if (k != K_NONE) {
@@ -264,8 +304,8 @@ int in_get(int timeout_ms)
                     gfx_flush();
                     continue;
                 }
-                if (c == 'q')                             /* modifier + q is "back" on every screen: */
-                    return K_ESC;                         /* hand it over as a long press */
+                if (c == 'q')
+                    return flags & IN_KEEP_QUIT_CHORD ? k : K_ESC;
                 if (c >= 'A' && c <= 'Z') {
                     int act = -1;
                     for (int i = 0; i < N_ACT; i++) {

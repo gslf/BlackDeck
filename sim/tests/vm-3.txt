@@ -24,7 +24,7 @@ shot sim/out/vm-b-dice.bmp
 type c
 wait 1500
 shot sim/out/vm-b-coin.bmp
-type q
+chord q
 wait 200
 type calc
 key enter
@@ -80,19 +80,19 @@ wait 300
 type l
 wait 200
 shot sim/out/vm-b-timer.bmp
-type q
+chord q
 wait 200
 type life
 key enter
 wait 1500
 shot sim/out/vm-b-life.bmp
-type q
+chord q
 wait 200
 type spiro
 key enter
 wait 3000
 shot sim/out/vm-b-spiro.bmp
-type q
+chord q
 wait 200
 type doodle
 key enter
@@ -106,7 +106,7 @@ wait 100
 touch 60 200
 wait 100
 shot sim/out/vm-b-doodle.bmp
-type q
+chord q
 wait 200
 type zprint
 key enter

@@ -1,10 +1,10 @@
 # name: Timer
 # desc: Stopwatch and timer
 # author: BlackDeck
-# version: 1.0
+# version: 1.1
 #
 # enter: start/stop   l: lap   r: reset   m: stopwatch/countdown
-# up/down: countdown minutes   q: quit
+# up/down: countdown minutes   ^q: quit
 
 # 3x5 pixel digits, 15 bits each, top-left pixel first
 font = [31599, 9362, 29671, 29647, 23497, 31183, 31215, 29257, 31727, 31695]
@@ -61,7 +61,7 @@ fn frame()
   rect(X0 + 18 * SC, Y0 + 4 * SC, SC - 1, SC - 1, FG)
   if mode then text(X0, 2, "COUNTDOWN  up/down: minutes", DIM)
   else text(X0, 2, "STOPWATCH", DIM) end
-  text(0, H - FH, "enter:go/stop l:lap r:reset m:mode q", DIM)
+  text(0, H - FH, "enter:go/stop l:lap r:reset m:mode", DIM)
   for i = 0 to len(laps) - 1
     text(X0, Y0 + 6 * SC + 4 + i * FH, "lap " + (i + 1) + "  " + fmt(laps[i]), FG)
   end
@@ -92,7 +92,7 @@ while 1
   show(ms)
   if running then awake() end
   k = inkey()
-  if k == 'q' or k == ESC then break end
+  if k == ESC then break end
   if k == ENTER or k == OK or k == ' ' then
     if running then acc = elapsed() else base = ticks() end
     running = 1 - running

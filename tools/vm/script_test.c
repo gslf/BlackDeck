@@ -93,6 +93,11 @@ void ui_msg(const char *title, const char *fmt, ...)
 
 /* Keyboard: the scripted keys, then nothing. A timed wait just moves the
  * clock forward. */
+int in_get_ex(int timeout_ms, int flags)
+{
+    (void)flags;
+    return in_get(timeout_ms);
+}
 int in_get(int timeout_ms)
 {
     gfx_flush();

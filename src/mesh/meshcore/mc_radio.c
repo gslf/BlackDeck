@@ -1,6 +1,6 @@
 /* BlackDeck - MeshCore module: radio settings.
  *
- * The list of stock radio presets (shown in SETUP > Mesh through mc_preset_*),
+ * The list of stock radio presets (shown in MESH > s through mc_preset_*),
  * the default preset of each regulatory region, and the translation of the
  * settings in mcfg into a LoRa configuration for the HAL.
  *

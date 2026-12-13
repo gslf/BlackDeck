@@ -17,6 +17,7 @@
 #include <stdint.h>
 #include <stdio.h>
 #include "core/bd.h"
+#include "hal/hal.h"
 
 /* ---- set from the command line (sim_main.c) ---- */
 extern char  sim_root[512];                  /* host directory that holds the fake /sd, /int and cfg.bin */
@@ -29,8 +30,9 @@ extern bool     sim_lcd_dirty;               /* sim_lcd changed since the window
 extern int      sim_ball_dx, sim_ball_dy;    /* trackball steps not yet read by the firmware */
 extern bool     sim_ball_pressed;            /* trackball button held */
 extern bool     sim_mod_held;                /* keyboard modifier key held (scripts only) */
-extern bool     sim_touch_down;              /* finger on the screen ... */
-extern int      sim_touch_x, sim_touch_y;    /* ... at this LCD position */
+extern hal_touch_t sim_touch;
+extern bool sim_tap;                         /* one-shot touch in scripts */
+extern bool sim_held[128];                   /* base keys down */
 extern int      sim_blits, sim_blit_px;      /* statistics: hal_lcd_blit() calls and pixels copied */
 
 uint32_t sim_real_ms(void);                  /* wall-clock milliseconds since the first call */

@@ -42,7 +42,7 @@
     <h2><span>01</span> what's inside</h2>
     <ul class="feat">
       <li><b>MESH</b><i>LoRa network: talks to <b>Meshtastic</b> or <b>MeshCore</b> nodes (one network at a time). Channels, encrypted direct messages, node list and a vintage vector map with coastlines, borders and cities. On Meshtastic also telemetry, trace route and an MQTT gateway over WiFi.</i></li>
-      <li><b>MAP</b><i>Offline vector map with GPS. Street-level detail from map packs on the SD card (OpenStreetMap), a built-in world map without them. GPX tracks, marks, go-to by city name.</i></li>
+      <li><b>MAP</b><i>Offline vector map with GPS and two-finger zoom. Street-level detail from map packs on the SD card (OpenStreetMap), a built-in world map without them. GPX tracks, marks, go-to by city name.</i></li>
       <li><b>FILES</b><i>Browse the SD card and internal storage. Copy, move, rename, delete. Opens text, images, video and apps.</i></li>
       <li><b>EDIT</b><i>UTF-8 text editor with word wrap, find, save as. Files up to 512 KB.</i></li>
       <li><b>NOTES</b><i>Notepad with autosave to the internal flash: works even without an SD card.</i></li>
@@ -51,8 +51,8 @@
       <li><b>CHESS</b><i>Full chess against the on-device computer, 10 levels, from about 1000 to about 2250 Elo. Move with the trackball or type standard notation: <kbd>e4</kbd>, <kbd>Nf3</kbd>, <kbd>exd5</kbd>, <kbd>O-O</kbd>.</i></li>
       <li><b>GAMES</b><i>Five original retro games: Serpent, Stack, Wall, Mines, Duel.</i></li>
       <li><b>APPS</b><i>Installable programs: a single <kbd>.bda</kbd> file on the SD card, written in a tiny language.</i></li>
-      <li><b>SETUP</b><i>All the hardware: display, key backlight, trackball, touch, audio, WiFi, Bluetooth, GPS, mesh radio, time, power.</i></li>
-      <li><b>KEYS</b><i>Reassignable global shortcuts: hold the trackball down and press a key.</i></li>
+      <li><b>SETUP</b><i>Display, key backlight, trackball, touch, audio, WiFi, Bluetooth, GPS, time, power.</i></li>
+      <li><b>KEYS</b><i>Hold the microphone key and press another key to use a shortcut.</i></li>
     </ul>
   </section>
 
@@ -82,7 +82,8 @@
     <table class="keys">
       <tr><td><kbd>●</kbd> roll</td><td>move the cursor</td></tr>
       <tr><td><kbd>●</kbd> click</td><td>select / context menu</td></tr>
-      <tr><td><kbd>●</kbd> hold ½ s</td><td>back</td></tr>
+      <tr><td>tap <kbd>^</kbd></td><td>open the menu in EDIT and NOTES</td></tr>
+      <tr><td><kbd>^</kbd>+<kbd>q</kbd></td><td>back, leave a game or quit an app</td></tr>
       <tr><td><kbd>^</kbd>+<kbd>space</kbd></td><td>GO menu: jump anywhere with one letter</td></tr>
       <tr><td><kbd>^</kbd>+<kbd>Shift</kbd>+<kbd>letter</kbd></td><td>direct jump (F files, E editor, N notes, C chess…)</td></tr>
       <tr><td><kbd>^</kbd>+<kbd>s</kbd> / <kbd>f</kbd> / <kbd>q</kbd></td><td>in the editor: save / find / close</td></tr>
@@ -96,6 +97,7 @@
       <div>
         <p>A BlackDeck app is <b>a <kbd>.bda</kbd> text file</b>. Copy it to <kbd>/sd/apps</kbd> and it shows up in the launcher. No toolchain: you can write and edit it on the device itself, with the built-in editor.</p>
         <p>The firmware compiles it to bytecode and runs it in a virtual machine with memory limits, bounds checking on every access and an interrupt that is always available (<kbd>^</kbd>+<kbd>q</kbd>). A faulty app cannot hang the device.</p>
+        <p><a href="apps.zip" download>Download the example apps</a> and extract the <kbd>apps</kbd> folder to the root of your SD card. Replace older copies to update the controls.</p>
         <p class="note">Text, pixels, keys, files, sound, time: the full list is in <kbd>docs/APPS.md</kbd>.</p>
       </div>
 <pre class="code"><b># name: Dice</b>
@@ -109,7 +111,7 @@ while 1
   a = roll()
   b = roll()
   print("You rolled ", a, " + ", b)
-  if key() == 'q' then break end
+  if key() == ESC then break end
 end</pre>
     </div>
   </section>
@@ -140,7 +142,7 @@ end</pre>
     <h2><span>06</span> things to know</h2>
     <ul class="plain">
       <li>Designed for the <b>T-Deck Plus</b> (ESP32-S3, 16 MB flash, 8 MB PSRAM). On the T-Deck without GPS it works the same way, the GPS entry stays empty.</li>
-      <li><b>Mesh</b>: choose network and <b>region</b> in SETUP &gt; Mesh radio; without a region the radio does not transmit. Meshtastic and MeshCore cannot be used together: there is only one radio. With the mesh off the LoRa radio stays asleep.</li>
+      <li>Open <b>MESH</b> and press <kbd>s</kbd> to choose the network and <b>region</b>. The radio needs a region to transmit. Leave the key empty to join an open MeshCore hashtag channel. Meshtastic and MeshCore cannot be used together: there is only one radio. With the mesh off the LoRa radio stays asleep.</li>
       <li>Mesh support is verified with protocol tests and in the simulator, <b>not yet on air</b> against real devices.</li>
       <li>Videos must be converted to Motion-JPEG 320×240: <kbd>tools/mkvideo.sh film.mp4 film.avi</kbd>.</li>
       <li>Progressive JPEG and PNG are not supported; neither are audio in videos and the microphone.</li>

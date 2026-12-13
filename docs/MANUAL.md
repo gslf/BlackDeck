@@ -30,7 +30,7 @@ Written from scratch in C on ESP-IDF: no graphics library, no UI framework.
 | **CHESS** | full chess against the CPU (10 levels), moves by trackball, touch or by typing them: standard notation (`e4`, `Nf3`, `exd5`, `O-O`, `e8=Q`) or coordinates (`e2e4`) |
 | **GAMES** | Serpent, Stack, Wall, Mines, Duel |
 | **APPS** | single-file `.bda` programs, run by a VM — see [APPS.md](APPS.md) |
-| **SETUP** | display, theme, font, key backlight, trackball, touch, audio, WiFi + NTP, Bluetooth LE, GPS, mesh radio, time zone, CPU, battery, storage |
+| **SETUP** | display, theme, font, key backlight, trackball, touch, audio, WiFi + NTP, Bluetooth LE, GPS, time zone, CPU, battery, storage |
 | **KEYS** | reassignable global shortcuts |
 
 ### Keys
@@ -44,10 +44,10 @@ written `^`: hold it and press another key. The trackball (●) moves, selects a
 | click ● | select / menu |
 | hold ● for half a second | back |
 | hold the modifier key alone for half a second | back (when the keyboard reports raw keys) |
-| `^` + `q` | back, on every screen |
+| tap `^` | open the menu in EDIT and NOTES |
 | `^` + `space` | GO menu, then a letter |
 | `^` + `Shift` + letter | direct jump (F, E, N, C, G, A, S, K, M mesh, O map; L turns the screen off, P screenshot, U/D brightness) |
-| `^` + `q` | close / interrupt an app |
+| `^` + `q` | back, leave a game or interrupt a script |
 
 The top bar shows, from the left: `^` while the modifier is held, `M` mesh on (with the unread count), `W` WiFi, `b` Bluetooth on (`B` = a phone is connected),
 `G` GPS (lower case = no fix yet), a lightning bolt while charging, the battery level (`!` in front when it is low) and the clock. At 15% and again at 5%
@@ -103,15 +103,15 @@ tools/shot.sh sim/tests/t1.txt
 
 ## Mesh: Meshtastic and MeshCore
 
-`SETUP > Mesh radio`: choose the **network** and the **region** (without a region the radio does not transmit), then open
-`MESH`. There is only one radio, so you use one network at a time; switching takes a few seconds from the menu.
+Open `MESH` and press `s` to choose the **network** and **region**. The radio needs a region to transmit.
+Press `^q` to return to the conversation list. Each network has its own channels, nodes and chat history.
 The page shows only the options of the selected network (Meshtastic: hop limit, modem preset, channel, telemetry, MQTT;
 MeshCore: radio preset, channels).
 
 | | Meshtastic | MeshCore |
 |---|---|---|
 | Default EU radio | 869.525 MHz, 250 kHz, SF11, sync 0x2B | 869.618 MHz, 62.5 kHz, SF8, CR 4/8, sync 0x12 |
-| Channels | default primary (LongFast) or private with name + base64 key | Public + up to 3 channels with a hex key |
+| Channels | default primary (LongFast) or private with name + base64 key | Public + up to 3 open or private channels |
 | Direct messages | PKI (X25519 + AES-CCM), ACKs and retransmissions | ECDH + AES/HMAC, ACKs, direct path after the first exchange |
 | Presence | NodeInfo and position, like a CLIENT node | Ed25519-signed advert, chat node |
 | Forwarding | rebroadcasts other nodes' packets (flooding) | does not repeat (like a companion client) |
@@ -126,7 +126,7 @@ the node table fills up.
 In the node list, `enter` on a node offers Message, Show on map, Info (with its telemetry), Save in contacts and Trace route;
 `t` shows the last trace.
 
-**MQTT (Meshtastic).** Connect WiFi, then switch on `MQTT gateway over WiFi` in `SETUP > Mesh radio`. The default is the
+**MQTT (Meshtastic).** Connect WiFi, then switch on `MQTT gateway over WiFi` in `MESH > s`. The default is the
 public server `mqtt.meshtastic.org` with its public login and the topic root `msh` (topics look like
 `msh/EU_868/2/e/LongFast/!nodeid`). Packets travel encrypted exactly as on air. `MQTT: send what I hear` uplinks your
 own packets and those of nodes that allow it; `MQTT: repeat on the radio` (off by default) rebroadcasts on LoRa what
@@ -134,7 +134,7 @@ arrives from the broker — on the public server only once, with no further hops
 MQTT 3.1.1 over plain TCP, QoS 0, no TLS.
 The map is vector-based and lives entirely in the firmware (162 KB, [Natural Earth](https://www.naturalearthdata.com) data,
 public domain): coastlines at two levels of detail (about 1 km at the finest), dashed borders, large lakes,
-1,153 cities that appear as you zoom, a graticule, distance rings around your GPS position, a line and bearing to the selected node (`+`/`-` zoom, `n` next node, `c` center on you,
+1,153 cities that appear as you zoom, a graticule, distance rings around your GPS position, a line and bearing to the selected node (pinch or `+`/`-` to zoom, `n` next node, `c` center on you,
 `w` world).
 
 The data is regenerated with `tools/mkmap.py FOLDER` from the Natural Earth GeoJSON files listed in the script.
@@ -144,9 +144,9 @@ honors the region's duty cycle (10% in the EU). The cryptography (`src/mesh/cryp
 Ed25519) is purpose-written, 10 KB, with no dependencies.
 
 **What is verified and what is not.** Cryptography: 120,000 comparisons against OpenSSL, and the same results on the chip
-emulated in QEMU. Meshtastic: 312 checks, including the official PKI vector from the firmware, traceroute through
+emulated in QEMU. Meshtastic: 464 checks, including the official PKI vector from the firmware, traceroute through
 one and two relays, and every message we build accepted by `protoc`.
-MeshCore: 223 checks, including a real advert and a real Public message captured off the air. Over a million
+MeshCore: 356 checks, including a real advert and a real Public message captured off the air. Over a million
 random packets per protocol under ASan. Two simulators talking to each other with real packets
 (`tools/mesh/pair.sh mt`, `tools/mesh/pair.sh mc`), and two simulators joined only by a local MQTT broker
 (`tools/mesh/mqtt_pair.sh`). **Not verified: a real MQTT broker, the SX1262 driver and any exchange on
@@ -167,9 +167,16 @@ is dropped, so a busy channel cannot erase a quiet direct chat.
 
 A deleted node comes back when it is heard again; its direct chat is kept until you delete it.
 
+### MeshCore channels
+
+In `MESH > s > Channels`, choose **Add a channel** and type the name. Leave the key empty to join
+an open [MeshCore hashtag channel](https://github.com/meshcore-dev/MeshCore/blob/main/docs/companion_protocol.md).
+For example, `Test` and `#test` both join `#test`. Anyone who knows the hashtag can read the messages.
+For a private channel, enter the shared key as 32 hexadecimal digits. Press `^q` in either prompt to cancel.
+
 ### Meshtastic channels and direct messages
 
-`SETUP > Mesh radio > Channels and keys` lists the primary channel and up to three secondary ones (name + base64 key).
+`MESH > s > Channels and keys` lists the primary channel and up to three secondary ones (name + base64 key).
 Each channel has its own conversation; the frequency slot follows the primary channel name only.
 Direct messages use PKI when the node's public key is known; otherwise they are encrypted with the channel the node
 was heard on. Recent stock firmware refuses such channel-encrypted direct messages: the message then shows as failed.
@@ -204,7 +211,7 @@ Not available while a GPX track is recording; a wall charger is not seen as a co
 | `^z` / `^y` | undo / redo (typing is undone a word at a time) |
 | `^m` | start or end a selection; moving the cursor extends it; `^a` selects all |
 | `^c` / `^x` / `^v` | copy / cut / paste; the clipboard (64 KB) is shared between files and notes until reboot |
-| `^s` `^f` `^k` `^q` | save, find, delete line, quit; the trackball click opens the full menu |
+| `^s` `^f` `^k` `^q` | save, find, delete line, quit; tap the microphone or click the trackball for the full menu |
 
 ## Map: offline, down to the streets
 
@@ -215,7 +222,7 @@ peaks with their elevation, huts and stations. Where the packs end, the built-in
 | Key | |
 |---|---|
 | trackball | move the map |
-| `+` `-` | zoom, from the whole world to about 2 m per pixel |
+| pinch / spread two fingers or press `+` `-` | zoom, from the whole world to about 2 m per pixel |
 | `c` or click | your position; the map then follows the GPS and shows speed and heading |
 | `g` | go to a city by name, or to `lat,lon` |
 | `k` / `j` / `x` | mark this place / list of marks / delete the mark under the centre |
@@ -231,6 +238,12 @@ Verified in the simulator with real packs (Malta, Liechtenstein, Europe) and wit
 under ASan. **Not measured: reading speed from a real SD card.** There is no routing and no address search.
 
 Map data © OpenStreetMap contributors (ODbL) and Natural Earth (public domain).
+
+## Arcade controls
+
+Press `p` to pause and `^q` to leave a game. In WALL, hold `a` or `d` to move and release to stop.
+Older keyboards that only send characters move the bat one step per press. In MINES, use
+`wasd` to move, Enter to dig and `f` to flag a cell.
 
 ## Chess: engine strength
 

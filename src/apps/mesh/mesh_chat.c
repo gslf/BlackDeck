@@ -22,8 +22,8 @@
 #define CHAT_ROWS_MAX 64                     /* most message rows on screen, whatever the font */
 
 /* Key hints: while typing, and while a message is highlighted. */
-#define HINT_TYPING   "type+enter:send  \xE2\x86\x91:select  hold\xE2\x80\xA2:back"
-#define HINT_SELECTED "\xE2\x86\x91\xE2\x86\x93:select  ^d:delete  \xE2\x80\xA2:menu  hold\xE2\x80\xA2:back"
+#define HINT_TYPING   "type+enter:send  \xE2\x86\x91:select  ^q:back"
+#define HINT_SELECTED "\xE2\x86\x91\xE2\x86\x93:select  ^d:delete  \xE2\x80\xA2:menu  ^q:back"
 
 /* State of the open chat screen. */
 typedef struct {
@@ -308,8 +308,10 @@ void meshui_chat(meshui_conv_t c)
         return;
     if (c.dm)
         snprintf(title, sizeof title, "@ %.30s", meshui_node_label(c.peer, label, sizeof label));
-    else
-        snprintf(title, sizeof title, "# %.30s", p->chan_name(c.chan));
+    else {
+        const char *name = p->chan_name(c.chan);
+        snprintf(title, sizeof title, "# %.30s", name[0] == '#' ? name + 1 : name);
+    }
 
     for (;;) {
         int k;

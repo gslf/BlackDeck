@@ -91,6 +91,7 @@ static void mn_draw_all(void)
         }
     }
     mn_draw(mn.cursor);
+    games_ctext(LCD_H - FH, "wasd enter:dig f:flag p:pause ^q:leave", T.dim);
     games_hud_reset();
 }
 
@@ -195,9 +196,9 @@ static void mn_init(int sz)
     mn.h = mn_size[sz].h;
     mn.n = mn.w * mn.h;
     mn.mines = mn_size[sz].mines;
-    mn.cell_px = MIN(MN_MAX_CELL_PX, MIN((LCD_W - 8) / mn.w, (LCD_H - G_TOP - 6) / mn.h));
+    mn.cell_px = MIN(MN_MAX_CELL_PX, MIN((LCD_W - 8) / mn.w, (LCD_H - FH - G_TOP - 6) / mn.h));
     mn.x0 = (LCD_W - mn.w * mn.cell_px) / 2 + 1;
-    mn.y0 = G_TOP + (LCD_H - G_TOP - mn.h * mn.cell_px) / 2 + 1;
+    mn.y0 = G_TOP + (LCD_H - FH - G_TOP - mn.h * mn.cell_px) / 2 + 1;
     mn.cursor = (mn.h / 2) * mn.w + mn.w / 2;
     mn.boom = -1;
 }
@@ -229,7 +230,7 @@ static bool mines_play(int sz)
         bool was_placed = mn.placed;
         if (k == 'p') {
             uint32_t paused_at = hal_ms();
-            gfx_fill(0, G_TOP - 2, LCD_W, LCD_H - G_TOP + 2, T.bg);     /* no peeking while paused */
+            gfx_fill(0, G_TOP - 2, LCD_W, LCD_H - FH - G_TOP + 2, T.bg); /* no peeking while paused */
             if (!games_pause()) {
                 return false;
             }
@@ -295,8 +296,8 @@ static bool mines_play(int sz)
     if (!games_nap(400)) {
         return false;
     }
-    games_key(-1);                           /* any key: on to the verdict (and the record) */
-    if (games_quit) {
+    int k = games_key(-1);
+    if (IS_BACK(k)) {
         return false;
     }
     return games_over(G_MINES, score, won ? "FIELD CLEARED" : "BOOM!");
@@ -307,7 +308,7 @@ void games_run_mines(void)
 {
     static const char *const help[] = {
         "arrows / w a s d|move", "enter / click|dig", "... on a number|dig around it", "f|flag",
-        "p   hold" G_DOT "|pause   leave",
+        "p|pause",
     };
     static int last = 0;                     /* size chosen last time: preselected in the menu */
     const char *items[MN_SIZES];
@@ -317,6 +318,9 @@ void games_run_mines(void)
     for (int i = 0; i < MN_SIZES; i++) {
         items[i] = mn_size[i].name;
     }
+    gfx_clear(T.bg);
+    games_ctext(LCD_H - 2 * FH, "enter: select field", T.fg);
+    games_ctext(LCD_H - FH, "^q: leave game", T.dim);
     int sz = ui_menu("FIELD", items, MN_SIZES, last);
     if (sys_pending()) {
         games_quit = true;

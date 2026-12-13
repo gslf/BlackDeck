@@ -24,8 +24,10 @@
 uint16_t sim_lcd[LCD_W * LCD_H];
 bool sim_lcd_dirty;
 int  sim_ball_dx, sim_ball_dy;
-bool sim_ball_pressed, sim_touch_down, sim_mod_held;
-int  sim_touch_x, sim_touch_y;
+bool sim_ball_pressed, sim_mod_held;
+hal_touch_t sim_touch;
+bool sim_tap;
+bool sim_held[128];
 int  sim_blits, sim_blit_px;
 
 static uint32_t skip_ms;                     /* time skipped by hal_sleep() in a scripted run */
@@ -183,6 +185,11 @@ int hal_kbd_read(void)
     return k;
 }
 
+bool hal_kbd_held(int key)
+{
+    return key >= 0 && key < ARRAY_N(sim_held) && sim_held[key];
+}
+
 /* The simulated keyboard has no separate modifier key: chords come in as
  * CHORD(c). Only a script can hold "the modifier" down (modhold). */
 bool hal_kbd_mod(void)
@@ -205,16 +212,15 @@ void hal_ball_read(int *dx, int *dy, bool *pressed)
     sim_ball_dx = sim_ball_dy = 0;
 }
 
-/* Last touch position; returns true while the finger is down. A touch from a script is
- * reported exactly once. */
-bool hal_touch_read(int *x, int *y)
+/* Scripted taps last one poll. Two-finger samples persist until lifted. */
+hal_touch_t hal_touch_read(void)
 {
-    *x = sim_touch_x;
-    *y = sim_touch_y;
-    bool down = sim_touch_down;
-    if (sim_script)
-        sim_touch_down = false;
-    return down;
+    hal_touch_t sample = sim_touch;
+    if (sim_tap) {
+        sim_touch.count = 0;
+        sim_tap = false;
+    }
+    return sample;
 }
 
 /* Touch is always available here. */

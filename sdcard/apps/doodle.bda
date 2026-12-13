@@ -1,10 +1,10 @@
 # name: Doodle
 # desc: Pixel drawing pad
 # author: BlackDeck
-# version: 1.0
+# version: 1.1
 #
 # arrows/trackball move   space or click: pen up/down   c: next colour
-# x: clear   touch: line to that point   q: quit
+# x: clear   touch: line to that point   ^q: quit
 
 screen(1)                               # full screen, no bars
 C = 4                                   # one cell = 4x4 pixels
@@ -60,11 +60,11 @@ fn around()                             # repaint the cells under the cursor fra
 end
 
 fn status()
-  local s = " pen up  "
-  if pen then s = " pen DOWN" end
+  local s = "pen up  "
+  if pen then s = "pen DOWN" end
   rect(0, 0, W, TOP, BG)
   text(0, 0, s, HI)
-  text(10 * FW, 0, "space:pen c:col x:clr q:quit", DIM)
+  text(9 * FW, 0, "space:pen c:col x:clr ^q:quit", DIM)
   rect(W - 2 * FW, 1, 2 * FW - 2, FH - 2, pal[col])
   box(W - 2 * FW, 1, 2 * FW - 2, FH - 2, FG)
   line(0, TOP - 1, W, TOP - 1, DIM)
@@ -77,7 +77,7 @@ while 1
   around()
   ox = x
   oy = y
-  if k == 'q' or k == ESC then break end
+  if k == ESC then break end
   if k == UP then y = max(y - 1, 0) end
   if k == DOWN then y = min(y + 1, GH - 1) end
   if k == LEFT then x = max(x - 1, 0) end

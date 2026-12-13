@@ -317,7 +317,7 @@ void games_run_duel(void)
 {
     static const char *const help[] = {
         "up down|nudge your paddle", "w   s|glide up / down", "space|stop",
-        "p   hold" G_DOT "|pause   leave",
+        "p|pause",
     };
     if (!games_intro(G_DUEL, help, ARRAY_N(help))) {
         return;

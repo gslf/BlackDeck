@@ -177,7 +177,7 @@ bool ui_input(const char *title, char *buf, int size)
     int len = (int)strlen(buf), pos = len, off = 0;
     bool res = false;
     tui_box(c0, r0, w, 4, title, A_DIM);
-    tui_textn(c0 + 2, r0 + 2, fw, "enter:ok  hold" "\xE2\x80\xA2" ":cancel", A_DIM);   /* bullet = trackball */
+    tui_textn(c0 + 2, r0 + 2, fw, "enter:ok  ^q:cancel", A_DIM);
     for (;;) {
         /* horizontal scroll in bytes; fine for the mostly-ASCII names typed here */
         if (pos < off)

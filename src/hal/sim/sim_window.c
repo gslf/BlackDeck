@@ -89,20 +89,28 @@ void sim_window_pump(void)
                     if ((unsigned char)*p < 0x7F)
                         sim_key_push(*p);
             break;
+        case SDL_WINDOWEVENT:
+            if (e.window.event == SDL_WINDOWEVENT_FOCUS_LOST)
+                memset(sim_held, 0, sizeof sim_held);
+            break;
         case SDL_KEYDOWN:
+            if (e.key.keysym.sym >= SDLK_a && e.key.keysym.sym <= SDLK_z)
+                sim_held[e.key.keysym.sym] = true;
             on_key_down(&e.key);
             break;
         case SDL_KEYUP:
+            if (e.key.keysym.sym >= SDLK_a && e.key.keysym.sym <= SDLK_z)
+                sim_held[e.key.keysym.sym] = false;
             if (e.key.keysym.sym == SDLK_LCTRL || e.key.keysym.sym == SDLK_RCTRL)
                 sim_ball_pressed = false;
             break;
         case SDL_MOUSEBUTTONDOWN:
-            sim_touch_down = true;
-            sim_touch_x = e.button.x / sim_scale;
-            sim_touch_y = e.button.y / sim_scale;
+            sim_touch.count = 1;
+            sim_touch.x = e.button.x / sim_scale;
+            sim_touch.y = e.button.y / sim_scale;
             break;
         case SDL_MOUSEBUTTONUP:
-            sim_touch_down = false;
+            sim_touch.count = 0;
             break;
         }
     }

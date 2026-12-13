@@ -30,10 +30,16 @@ void hal_kbd_light(int level);               /* 0..255 */
 
 /* ------------------------------------------------------------------- input */
 int  hal_kbd_read(void);                     /* ASCII, CHORD(c), or 0 (sim may return K_* codes) */
+bool hal_kbd_held(int key);                 /* held base key, false on character-only keyboards */
 bool hal_kbd_mod(void);                      /* modifier (microphone) key held right now */
 const char *hal_kbd_mode(void);              /* how the keyboard reports keys, for SETUP */
 void hal_ball_read(int *dx, int *dy, bool *pressed);   /* steps since last call */
-bool hal_touch_read(int *x, int *y);         /* true while a finger is down */
+typedef struct {
+    int x, y;                                /* first finger, LCD coordinates */
+    int span_sq;                             /* squared distance between two fingers, 0 for a tap */
+    int count;                               /* 0, 1 or 2 (two or more fingers) */
+} hal_touch_t;
+hal_touch_t hal_touch_read(void);
 void hal_touch_set(bool on);                 /* enable / disable touch polling */
 
 /* ----------------------------------------------------------- power / sound */

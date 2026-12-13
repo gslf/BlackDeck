@@ -29,8 +29,8 @@ bool games_nap(int ms)
     uint32_t end = hal_ms() + (uint32_t)ms;
     int left;
     while ((left = (int)(end - hal_ms())) > 0) {
-        games_key(left);
-        if (games_quit) {
+        int k = games_key(left);
+        if (IS_BACK(k)) {
             return false;
         }
     }
@@ -95,18 +95,15 @@ void games_hud(const char *name, const char *fmt, ...)
     gfx_fill(0, FH + 1, LCD_W, 1, T.dim);
 }
 
-/* Centered message box: title + up to three lines (the last one is dimmed). */
-void games_panel(const char *title, const char *l1, const char *l2, const char *l3)
+/* The last line of every panel is the exit command. */
+static void games_panel(const char *title, const char *l1, const char *l2, const char *l3)
 {
-    const char *line[3] = { l1, l2, l3 };
-    int n = 0;                               /* index of the last used line + 1 */
-    int w = utf8_len(title);                 /* widest text, in characters */
-    for (int i = 0; i < 3; i++) {
-        if (line[i]) {
-            n = i + 1;
-            w = MAX(w, utf8_len(line[i]));
-        }
-    }
+    const char *line[4] = { l1, l2, l3 };
+    int n = l3 ? 3 : l2 ? 2 : 1;
+    line[n++] = "^q: leave game";
+    int w = utf8_len(title);
+    for (int i = 0; i < n; i++)
+        w = MAX(w, utf8_len(line[i]));
     int pw = MIN((w + 4) * FW, LCD_W - 8);
     int ph = FH * (n + 1) + 22;
     int x = (LCD_W - pw) / 2;
@@ -117,9 +114,7 @@ void games_panel(const char *title, const char *l1, const char *l2, const char *
     games_ctext(y + 7, title, T.hi);
     gfx_fill(x + 8, y + 10 + FH, pw - 16, 1, T.dim);        /* rule under the title */
     for (int i = 0; i < n; i++) {
-        if (line[i]) {
-            games_ctext(y + 15 + FH + i * FH, line[i], i == n - 1 && n > 1 ? T.dim : T.fg);
-        }
+        games_ctext(y + 15 + FH + i * FH, line[i], i == n - 1 ? T.dim : T.fg);
     }
 }
 
@@ -128,7 +123,7 @@ void games_panel(const char *title, const char *l1, const char *l2, const char *
 /* PAUSED box. false = leave the game; true = resume (the caller redraws everything). */
 bool games_pause(void)
 {
-    games_panel("PAUSED", "p / enter: resume", "hold" G_DOT ": leave game", NULL);
+    games_panel("PAUSED", "p / enter: resume", NULL, NULL);
     for (;;) {
         int k = games_key(-1);
         if (games_quit || IS_BACK(k)) {
@@ -155,7 +150,7 @@ bool games_over(int g, uint32_t score, const char *title)
     } else {
         snprintf(high_line, sizeof high_line, "HIGH  %06u", (unsigned)cfg.hiscore[g]);
     }
-    games_panel(title, score_line, high_line, "enter: again   hold" G_DOT ": menu");
+    games_panel(title, score_line, high_line, "enter: again");
     if (record) {
         sys_beep(1320, 120);
     }
@@ -207,6 +202,9 @@ bool games_intro(int g, const char *const *help, int n)
         gfx_text(LCD_W / 2 - FW - utf8_len(keys) * FW, y, keys, T.fg, T.bg);
         gfx_text(LCD_W / 2 + FW, y, bar + 1, T.dim, T.bg);
     }
+
+    gfx_text(LCD_W / 2 - 3 * FW, y, "^q", T.fg, T.bg);
+    gfx_text(LCD_W / 2 + FW, y, "leave game", T.dim, T.bg);
 
     /* blink "press a key" until one arrives */
     for (bool on = true;; on = !on) {

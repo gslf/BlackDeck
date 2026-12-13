@@ -37,7 +37,8 @@ static int menu_first_row(void)
 /* Draw the whole menu with entry `sel` highlighted. */
 static void menu_draw(int sel)
 {
-    ui_frame("GAMES", "enter:play  1-5/letter:pick  hold" G_DOT ":back");
+    ui_frame("GAMES", "^q:back");
+    tui_text(1, ROWS - 2, "enter:play  1-5/letter:pick", A_DIM);
     int r0 = menu_first_row();
     for (int i = 0; i < N_GAMES; i++) {
         int r = r0 + MENU_ROWS_PER_GAME * i;

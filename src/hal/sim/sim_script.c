@@ -6,6 +6,9 @@
  *                   right space tab
  *   chord C         press the chord (trackball held + key) of character C, or "chord space"
  *   touch X Y       tap the screen at LCD position X,Y
+ *   finger X Y      hold one finger at X,Y until another sample or pinch 0
+ *   pinch PX        hold two fingers PX pixels apart (0 lifts both)
+ *   down C / up C   press and hold / release a letter
  *   hold MS         hold the trackball button for MS milliseconds
  *   modhold MS      hold the keyboard's modifier key, on its own, for MS milliseconds
  *   wait MS         do nothing for MS milliseconds
@@ -80,9 +83,20 @@ void sim_script_step(void)
                     sim_key_push(keys[i].key);
     } else if (!strcmp(line, "chord")) {
         sim_key_push(CHORD(!strcmp(arg, "space") ? ' ' : (unsigned char)arg[0]));
-    } else if (!strcmp(line, "touch")) {
-        sscanf(arg, "%d %d", &sim_touch_x, &sim_touch_y);
-        sim_touch_down = true;                /* hal_touch_read() reports it once, then lifts it */
+    } else if (!strcmp(line, "touch") || !strcmp(line, "finger")) {
+        sim_tap = !strcmp(line, "touch");
+        sscanf(arg, "%d %d", &sim_touch.x, &sim_touch.y);
+        sim_touch.count = 1;
+    } else if (!strcmp(line, "pinch")) {
+        int span = atoi(arg);
+        span = CLAMP(span, 0, LCD_W + LCD_H);
+        sim_tap = false;
+        sim_touch.count = span ? 2 : 0;
+        sim_touch.span_sq = span * span;
+    } else if ((!strcmp(line, "down") || !strcmp(line, "up")) && *arg >= 'a' && *arg <= 'z') {
+        sim_held[(int)*arg] = line[0] == 'd';
+        if (line[0] == 'd')
+            sim_key_push(*arg);
     } else if (!strcmp(line, "hold")) {
         sim_ball_pressed = true;
         hold_until = hal_ms() + (uint32_t)atoi(arg);

@@ -27,5 +27,6 @@ void kbm_force_key(void);                   /* 5-byte reads do not work with thi
 void kbm_feed(const uint8_t b[5], uint32_t now_ms);   /* one I2C read of 5 bytes (probing / raw mode) */
 void kbm_feed_key(uint8_t c, uint32_t now_ms);        /* one I2C read of 1 byte (key mode) */
 int  kbm_pop(void);                          /* next key: ASCII, 13, 8 or CHORD(c); 0 if none */
+bool kbm_held(int key);                     /* base-layer key held (raw mode) */
 bool kbm_mod(void);                          /* microphone key held (raw mode) */
 #endif

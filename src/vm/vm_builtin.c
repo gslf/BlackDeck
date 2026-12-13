@@ -100,7 +100,7 @@ static Val bi_sleep(Vm *vm, int id, Val *a)
     ARG_INT(0);
     uint32_t ms = (uint32_t)clampi(a[0].u.i, 0, SLEEP_MAX_MS), t0 = hal_ms(), elapsed = 0;
     do {
-        int k = in_get((int)(ms - elapsed));
+        int k = in_get_ex((int)(ms - elapsed), IN_KEEP_QUIT_CHORD);
         vm->last_poll = hal_ms();
         if (!vm_take_key(vm, k))
             break;

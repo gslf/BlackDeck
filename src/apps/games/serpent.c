@@ -243,7 +243,7 @@ static bool serpent_play(void)
 void games_run_serpent(void)
 {
     static const char *const help[] = {
-        "arrows / w a s d|steer", "p|pause", "hold" G_DOT "|leave game",
+        "arrows / w a s d|steer", "p|pause",
     };
     if (!games_intro(G_SERPENT, help, ARRAY_N(help))) {
         return;

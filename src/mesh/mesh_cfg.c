@@ -40,10 +40,11 @@ mesh_cfg_t mcfg;
 mesh_self_t mesh_self;
 
 /* Build "/int/mesh/<mt|mc>.<what>" in `buf`: each network keeps its own node
- * table and message log. Returns `buf`. */
+ * table and message log. During mesh_restart(), mcfg.mode can
+ * already name the next network. The data still belongs to the running one. */
 const char *mesh_file_path(const char *what, char *buf, size_t n)
 {
-    snprintf(buf, n, MESH_DIR "/%s.%s", mcfg.mode == MESH_MC ? "mc" : "mt", what);
+    snprintf(buf, n, MESH_DIR "/%s.%s", mesh_proto() == &mesh_mc ? "mc" : "mt", what);
     return buf;
 }
 

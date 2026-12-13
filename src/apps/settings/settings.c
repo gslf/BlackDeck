@@ -41,7 +41,6 @@ static const menu_entry_t menu[] = {
     { "WiFi",             "networks, NTP",               settings_page_wifi },
     { "Bluetooth",        "visibility, scan",            settings_page_bt },
     { "GPS",              "receiver, position",          settings_page_gps },
-    { "Mesh radio",       "network, region, keys",       settings_mesh },
     { "Date & time",      "zone, clock",                 settings_page_time },
     { "Power",            "battery, CPU, sleep",         settings_page_power },
     { "Storage",          "SD card, internal flash",     settings_page_storage },

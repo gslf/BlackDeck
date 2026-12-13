@@ -251,7 +251,7 @@ void meshui_map_view(uint32_t focus)
         ui_frame("MESH MAP", info);
         map_draw(v.lat, v.lon, v.zoom, v.sel, frame & 1);
 
-        k = in_get(MAP_POLL_MS);
+        k = in_get_ex(MAP_POLL_MS, IN_PINCH);
         if (k == K_NONE)
             continue;
         if (IS_BACK(k) || k == K_BKSP)

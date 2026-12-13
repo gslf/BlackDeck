@@ -93,6 +93,18 @@ bool kbm_mod(void)
     return mode == KBM_RAW && DOWN(prev, 0, 6) && !DOWN(prev, 0, 2);
 }
 
+/* Classic keyboards report characters only, so they cannot sustain a glide. */
+bool kbm_held(int key)
+{
+    if (mode != KBM_RAW || !key || kbm_mod() || DOWN(prev, 0, 2))
+        return false;
+    for (int c = 0; c < KB_COLS; c++)
+        for (int r = 0; r < KB_ROWS; r++)
+            if (keymap[c][r] == key && DOWN(prev, c, r))
+                return true;
+    return false;
+}
+
 /* Settle on key mode without probing (the HAL calls it when 5-byte reads fail). */
 void kbm_force_key(void)
 {

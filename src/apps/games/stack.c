@@ -200,7 +200,7 @@ static void st_side(void)
 static void st_draw_all(void)
 {
     static const char *const legend[] = {    /* the arrows are UTF-8: left right, up, down */
-        "\xE2\x86\x90\xE2\x86\x92 move", "\xE2\x86\x91  turn", "\xE2\x86\x93  drop", "spc slam", "p  pause",
+        "\xE2\x86\x90\xE2\x86\x92 move", "\xE2\x86\x91  turn", "\xE2\x86\x93  drop", "spc slam", "p  pause", "^q leave",
     };
     gfx_fill(0, G_TOP - 2, LCD_W, LCD_H - G_TOP + 2, T.bg);
     int bw = ST_W * ST_CELL, bh = ST_H * ST_CELL;
@@ -241,9 +241,9 @@ static int st_interval(void)
     return MAX(70, 720 - (st.level - 1) * 60);
 }
 
-/* Freeze the piece, clear lines, bring the next one; false = topped out
- * (or the app must quit: the caller checks games_quit). */
-static bool st_lock(void)
+/* Freeze the piece, clear lines, bring the next one.
+ * 1 = continue, 0 = topped out, -1 = leave during the animation. */
+static int st_lock(void)
 {
     bool out = false;                        /* part of the piece locked above the well */
     for (int i = 0; i < shapes[st.piece].cnt; i++) {
@@ -281,7 +281,7 @@ static bool st_lock(void)
         }
         sys_beep(nfull >= 4 ? 1320 : 990, 70);
         if (!games_nap(140)) {
-            return false;
+            return -1;
         }
         /* rows are ascending: each collapse keeps later indices valid */
         for (int i = 0; i < nfull; i++) {
@@ -381,7 +381,10 @@ static bool stack_play(void)
         }
         if (lock) {
             st_render();
-            if (!st_lock()) {
+            int result = st_lock();
+            if (result < 0)
+                return false;
+            if (!result) {
                 break;
             }
             fall = hal_ms() + (uint32_t)st_interval();
@@ -400,7 +403,7 @@ void games_run_stack(void)
 {
     static const char *const help[] = {
         "left right / a d|move", "up / w / click|rotate", "down / s|step down",
-        "space / enter|slam", "p   hold" G_DOT "|pause   leave",
+        "space / enter|slam", "p|pause",
     };
     if (!games_intro(G_STACK, help, ARRAY_N(help))) {
         return;

@@ -10,7 +10,7 @@
  * The header has three audiences:
  *   - the protocol modules: they implement mesh_proto_t and use the node table
  *     and the "services for the protocol modules";
- *   - the applications (MESH app, SETUP > Mesh page, map): they read the
+ *   - the applications (MESH app, MESH > s, map): they read the
  *     settings, the nodes and the messages and use the "for the rest of the
  *     firmware" calls;
  *   - the firmware core: mesh_init() at boot, mesh_poll() from the input loop.
@@ -249,7 +249,7 @@ void mesh_chan_read(int chan);               /* mark a channel as read */
 
 /* user interface entry points (src/apps) */
 void app_mesh(void);                         /* the MESH app */
-void settings_mesh(void);                    /* SETUP > Mesh page */
+void settings_mesh(void);                    /* MESH > s */
 void mesh_demo(void);                        /* simulator only */
 
 /* last traceroute, for the UI */

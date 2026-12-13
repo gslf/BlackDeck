@@ -1,4 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
 include($ENV{IDF_PATH}/tools/cmake/project.cmake)
-set(PROJECT_VER "0.1.0")
+file(STRINGS "src/core/bd.h" BD_VERSION_LINE REGEX "^#define BD_VERSION ")
+string(REGEX MATCH "[0-9]+[.][0-9]+" PROJECT_VER "${BD_VERSION_LINE}")
 project(blackdeck)

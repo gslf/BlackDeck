@@ -56,7 +56,7 @@ void mesh_cfg_fix(void);
 void mesh_identity_init(void);
 
 /* Build the name of a per-network file, "/int/mesh/<mt|mc>.<what>", in `buf`
- * (size `n`) according to mcfg.mode. Returns `buf`. */
+ * (size `n`) for the running protocol. Returns `buf`. */
 const char *mesh_file_path(const char *what, char *buf, size_t n);
 
 /* ---- mesh_nodes.c ---- */

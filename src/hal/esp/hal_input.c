@@ -4,7 +4,7 @@
  *            and a click switch.
  * Keyboard:  a separate ESP32-C3 on I2C0 at address 0x55. It is polled; the decoding of what
  *            it answers (raw key matrix or finished characters) is in core/kbd.c.
- * Touch:     GT911 controller on the same I2C bus, polled, first finger only.
+ * Touch:     GT911 controller on the same I2C bus, polled, up to two fingers.
  *
  * In the emulator build (BD_QEMU) keys and the trackball come from hal_qemu.c instead. */
 #include "core/bd.h"
@@ -42,8 +42,8 @@ enum {
 
 static i2c_master_bus_handle_t i2c_bus;
 static i2c_master_dev_handle_t kbd_dev, touch_dev;       /* NULL when the device is missing */
-static bool touch_on, touch_down;            /* touch enabled by the core / a finger is on the panel */
-static int touch_x, touch_y;                 /* last touch position in screen pixels */
+static bool touch_on;
+static hal_touch_t touch;                    /* cached until the next GT911 sample */
 /* key backlight level: requested by the core / taken by the keyboard (-1 = nothing yet) */
 static int kbd_light_want = -1, kbd_light_sent = -1;
 
@@ -152,6 +152,11 @@ int hal_kbd_read(void)
     return kbm_pop();
 }
 
+bool hal_kbd_held(int key)
+{
+    return kbm_held(key);
+}
+
 /* True while the modifier (microphone) key is held; only known in raw mode. */
 bool hal_kbd_mod(void)
 {
@@ -173,12 +178,12 @@ void hal_touch_set(bool on)
 {
     touch_on = on && touch_dev;
     if (!touch_on)
-        touch_down = false;
+        touch = (hal_touch_t){ 0 };
 }
 
-/* Poll the touch panel. Stores the last known position of the first finger in screen pixels
- * and returns true while a finger is down. */
-bool hal_touch_read(int *x, int *y)
+/* GT911 reports one 8-byte record per contact. The distance between two
+ * contacts is unchanged by the display rotation or their order. */
+hal_touch_t hal_touch_read(void)
 {
     static uint32_t last_poll;
     uint32_t now = hal_ms();
@@ -188,31 +193,36 @@ bool hal_touch_read(int *x, int *y)
          * The status must be written back to zero to get the next sample. */
         static const uint8_t reg_status[2] = { 0x81, 0x4E }, reg_point[2] = { 0x81, 0x50 };
         static const uint8_t clear_status[3] = { 0x81, 0x4E, 0x00 };
-        uint8_t status = 0, p[4];
+        uint8_t status = 0, p[12];
         last_poll = now;
         if (i2c_master_transmit_receive(touch_dev, reg_status, 2, &status, 1, I2C_TIMEOUT_MS) == ESP_OK &&
             (status & 0x80)) {
             int points = status & 0x0F;
             if (points >= 1 && points <= 5 &&
-                i2c_master_transmit_receive(touch_dev, reg_point, 2, p, 4, I2C_TIMEOUT_MS) == ESP_OK) {
+                i2c_master_transmit_receive(touch_dev, reg_point, 2, p, points == 1 ? 4 : sizeof p,
+                                            I2C_TIMEOUT_MS) == ESP_OK) {
                 int raw_x = p[0] | p[1] << 8, raw_y = p[2] | p[3] << 8;       /* panel is 240x320 portrait */
                 int sx = raw_y, sy = LCD_H - 1 - raw_x;                       /* turn to landscape */
                 if (board_lcd_rot180 == 1) {
                     sx = LCD_W - 1 - sx;
                     sy = LCD_H - 1 - sy;
                 }
-                touch_x = CLAMP(sx, 0, LCD_W - 1);
-                touch_y = CLAMP(sy, 0, LCD_H - 1);
-                touch_down = true;
+                touch.x = CLAMP(sx, 0, LCD_W - 1);
+                touch.y = CLAMP(sy, 0, LCD_H - 1);
+                touch.count = MIN(points, 2);
+                touch.span_sq = 0;
+                if (points >= 2) {
+                    int dx = CLAMP((p[8] | p[9] << 8), 0, LCD_H - 1) - CLAMP(raw_x, 0, LCD_H - 1);
+                    int dy = CLAMP((p[10] | p[11] << 8), 0, LCD_W - 1) - CLAMP(raw_y, 0, LCD_W - 1);
+                    touch.span_sq = dx * dx + dy * dy;
+                }
             } else {
-                touch_down = false;
+                touch = (hal_touch_t){ 0 };
             }
             i2c_master_transmit(touch_dev, clear_status, 3, I2C_TIMEOUT_MS);
         }
     }
-    *x = touch_x;
-    *y = touch_y;
-    return touch_on && touch_down;
+    return touch;
 }
 
 /* ------------------------------------------------------------------ init */

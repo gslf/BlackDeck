@@ -40,7 +40,7 @@ static void bt_link_toggle(void)
     bt_apply();
     if (cfg.phone_link && mcfg.mode == MESH_OFF)
         ui_msg("PHONE APP LINK", "No mesh network is selected: choose Meshtastic or MeshCore in "
-               "SETUP > Mesh radio and the link will serve its app.");
+               "MESH > s and the link will serve its app.");
 }
 
 /* Action: ask for a new device name (also the mesh node name) and, if
@@ -117,7 +117,7 @@ static void bt_scan(void)
 }
 
 /* Info row: which phone app the link serves. It follows the mesh network
- * selected in SETUP > Mesh radio. */
+ * selected in MESH > s. */
 static void link_info(char *buf, int n)
 {
     const char *app = mcfg.mode == MESH_MT ? "Meshtastic app" : mcfg.mode == MESH_MC ? "MeshCore app" : NULL;

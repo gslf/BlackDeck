@@ -1,7 +1,7 @@
 /* BlackDeck - MESH app internals.
  *
  * The MESH app is the user interface of the LoRa mesh (Meshtastic or MeshCore,
- * whichever is selected in SETUP > Mesh radio). It is split by screen:
+ * whichever is selected in MESH > s). It is split by screen:
  *
  *   mesh_app.c       home screen: status banner and the list of conversations
  *   mesh_chat.c      one conversation (a channel or a direct chat)

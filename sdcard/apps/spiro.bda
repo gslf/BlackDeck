@@ -1,7 +1,7 @@
 # name: Spiro
 # desc: Spirograph curves
 # author: BlackDeck
-# version: 1.0
+# version: 1.1
 #
 # There are no decimals in this language: sines come from a table of
 # 360 values scaled by 1000 (Bhaskara's approximation).
@@ -52,12 +52,12 @@ fn figure()
       end
     end
   end
-  text(2, H - FH, "wheels " + a + ":" + b + "   key:next  q:quit", DIM)
+  text(2, H - FH, "wheels " + a + ":" + b + "   key:next  ^q:quit", DIM)
 end
 
 screen(1)
 while 1
   figure()
   k = key()
-  if k == 'q' or k == ESC then break end
+  if k == ESC then break end
 end
