@@ -1,7 +1,7 @@
 /* MQTT client test against tools/mesh/mqtt_broker.py (run from the repository root):
  *   python3 tools/mesh/mqtt_broker.py 18830 &
- *   gcc -O1 -g -Wall -Wextra -fsanitize=address,undefined -Isrc -o /tmp/mqtt_test \
- *       tools/mesh/mqtt_test.c src/mesh/mqtt.c && /tmp/mqtt_test 18830 */
+ *   gcc -O1 -g -Wall -Wextra -fsanitize=address,undefined -Icommons -Iflavours/tdeck -o /tmp/mqtt_test \
+ *       tools/mesh/mqtt_test.c commons/mesh/mqtt.c && /tmp/mqtt_test 18830 */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>

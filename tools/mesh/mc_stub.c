@@ -6,7 +6,7 @@
  *    (The fake phone of the phone app link, hal_bt_link_*, is in mc_test_phone.c.)
  * 2. Unless MC_REAL_CRYPTO is defined: the crypto.h functions the module needs,
  *    on top of OpenSSL, so that the module is tested against an independent
- *    implementation (with MC_REAL_CRYPTO the files of src/mesh/crypto/ are linked instead).
+ *    implementation (with MC_REAL_CRYPTO the files of commons/mesh/crypto/ are linked instead).
  *    Ed25519 signing with an expanded key is done by remembering the seed of
  *    every key pair made by bd_ed25519_keypair().
  */

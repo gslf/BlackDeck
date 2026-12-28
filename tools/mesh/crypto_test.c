@@ -1,10 +1,10 @@
-/* BlackDeck - host cross-check of the mesh crypto (src/mesh/crypto/) against OpenSSL.
+/* BlackDeck - host cross-check of the mesh crypto (commons/mesh/crypto/) against OpenSSL.
  *
  * Build and run (from the repository root):
  *
  *   gcc -std=c11 -O1 -g -Wall -Wextra -fsanitize=address,undefined -fno-sanitize-recover=undefined \
- *       -Isrc tools/mesh/crypto_test.c src/mesh/crypto/aes.c src/mesh/crypto/sha2.c \
- *       src/mesh/crypto/curve25519.c src/mesh/crypto/ed25519.c -lcrypto -o /tmp/bd_crypto_test \
+ *       -Icommons -Iflavours/tdeck tools/mesh/crypto_test.c commons/mesh/crypto/aes.c commons/mesh/crypto/sha2.c \
+ *       commons/mesh/crypto/curve25519.c commons/mesh/crypto/ed25519.c -lcrypto -o /tmp/bd_crypto_test \
  *     && /tmp/bd_crypto_test
  *
  * (takes about two minutes with the sanitizers, a few seconds with plain -O2)

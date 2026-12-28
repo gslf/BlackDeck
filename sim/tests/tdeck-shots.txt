@@ -1,0 +1,14 @@
+wait 300
+shot website/shots/launcher.bmp
+chord R
+type r
+wait 2200
+shot website/shots/voice.bmp
+key enter
+key esc
+chord S
+key down 8
+key enter
+key down 2
+shot website/shots/storage.bmp
+end

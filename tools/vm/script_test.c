@@ -2,19 +2,19 @@
  *
  * Build and run from the repository root:
  *
- *   cc -DSCRIPT_TEST -g -O1 -fsanitize=address,undefined -Isrc -Itools/vm \
- *      tools/vm/script_*.c src/vm/script.c src/vm/vm_*.c \
- *      src/core/gfx.c src/core/font.c src/core/text.c src/core/util.c -o /tmp/script_test
+ *   cc -DSCRIPT_TEST -g -O1 -fsanitize=address,undefined -Icommons -Iflavours/tdeck -Itools/vm \
+ *      tools/vm/script_*.c commons/vm/script.c commons/vm/vm_*.c \
+ *      commons/core/gfx.c flavours/tdeck/app/font.c commons/core/text.c commons/core/util.c -o /tmp/script_test
  *   /tmp/script_test                      language suite
  *   /tmp/script_test fuzz N SEED DIR...   N mutated programs (seeds: suite + *.bda in DIRs)
  *   /tmp/script_test run FILE [keys] [budget]   run one file, print its output
  *                                         (in keys, '~' stands for ENTER)
  *
- * The engine (src/vm/) is linked with the real framebuffer, font and text code;
+ * The engine (commons/vm/) is linked with the real framebuffer, font and text code;
  * the rest of the firmware it calls (display, keyboard, files, UI, sound) is
  * replaced by the stubs below, which script the input and capture the
  * output. -DSCRIPT_TEST enables the engine's test hooks (see the end of
- * src/vm/vm_i.h): this file defines the variables behind them.
+ * commons/vm/vm_i.h): this file defines the variables behind them.
  *
  *   script_test.c    stubs, exec(), main
  *   script_suite.c   language suite

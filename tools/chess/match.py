@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Strength tests for the BlackDeck chess engine.
 
-  gcc -O2 -Isrc -o /tmp/bd-uci tools/chess/uci.c src/apps/chess/chess_board.c \\
-      src/apps/chess/chess_movegen.c src/apps/chess/chess_search.c \\
-      src/apps/chess/chess_game.c src/apps/chess/chess_notation.c
+  gcc -O2 -I. -Icommons -Iflavours/tdeck -o /tmp/bd-uci tools/chess/uci.c commons/modules/chess/chess_board.c \\
+      commons/modules/chess/chess_movegen.c commons/modules/chess/chess_search.c \\
+      commons/modules/chess/chess_game.c commons/modules/chess/chess_notation.c
   tools/chess/match.py --uci /tmp/bd-uci bd:10 sf:1800 --games 40      one match
   tools/chess/match.py --uci /tmp/bd-uci --calibrate                    all ten levels
 

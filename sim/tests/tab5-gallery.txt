@@ -1,0 +1,108 @@
+wait 300
+chord space
+shot website/shots/tab5-go.bmp
+key esc
+chord f
+key enter
+shot website/shots/tab5-files.bmp
+key down 2
+key enter
+key down 2
+key enter
+shot website/shots/tab5-image.bmp
+key esc
+key down
+key enter
+wait 2600
+key space
+shot website/shots/tab5-video.bmp
+key esc
+chord N
+type n
+type Day 03 / Dolomites
+key enter
+key enter
+type Morning mist lifted at 07:40. The entire ridge came into view.
+key enter
+type Follow the trail east to the lake, then turn south at the hut.
+key enter
+key enter
+type 46.6190 N   12.3030 E
+key enter
+key enter
+type Pack list
+key enter
+type - Spare battery
+key enter
+type - Field recorder
+key enter
+type - Waterproof jacket
+shot website/shots/tab5-notes.bmp
+chord G
+shot website/shots/tab5-games.bmp
+type 1
+key enter
+key right
+wait 900
+key down
+wait 700
+shot website/shots/tab5-serpent.bmp
+key esc
+chord G
+type 2
+key enter
+key left 2
+wait 2500
+key up
+key right 3
+wait 3000
+shot website/shots/tab5-stack.bmp
+key esc
+chord G
+type 3
+key enter
+key space
+wait 2500
+shot website/shots/tab5-wall.bmp
+key esc
+chord G
+type 4
+key enter
+key enter
+key enter
+key right 3
+key down 2
+key enter
+shot website/shots/tab5-mines.bmp
+key esc
+chord G
+type 5
+key enter
+wait 1800
+shot website/shots/tab5-duel.bmp
+key esc
+chord A
+shot website/shots/tab5-apps.bmp
+chord S
+shot website/shots/tab5-setup.bmp
+type w
+key enter
+key enter
+key down 3
+key enter
+shot website/shots/tab5-wifi.bmp
+key esc
+chord K
+shot website/shots/tab5-keys.bmp
+chord S
+key enter
+key down
+key left
+shot website/shots/tab5-paper.bmp
+key right
+key down
+key right
+key bksp
+key bksp
+shot website/shots/tab5-big.bmp
+end

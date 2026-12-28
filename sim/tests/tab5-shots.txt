@@ -1,0 +1,50 @@
+wait 300
+shot website/shots/tab5.bmp
+chord v
+wait 300
+type v
+wait 1400
+shot website/shots/tab5-camera.bmp
+type v
+key esc
+wait 1800
+chord r
+type r
+wait 2300
+shot website/shots/tab5-voice.bmp
+key enter
+key esc
+chord o
+shot website/shots/tab5-map.bmp
+key esc
+chord c
+type e2e4
+wait 4000
+shot website/shots/tab5-chess.bmp
+key esc
+chord s
+key down 7
+key enter
+key down 2
+shot website/shots/tab5-storage.bmp
+key esc
+key esc
+chord e
+type # Field notes
+key enter
+key enter
+type Camp 03     45.81 N   9.08 E
+key enter
+type Next stop   Lake Como
+key enter
+key enter
+type [x] Load offline maps
+key enter
+type [x] Check the weather
+key enter
+type [ ] Photograph the ridgeline at sunset
+key enter
+type [ ] Record the evening birds
+key enter
+shot website/shots/tab5-edit.bmp
+end

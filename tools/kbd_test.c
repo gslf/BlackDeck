@@ -1,9 +1,9 @@
 /* Keyboard decoding test: a model of LilyGO's keyboard firmware in both modes.
- *   gcc -O1 -g -Wall -Wextra -fsanitize=address,undefined -Isrc -o /tmp/kbd_test tools/kbd_test.c src/core/kbd.c && /tmp/kbd_test */
+ *   gcc -O1 -g -Wall -Wextra -fsanitize=address,undefined -I. -Icommons -Iflavours/tdeck -o /tmp/kbd_test tools/kbd_test.c flavours/tdeck/kbd.c && /tmp/kbd_test */
 #include <stdio.h>
 #include <string.h>
 #include "core/bd.h"
-#include "core/kbd.h"
+#include "flavours/tdeck/kbd.h"
 static int fails;
 #define CHECK(c) do { if (!(c)) { printf("FAIL line %d: %s\n", __LINE__, #c); fails++; } } while (0)
 static uint8_t st[5];

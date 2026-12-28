@@ -1,7 +1,7 @@
 /* Stress test of the mesh message store (mesh_msgs.c + mesh_convs.c + mesh_log.c) against a
  * brute-force model. Build and run from the repository root:
- *   gcc -std=gnu11 -g -O1 -fsanitize=address,undefined -Isrc -DBD_SIM=1 $(sdl2-config --cflags) \
- *       -o /tmp/store_test tools/mesh/store_test.c src/mesh/mesh_msgs.c src/mesh/mesh_convs.c src/mesh/mesh_log.c
+ *   gcc -std=gnu11 -g -O1 -fsanitize=address,undefined -Icommons -Iflavours/tdeck -DBD_SIM=1 $(sdl2-config --cflags) \
+ *       -o /tmp/store_test tools/mesh/store_test.c commons/mesh/mesh_msgs.c commons/mesh/mesh_convs.c commons/mesh/mesh_log.c
  *   (cd to an empty directory) /tmp/store_test
  */
 #include <assert.h>

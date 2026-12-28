@@ -1,14 +1,14 @@
-/* BlackDeck - host tests for the Meshtastic module (src/mesh/meshtastic/).
+/* BlackDeck - host tests for the Meshtastic module (commons/mesh/meshtastic/).
  *
  * Build and run from the repository root:
  *
  *   gcc -std=c11 -g -O1 -Wall -Wextra -fsanitize=address,undefined -fno-sanitize-recover=undefined \
- *       -DMT_TEST -Isrc tools/mesh/mt_test.c src/mesh/meshtastic/mt*.c src/mesh/crypto/[a-z]*.c \
+ *       -DMT_TEST -Icommons -Iflavours/tdeck tools/mesh/mt_test.c commons/mesh/meshtastic/mt*.c commons/mesh/crypto/[a-z]*.c \
  *       -o /tmp/mt_test && /tmp/mt_test
  *
- * Same tests with OpenSSL in place of src/mesh/crypto/ (cross-checks both):
+ * Same tests with OpenSSL in place of commons/mesh/crypto/ (cross-checks both):
  *
- *   gcc ... -DMT_TEST -DMT_OPENSSL_CRYPTO -Isrc tools/mesh/mt_test.c src/mesh/meshtastic/mt*.c -lcrypto \
+ *   gcc ... -DMT_TEST -DMT_OPENSSL_CRYPTO -Icommons -Iflavours/tdeck tools/mesh/mt_test.c commons/mesh/meshtastic/mt*.c -lcrypto \
  *       -o /tmp/mt_test_ossl && /tmp/mt_test_ossl
  *
  * -DMT_TEST adds a few accessors to the module (mt_test_state() in mt.c, mt_test_chan_hash() /

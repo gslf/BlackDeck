@@ -1,7 +1,7 @@
 # BlackDeck manual
 
-Ultralight, *type-first*, terminal-style firmware for the **LilyGO T-Deck Plus** (ESP32-S3).
-Written from scratch in C on ESP-IDF: no graphics library, no UI framework.
+Ultralight, *type-first*, terminal-style firmware for the **LilyGO T-Deck / Plus** (ESP32-S3) and **M5Stack Tab5** (ESP32-P4).
+Built in C on ESP-IDF with a native framebuffer and shared libraries.
 
 ```
  BLACKDECK                                  87% 21:39
@@ -18,9 +18,15 @@ Written from scratch in C on ESP-IDF: no graphics library, no UI framework.
 
 ## What it does
 
+Each flavour has its own app list. T-Deck has LoRa and optional GPS. Both devices can record voice memos and share a microSD card over USB. Tab5 provides a native 1280×720 interface, built-in camera, offline maps, editing, local storage, media, games and scripts. Its wireless features use the onboard C6 and require compatible ESP-Hosted firmware. The current Tab5 image targets pre-rev. 3 P4 silicon and remains untested on hardware.
+
+
 | App | |
 |---|---|
-| **MESH** | **Meshtastic** or **MeshCore** LoRa network: channels, direct messages, nodes, vector map — see below |
+| [**CW**](#cw-morse-station) | Morse training, local keying and live microphone decoding on both devices |
+| **VOICE** | record and play WAV memos on either device |
+| **CAMERA** | live preview, JPEG photos and silent MJPEG video on Tab5 |
+| **MESH** (T-Deck) | **Meshtastic** or **MeshCore** LoRa network: channels, direct messages, nodes, vector map — see below |
 | **MAP** | offline vector map with GPS: street detail from packs on the SD card, built-in world map without them; GPX tracks, marks — see below |
 | **FILES** | browse `/sd` and `/int` (internal flash), copy/cut/paste, rename, delete, new folder/file, install apps |
 | **EDIT** | UTF-8 editor with gap buffer, word wrap, find, undo/redo, selection and clipboard, save as (files up to 512 KB) |
@@ -35,6 +41,14 @@ Written from scratch in C on ESP-IDF: no graphics library, no UI framework.
 
 ### Keys
 
+**Tab5 without a keyboard**. The default **Auto** setting shows an on-screen toolbar when the A164 is absent. Tap **Esc** to go back, **GO** for the quick menu, **Nav** for movement and selection, or **ABC** to type. Tap Ctrl and then a letter for a shortcut, Shift and then a key for a capital or symbol, or Caps for a run of capitals. Ctrl then Enter sends OK. Holding an arrow or Backspace repeats it. Tap **Move** to reveal the other edge of the screen and **Hide** to collapse the keyboard. Touches on controls stay separate from the app beneath them. Tap once to wake the display.
+
+During audio, camera and CW streaming the GO button becomes Enter. Inside a running script it becomes Quit, while Esc remains available to the script. Use **SETUP → Keyboard & input → On-screen keys** to choose Auto, On or Off. Hold two fingers within the top 56 pixels for 1.2 seconds to restore On. The separate Touch screen switch requires a connected keyboard to stay off. On settings pages, tap the left or right half of a choice or slider to decrease or increase it.
+
+**Tab5 with the optional [A164 keyboard](https://docs.m5stack.com/en/protocol/A164/I2C) on Ext.Port1**. Use the arrow keys to move and Enter to open. Use Ctrl wherever the manual says `^`, Esc to return and Ctrl+Enter for the editor menu. From Home press Ctrl and the letter beside an app, including Ctrl+F for FILES, Ctrl+V for CAMERA and Ctrl+R for VOICE. Ctrl+P takes a screenshot. Ctrl+Space opens GO. In the editor, Ctrl+F searches and Ctrl+V pastes.
+
+**T-Deck**
+
 The T-Deck has no Esc and no Ctrl, so the **microphone key** (left of the space bar) is the modifier,
 written `^`: hold it and press another key. The trackball (●) moves, selects and goes back.
 
@@ -46,7 +60,7 @@ written `^`: hold it and press another key. The trackball (●) moves, selects a
 | hold the modifier key alone for half a second | back (when the keyboard reports raw keys) |
 | tap `^` | open the menu in EDIT and NOTES |
 | `^` + `space` | GO menu, then a letter |
-| `^` + `Shift` + letter | direct jump (F, E, N, C, G, A, S, K, M mesh, O map; L turns the screen off, P screenshot, U/D brightness) |
+| `^` + `Shift` + letter | direct jump (F, E, N, C, G, A, S, K, M mesh, O map, R voice, W CW; L turns the screen off, P screenshot, U/D brightness) |
 | `^` + `q` | back, leave a game or interrupt a script |
 
 The top bar shows, from the left: `^` while the modifier is held, `M` mesh on (with the unread count), `W` WiFi, `b` Bluetooth on (`B` = a phone is connected),
@@ -62,36 +76,31 @@ which of the two is in use. In raw mode held keys repeat and `Sym` + microphone 
 
 ## Installation
 
-**From the browser** (Chrome/Edge): open `web/index.html` served over HTTPS or localhost and press *Install*.
+Back up your internal storage before flashing. The [T-Deck guide](../flavours/tdeck/README.md) and [Tab5 guide](../flavours/tab5/README.md) describe their toolchains and download modes.
+
+To build the website locally, install both toolchains and activate ESP-IDF. Run the following from the repository root. You can also build just one device with `tools/release.sh tdeck` or `tools/release.sh tab5`.
 
 ```bash
 tools/release.sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory website
 ```
 
-```bash
-python3 -m http.server -d web 8000
-```
+In desktop Chrome or Edge, open [localhost:8000](http://localhost:8000), select the board and use Install. Extract the matching SD apps archive to the root of a FAT32 card. Built-in apps work independently of the archive.
 
-**From the command line** with PlatformIO:
-
-```bash
-pio run -e tdeck -t upload
-```
-
-If the port does not show up: power off, hold the trackball down (GPIO0) and power back on.
-
-Then copy the contents of `sdcard/` to the SD card (FAT32) to get the example apps.
+The packager checks both image headers and reads offsets from the build. Deploy the entire generated `website/` tree over HTTPS, including the ignored binaries, licenses and SD archives. The installer loads ESP Web Tools from unpkg. Use `?device=tdeck` or `?device=tab5` to preselect a device.
 
 ## Simulator
 
-The same code runs on the desktop with SDL2 (all you need is `gcc`, `make`, `sdl2`):
+Install GCC, Make and SDL2 development headers. Tab5 also uses libjpeg to encode simulated camera frames.
 
 ```bash
 make -C sim run
+make -C sim FLAVOUR=tab5 run
+BD_NO_KEYBOARD=1 make -C sim FLAVOUR=tab5 run
 ```
 
-Arrows = trackball, `Ctrl` = trackball button (tap = click, held = back, `Ctrl`+key = shortcut),
-`Esc` = back, `F12` = screenshot, mouse = touch. `/sd` and `/int` are the folders `sim/root/sd` and `sim/root/int`.
+On T-Deck, arrows = trackball, `Ctrl` = trackball button (tap = click, held = back, `Ctrl`+key = shortcut),
+`Esc` = back, `F12` = screenshot, mouse = touch. The simulator keeps the `sd` and `int` folders under `sim/root` for T-Deck and `sim/root-tab5` for Tab5.
 
 Automated tests without a window: a key script produces PNG screenshots.
 
@@ -101,7 +110,7 @@ tools/shot.sh sim/tests/t1.txt
 
 `make -C sim SAN=1` builds with AddressSanitizer + UBSan.
 
-## Mesh: Meshtastic and MeshCore
+## T-Deck mesh with Meshtastic and MeshCore
 
 Open `MESH` and press `s` to choose the **network** and **region**. The radio needs a region to transmit.
 Press `^q` to return to the conversation list. Each network has its own channels, nodes and chat history.
@@ -130,7 +139,7 @@ In the node list, `enter` on a node offers Message, Show on map, Info (with its 
 public server `mqtt.meshtastic.org` with its public login and the topic root `msh` (topics look like
 `msh/EU_868/2/e/LongFast/!nodeid`). Packets travel encrypted exactly as on air. `MQTT: send what I hear` uplinks your
 own packets and those of nodes that allow it; `MQTT: repeat on the radio` (off by default) rebroadcasts on LoRa what
-arrives from the broker — on the public server only once, with no further hops. The client (`src/mesh/mqtt.c`) is
+arrives from the broker — on the public server only once, with no further hops. The client (`commons/mesh/mqtt.c`) is
 MQTT 3.1.1 over plain TCP, QoS 0, no TLS.
 The map is vector-based and lives entirely in the firmware (162 KB, [Natural Earth](https://www.naturalearthdata.com) data,
 public domain): coastlines at two levels of detail (about 1 km at the finest), dashed borders, large lakes,
@@ -139,8 +148,8 @@ public domain): coastlines at two levels of detail (about 1 km at the finest), d
 
 The data is regenerated with `tools/mkmap.py FOLDER` from the Natural Earth GeoJSON files listed in the script.
 
-The core (`src/mesh/mesh*.c`) keeps nodes and messages in `/int/mesh`, listens to the channel before transmitting and
-honors the region's duty cycle (10% in the EU). The cryptography (`src/mesh/crypto/`: AES, SHA-2, X25519,
+The core (`commons/mesh/mesh*.c`) keeps nodes and messages in `/int/mesh`, listens to the channel before transmitting and
+honors the region's duty cycle (10% in the EU). The cryptography (`commons/mesh/crypto/`: AES, SHA-2, X25519,
 Ed25519) is purpose-written, 10 KB, with no dependencies.
 
 **What is verified and what is not.** Cryptography: 120,000 comparisons against OpenSSL, and the same results on the chip
@@ -194,15 +203,48 @@ changed on the device. Bluetooth also exposes the standard Battery and Device In
 
 **Not yet tried with the real apps or a real phone**: verified with unit tests, protocol decoders and the simulator only.
 
-## USB drive: the SD card on a computer
+## CW Morse station
 
-Plug the device into a computer with an SD card inserted. `SETUP > Storage > When connected to a PC` chooses what
+Open **CW** from Home with Ctrl+W on Tab5 or Mic+Shift+W on T-Deck. You can also tap its launcher entry. This offline app uses the keyer, training and signal processing modules from [CWtty 1.2.0](https://github.com/gslf/CWtty/tree/5f36762c173455f8cbe7681694d5b664dfb0f0d1) under the [MIT license](../commons/modules/cw/cwtty/LICENSE). Sending generates a local tone through the speaker. The app does not transmit over radio or connect to network rooms.
+
+| Choice | How to use it |
+| --- | --- |
+| 1 · Receive trainer | Listen and type what you hear. Backspace corrects the answer, Space replays the prompt and Enter checks it or advances. Levels 1 through 4 allow four down to one listen. |
+| 2 · Send trainer | Send the target with the paddles or straight key. H toggles a hint, hidden by default. Backspace retries and Enter advances. |
+| 3 · Microphone decoder | Play a clear CW tone near the microphone. Tap the waterfall or use left/right to tune and up/down to adjust sensitivity. A toggles automatic tuning, F finds the peak, B changes bandwidth and L locks speed. Use + or − to adjust WPM. |
+| 4 · Free keying | Send freely and read the decoded text and timing estimates. |
+| 5 · TX / RX monitor | Use T or Tab to alternate between the microphone and the local keyer. Only one audio direction is active at a time. |
+| 6 · Text to Morse | Enter up to 48 characters and listen. Space replays the message. |
+| 7 · Morse table | Open the reference on demand. Type a symbol or move with the arrows and press Enter to hear it. Tapping an entry also plays it. |
+| 8 · Statistics | Review accuracy, weak characters, streaks and activity. E exports to `/sd/cw`. X asks for confirmation before resetting. |
+| 9 · CW settings | Choose letters, Koch lessons, words or Q codes. Set the group length, speed, Farnsworth spacing, tone, timing rules, keyer mode and receiver defaults. |
+
+Tap or hold **DIT** and **DAH** on the two outer pads, including both together for iambic keying. Hold the centre pad for the duration of a straight-key mark. J, K and Space are the corresponding keyboard controls. The keyer offers Iambic A and B, Ultimatic, Bug and Straight modes. Use touch for sustained presses on T-Deck keyboards that only report characters.
+
+The decoder, free keying and monitor share the last 4095 bytes of text for the current CW session. C clears the transcript. S saves it as a text file in `/sd/cw` or `/int/cw` before you leave CW. The decoder does not save microphone audio. Preferences and scores live in `/int/cw`. Leave the lesson to save your latest scores before switching off.
+
+## Voice memos
+
+VOICE is built into both flavours. Press R to record, then Space, Enter or the screen to stop and save. Use the arrows or trackball to select a memo, Enter to listen, and D to delete with confirmation. Playback follows the volume in SETUP → Sound.
+
+If you hear system beeps but a memo is silent, press **T** in the VOICE list. A short 500 Hz tone tests the same PCM output and volume control used by Play, independently of the microphone. Record a fresh memo and watch the dBFS meter as you speak. **NO SIGNAL** means the samples are flat or nearly flat. The WAV stays on disk for inspection. You can play it on a computer to check the recording independently.
+
+On T-Deck the ES7210 sends four slots per frame. BlackDeck uses the [two wired microphones](https://github.com/Xinyuan-LilyGO/LilyGoLib/blob/master/docs/hardware/lilygo-t-deck.md) in the [LilyGO slot order](https://github.com/Xinyuan-LilyGO/LilyGoLib/blob/master/examples/factory/hal_es7210_microphone.cpp). It switches inputs if one signal is more than four times stronger. VOICE and CW use the same microphone driver.
+
+Memos use 16-bit mono PCM WAV at 16 kHz (about 1.9 MB per minute). VOICE lists `/sd/voice` when a card is mounted and `/int/voice` otherwise. FILES can open recordings from either location. Stop recording before removing the card.
+
+## Tab5 camera
+
+Open CAMERA with Ctrl+V from Home. Insert a writable microSD before opening the app. Enter or Space saves a full 1280×720 JPEG. V starts a silent Motion-JPEG AVI and V again finishes it. Esc finalizes any open clip before leaving. The bottom row also accepts taps. The encoder targets up to ten frames per second and writes the actual average frame interval into the AVI header. Use FILES → sd → DCIM to view the result. VOICE records separate audio files.
+
+## USB drive on both devices
+
+Connect a USB-C data cable with a card inserted. On Tab5 use USB-C for the computer and leave the USB-A host port free. `SETUP > Storage > When connected to a PC` chooses what
 happens: `ask` (default), `share SD`, or `serial only`; `Share SD card over USB now` starts it by hand.
-While shared, the USB DRIVE page is shown, the device itself has no `/sd`, and the mesh keeps running.
+While shared, the USB DRIVE page is shown, the device itself has no `/sd`, and the T-Deck mesh keeps running.
 Eject the drive on the computer (the page closes by itself) or press a key to stop.
 The single USB port cannot be serial console and drive at once: flashing works whenever the card is not shared.
-Not available while a GPX track is recording; a wall charger is not seen as a computer. Full-speed USB, about
-0.5-1 MB/s. **Not yet tried on real hardware.**
+Stop any recording before sharing. A charge-only cable cannot carry data. This uses full-speed USB. **Physical transfer and ejection still need testing.**
 
 ## Editor keys
 
@@ -211,7 +253,7 @@ Not available while a GPX track is recording; a wall charger is not seen as a co
 | `^z` / `^y` | undo / redo (typing is undone a word at a time) |
 | `^m` | start or end a selection; moving the cursor extends it; `^a` selects all |
 | `^c` / `^x` / `^v` | copy / cut / paste; the clipboard (64 KB) is shared between files and notes until reboot |
-| `^s` `^f` `^k` `^q` | save, find, delete line, quit; tap the microphone or click the trackball for the full menu |
+| `^s` `^f` `^k` `^q` | save, find, delete line, quit. For the menu use Ctrl+Enter on Tab5 or tap the microphone or trackball on T-Deck |
 
 ## Map: offline, down to the streets
 
@@ -221,12 +263,12 @@ peaks with their elevation, huts and stations. Where the packs end, the built-in
 
 | Key | |
 |---|---|
-| trackball | move the map |
+| arrows or trackball | move the map |
 | pinch / spread two fingers or press `+` `-` | zoom, from the whole world to about 2 m per pixel |
-| `c` or click | your position; the map then follows the GPS and shows speed and heading |
+| `c` or click (GPS models) | your position; the map then follows the GPS and shows speed and heading |
 | `g` | go to a city by name, or to `lat,lon` |
 | `k` / `j` / `x` | mark this place / list of marks / delete the mark under the centre |
-| `r` | record a GPX track to `tracks/` on the SD card; it keeps recording while you use other apps |
+| `r` (GPS models) | record a GPX track to `tracks/` on the SD card; it keeps recording while you use other apps |
 | `p` | which packs are loaded, GPS details |
 
 All of Italy down to the streets is 245 MB in three packs; Europe with motorways, main roads, railways and
@@ -286,34 +328,37 @@ The script uses the same commands as the simulator plus `stat` (free stack and h
 (random keys); screenshots are read from the framebuffer via GDB. It fails on any panic, reboot,
 stack overflow or corrupted heap (the `qemu` build has stack canaries and heap poisoning enabled).
 
-## How it's built
+## Source layout
 
 ```
-src/core   gfx (framebuffer + diff against the panel), fonts, input, TUI widgets,
-           filesystem, config, launcher, JPEG decoder, NMEA parser
-src/apps   one folder per app: files, editor (and notes), media (viewers), chess,
-           games, map, mesh, settings (and keys)
-src/vm     compiler + virtual machine for .bda apps
-src/mesh   mesh core, meshtastic/, meshcore/, crypto/, MQTT client
-src/hal    hal.h  →  esp/ (T-Deck Plus)   sim/ (desktop)
+flavours/tdeck/       T-Deck board drivers and PlatformIO component
+flavours/tab5/        ESP-IDF project and board drivers in main/
+flavours/<name>/app/  independent registry, launcher layout, fonts and one directory per app
+commons/core/         framebuffer, input, TUI widgets, storage, config and launcher logic
+commons/modules/      reusable C controllers, game engines, maps and media decoders
+commons/hal/          shared ESP-IDF services and desktop hardware simulation
+commons/mesh/         LoRa protocols, cryptography and MQTT
+commons/vm/           compiler and virtual machine for .bda apps
+sim/                  simulator and regression tests
+tools/                generators, tests, QEMU runner and release script
+website/              browser installer and per-board release files
 ```
 
-Choices made to stay light and fast:
+To add a built-in app, put its C code in `flavours/<name>/app/<app>/` and register its entry point in that flavour's `app/registry.c`. Include `core/bd.h` for the TUI and `hal/hal.h` for device services. App functions draw and wait on `in_get()` until they return. New C files may require a CMake reconfigure. Keep reusable logic in `commons/`. A script only needs `app/<app>/<app>.bda` in the desired flavour, then rebuild the package.
 
-- **A single task**, apps as blocking functions on `in_get()`: no event queues, no callbacks.
-- **Framebuffer + shadow copy**: on every flush it is compared with what the panel already shows and
-  only the changed pixels are sent over SPI. Typing one character costs ~70 pixels of traffic.
-- **Radios off until needed**: WiFi and NimBLE are initialized only when switched on from the
-  menu entry and torn down completely when switched off; LoRa sleeps as long as the mesh is off.
-- **Screen off = light sleep** in 150 ms intervals when no radio is active.
-- Large buffers (framebuffer, files, VM, transposition table) in **PSRAM**; internal RAM stays
-  free for WiFi/BLE.
-- No dependencies other than ESP-IDF. [Spleen](https://github.com/fcambus/spleen) font (BSD-2).
+## How it is built
+
+The [source layout](../README.md#source-layout) separates board drivers, app views and reusable C code. The active flavour supplies its registry and its own UI, including the native fonts. Only its app directory is compiled with the shared code.
+
+- Apps run in one foreground task and wait for input with `in_get()`.
+- An RGB565 framebuffer and a shadow copy track changes. The T-Deck sends updates over SPI. The Tab5 transposes the changed pixels directly into the portrait MIPI-DSI buffer, with one physical pixel per application pixel. Touch uses the inverse transform.
+- T-Deck uses light sleep in 150 ms intervals when the screen and radios are off. Tab5 idles with the display off and a fixed CPU clock.
+- Large buffers use PSRAM. Tab5 uses the [Espressif board support package](https://components.espressif.com/components/espressif/m5stack_tab5_noglib) without LVGL.
 
 ## Known limitations
 
 - Progressive JPEG, PNG and GIF are not supported.
-- Videos have no audio; the microphone is not used.
+- Video recording and playback are silent. Use VOICE for audio.
 - Bluetooth: one phone at a time, no external keyboards or audio.
 - Mesh: one network at a time. Meshtastic: no remote administration, store and forward, waypoints or neighbor info;
   MQTT without TLS, JSON topics or map reports. MeshCore: no room servers and no login to repeaters. With the mesh on, light sleep with the screen off is disabled.
@@ -321,9 +366,20 @@ Choices made to stay light and fast:
 
 ## Test status
 
-All the portable code is tested in the simulator (automated scripts, sanitizers, fuzzing of JPEG and VM,
-perft for chess). The ESP32-S3 binary is tested in QEMU: boot, PSRAM, NVS, FAT on flash,
-all the apps, persistence across abrupt reboots, screen power-off, 5,000 random keys with no panic
-and no memory leaks (minimum free stack 18 KB out of 24). **The peripheral drivers in
-`src/hal/esp` (display, keyboard, trackball, touch, SD, audio, battery, GPS, WiFi, Bluetooth, light
-sleep) cannot be emulated and have not yet been tested on a real device.**
+After building both desktop simulators, run
+
+```bash
+python3 sim/tests/v04.py
+python3 sim/tests/tab5.py
+python3 sim/tests/media.py
+python3 sim/tests/cw.py
+python3 sim/tests/touch.py
+```
+
+See the [performance study](PERFORMANCE.md) for the UI benchmark, audio checks and physical test plan.
+
+The CW tests feed generated signals and noise through the decoder at 12 to 30 WPM, then check the training screens, scores and saved transcripts on both flavours. The Tab5 touch tests send panel coordinates with the keyboard disconnected. They cover built-in apps, five arcade games, the bundled SD scripts, two-finger CW keying, wake, USB and recovery of hidden controls.
+
+The media tests check microphone routing with a stub codec, compare every WAV playback sample to the saved PCM at the selected volume, and exercise the speaker test, JPEG and AVI capture, plus a simulated USB drive session with ejection. They use generated PCM and a moving test pattern. The interactive desktop recorder uses SDL audio devices.
+
+`sim/tests/v04.py` checks T-Deck input, mesh and SD scripts. `sim/tests/tab5.py` checks HID codes, both panel orientations, native screenshots, app navigation, notes, map zoom, fonts and SD scripts. QEMU covers the S3 boot path. Neither simulator verifies physical display, touch, keyboard, storage, power, audio, wireless or USB behaviour on a real device.

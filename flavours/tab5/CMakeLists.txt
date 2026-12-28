@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+set(IDF_TARGET esp32p4)
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+file(STRINGS "../../commons/core/bd.h" BD_VERSION_LINE REGEX "^#define BD_VERSION ")
+string(REGEX MATCH "[0-9]+([.][0-9]+)+" PROJECT_VER "${BD_VERSION_LINE}")
+project(blackdeck)

@@ -22,7 +22,7 @@ CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
 CONFIG_LOG_DEFAULT_LEVEL_WARN=y
 CONFIG_BOOTLOADER_LOG_LEVEL_WARN=y
 # USB drive: TinyUSB mass storage on the USB-OTG controller, started only while the SD card is
-# shared with a computer (src/hal/esp/hal_usb.c); 4096-byte transfers = 8 card sectors at a time
+# shared with a computer (commons/hal/esp/usb_drive.c); 4096-byte transfers = 8 card sectors at a time
 CONFIG_TINYUSB_MSC_ENABLED=y
 CONFIG_TINYUSB_MSC_BUFSIZE=4096
 CONFIG_TINYUSB_DESC_MANUFACTURER_STRING="BlackDeck"

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BlackDeck • Firmware installer</title>
+  <meta name="description" content="Choose your handheld, explore BlackDeck’s built-in apps and install firmware over USB.">
+  <link rel="stylesheet" href="style.css?v=06">
+  <script defer src="app.js?v=061"></script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="./" aria-label="BlackDeck home">
+      <svg viewBox="0 0 42 36" aria-hidden="true"><path d="M0 0h27v4h5v10h-5v4h5v3h4v11h-5v4H0zm9 7v7h14V7zm0 15v7h18v-7z" fill="currentColor"/><path d="M34 0h8v8h-8z" fill="var(--signal)"/></svg>
+      BlackDeck
+    </a>
+    <nav><a href="#apps">Apps</a><a href="#keys">Keys</a><button data-tour>Simulator</button><a href="#install">Install ↓</a></nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <fieldset class="selector">
+      <legend>Choose your device</legend>
+      <label><input type="radio" name="board" value="tdeck" checked><span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="1" width="14" height="22" rx="3"/><path d="M5 12h14M8 16h8M8 19h8"/></svg>
+        <small>LilyGO</small> T-Deck
+      </span></label>
+      <label><input type="radio" name="board" value="tab5"><span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="3" width="22" height="14" rx="2"/><path d="M1 21h22"/></svg>
+        <small>M5Stack</small> Tab5
+      </span></label>
+    </fieldset>
+    <noscript>Enable JavaScript to choose your device and install firmware.</noscript>
+    <div class="hero">
+      <div class="intro">
+        <div class="eyebrow"><i></i><span id="maker"></span> / <span id="chip"></span></div>
+        <h1>BlackDeck<br><span>for </span><span id="model"></span></h1>
+        <p id="lead"></p>
+        <div class="actions"><a class="primary" href="#install">Install firmware <span>↓</span></a><button data-tour>Try simulator ↗</button></div>
+      </div>
+      <figure class="blueprint">
+        <div id="device"></div>
+        <figcaption><span id="display"></span><span id="input"></span></figcaption>
+      </figure>
+    </div>
+
+    <section id="apps">
+      <div class="section-title"><h2>Built-in apps</h2><span class="eyebrow" id="app-caption"></span></div>
+      <div class="gallery">
+        <div>
+          <div class="search"><span aria-hidden="true">›</span><input id="filter" type="search" placeholder="Find an app" aria-label="Filter app previews" autocomplete="off"></div>
+          <div id="features" aria-label="App previews"></div>
+        </div>
+        <figure class="screen">
+          <button id="zoom" aria-label="View this screenshot in the simulator"><img id="preview" alt=""></button>
+          <figcaption><span id="caption"></span><button id="browse">All screens ↗</button></figcaption>
+        </figure>
+      </div>
+      <p class="extra" id="extra"></p>
+    </section>
+    <section id="keys" class="split">
+      <div><h2>Keyboard</h2><p id="keynote"></p></div>
+      <dl id="shortcuts"></dl>
+    </section>
+  </div>
+
+  <section id="install">
+    <div class="wrap split">
+      <div>
+        <div class="eyebrow"><i></i> USB installer</div>
+        <h2 id="target"></h2>
+        <p id="hardware"></p>
+        <ol>
+          <li>Back up internal storage. Flashing replaces the firmware and may erase the internal flash. Your microSD stays intact.</li>
+          <li id="connect"></li>
+          <li>In desktop Chrome or Edge, click Install, choose the serial port, confirm and restart when complete.</li>
+        </ol>
+      </div>
+      <div class="package">
+        <div class="meta"><span id="version"></span><span id="size"></span></div>
+        <div id="installer"></div>
+        <p role="status" id="status"></p>
+        <details><summary>Flash from source</summary><code id="cli"></code></details>
+        <div class="sd">
+          <h3>Optional SD apps</h3>
+          <p>Extract the <b>apps</b> folder to the root of a FAT32 card. Edit the .bda files in EDIT to make your own tools.</p>
+          <a class="download" hidden></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog id="tour" aria-labelledby="tour-title">
+  <div class="tour-head">
+    <h3 id="tour-title"></h3>
+    <button id="close" aria-label="Close simulator">✕</button>
+  </div>
+  <div class="tour-body">
+    <figure class="screen">
+      <a id="original" target="_blank" rel="noopener" title="Full-size screenshot"><img id="shot" alt=""></a>
+      <figcaption>
+        <button id="prev" aria-label="Previous screenshot">←</button>
+        <span id="description" aria-live="polite"></span>
+        <button id="next" aria-label="Next screenshot">→</button>
+      </figcaption>
+    </figure>
+    <div class="terminal">
+      <label class="search"><span>›</span><input id="cmd" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type an app name" aria-label="Find a screenshot"></label>
+      <div id="menu"></div>
+    </div>
+  </div>
+  <div class="tour-foot">
+    <span>Browse simulator screenshots with ↑ ↓ or tap a name. Enter selects. Esc clears or closes.</span>
+    <a id="full" target="_blank" rel="noopener">Full size ↗</a>
+  </div>
+</dialog>
+<footer class="wrap"><span>BlackDeck / <a href="https://gslf.it">GSLF</a></span><a href="licenses.txt">Licenses</a><a href="#">Back to top ↑</a></footer>
+</body>
+</html>

@@ -20,7 +20,7 @@ symbols (few hard-to-reach keys on the tiny keyboard).
 Apps live in two folders: `/sd/apps` (SD card) and `/int/apps` (internal storage).
 
 1. **From a PC**: copy the `.bda` file into the `apps` folder on the SD card.
-   The `sdcard/apps` folder of this repository contains the ready-made examples.
+   Find examples in `flavours/<name>/app/<app>/<app>.bda` or extract the selected board’s `apps.zip` from the web installer.
 2. **From the device**: open any `.bda` in FILES and choose *Install app*.
 3. **By writing it on the device**: in APPS press `n`, give it a name, and the editor
    opens on a template that already works.
@@ -188,15 +188,17 @@ line at the bottom, and the app area in between. Two things share that area:
   at the top left of the area to `(W-1, H-1)`. Whatever falls outside the area
   is clipped, never an error.
 
-`screen(1)` switches to **full screen** (no bars, all 320x240 for the app);
+`screen(1)` switches to **full screen** (no bars, 320×240 on T-Deck or 1280×720 on Tab5).
 `screen(0)` goes back to the window. `H` and `ROWS` change accordingly.
 
 The user can choose between two fonts, so **do not take the sizes for granted**:
 
 | font  | `COLS` | `ROWS` window / full     | `FW`x`FH` | `H` window / full     |
 |-------|--------|--------------------------|-----------|-----------------------|
-| 6x12  | 53     | 18 / 20                  | 6 x 12    | 216 / 240             |
-| 8x16  | 40     | 13 / 15                  | 8 x 16    | 208 / 240             |
+| T-Deck 6x12  | 53     | 18 / 20                  | 6 x 12    | 216 / 240             |
+| T-Deck 8x16  | 40     | 13 / 15                  | 8 x 16    | 208 / 240             |
+| Tab5 12x24 | 106 | 28 / 30 | 12 x 24 | 672 / 720 |
+| Tab5 16x32 | 80  | 20 / 22 | 16 x 32 | 656 / 720 |
 
 Use `W`, `H`, `COLS`, `ROWS`, `FW`, `FH` to compute positions, and the theme
 colors (`FG`, `BG`, `DIM`, `HI`) so the app is readable with every theme.
@@ -215,7 +217,7 @@ The screen is updated when the app **waits**: `key`, `inkey`, `sleep`,
 | `cls()`             | clears the app area and moves the cursor to the top left |
 | `at(col, row)`      | moves the cursor (from 0; values outside the grid are clamped) |
 | `color(n)`          | text style: 0 normal, 1 dim, 2 highlighted, 3 inverse, 4 inverse highlighted, 5 inverse dim |
-| `input(prompt)`     | asks for a line of text (max 100 characters) and returns it as a string; `nil` if the user cancels by holding the trackball down. The prompt is optional |
+| `input(prompt)`     | asks for a line of text (max 100 characters) and returns it as a string; `nil` if the user cancels using Back. The prompt is optional |
 
 ### Keys and touch
 
@@ -228,7 +230,9 @@ The screen is updated when the app **waits**: `key`, `inkey`, `sleep`,
 The code is the character's code (`'a'`, `'7'`, `' '`) or a constant:
 `UP DOWN LEFT RIGHT` (trackball), `OK` (trackball click), `ENTER`, `BKSP`,
 `TAB`, `ESC` (trackball held down: by convention "back"), `TOUCH`.
-Trackball pressed + a letter gives `CHORD + 'x'`.
+On Tab5 the on-screen keyboard sends the same events to `key()`, `inkey()` and `input()` as the A164. Taps on its buttons never reach the script as `TOUCH`. Use Move to uncover part of a full-screen app. Quit interrupts the script, while Esc delivers `ESC`.
+
+On Tab5 the arrows return the direction keys, Ctrl+Enter returns `OK` and Esc returns `ESC`. Hold Ctrl (Tab5) or the modifier key (T-Deck) with a letter for a chord such as `CHORD + 'x'`.
 
 ### Pixels
 
@@ -303,7 +307,7 @@ the internal storage (always there, even without a card).
 
 | constant                 | value |
 |--------------------------|--------|
-| `W` `H`                  | width (320) and height in pixels of the app area |
+| `W` `H`                  | width (320 or 1280) and height in pixels of the app area |
 | `COLS` `ROWS`            | columns and rows of the console |
 | `FW` `FH`                | width and height of a character in pixels |
 | `FG` `BG` `DIM` `HI`     | theme colors: text, background, dim, highlighted |
@@ -311,7 +315,7 @@ the internal storage (always there, even without a card).
 
 ## Errors, interruption and limits
 
-Press `^q` (microphone + `q`) to interrupt a running app, even inside a loop.
+Press `^q` (Ctrl on Tab5 or the T-Deck modifier plus `q`) to interrupt a running app, even inside a loop.
 The VM handles this shortcut. Full-screen apps can show `^q:quit` themselves.
 Apps with the standard bars already have this hint. The quick app switch (`^space`) also closes the running app.
 
@@ -339,7 +343,7 @@ Exceeding a limit produces a clear error (`stack overflow`, `out of memory`,
 
 ## Example apps
 
-In `sdcard/apps`, all under 150 lines and meant to be read and modified:
+In each flavour’s `app/` directory, all under 150 lines and meant to be read and modified:
 
 | file          | what it shows |
 |---------------|-------------|

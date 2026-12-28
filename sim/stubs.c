@@ -1,5 +1,5 @@
 /* Weak placeholders so the simulator links while a module is missing or
- * excluded (make EXCLUDE="src/apps/chess/chess.c ..."). Real modules override them. */
+ * excluded (make EXCLUDE="flavours/tdeck/app/files/files.c ..."). Real modules override them. */
 #include "core/bd.h"
 #define STUB(name) __attribute__((weak)) void name(void) { ui_msg("STUB", #name " is not built in"); }
 STUB(app_files) STUB(app_editor) STUB(app_notes) STUB(app_chess) STUB(app_games)
@@ -9,7 +9,7 @@ __attribute__((weak)) void view_image(const char *p) { ui_msg("STUB", "view_imag
 __attribute__((weak)) void view_video(const char *p) { ui_msg("STUB", "view_video %s", p); }
 __attribute__((weak)) void script_run(const char *p) { ui_msg("STUB", "script_run %s", p); }
 
-/* mesh protocol placeholders (when src/mesh/meshtastic or meshcore is excluded): the UI still runs */
+/* mesh protocol placeholders (when commons/mesh/meshtastic or meshcore is excluded): the UI still runs */
 #include "mesh/mesh.h"
 static bool st_radio(hal_lora_cfg_t *c) { c->freq_hz = 869525000u; c->bw_hz = 250000; c->sf = 11; c->cr = 5; c->sync = 0x2B; c->preamble = 16; c->power_dbm = 20; return true; }
 static void st_void(void) {}

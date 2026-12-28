@@ -2,16 +2,16 @@
  *
  * Build from the repository root (engine files only, no user interface):
  *
- *   gcc -O2 -Isrc -o uci tools/chess/uci.c src/apps/chess/chess_board.c \
- *       src/apps/chess/chess_movegen.c src/apps/chess/chess_search.c \
- *       src/apps/chess/chess_game.c src/apps/chess/chess_notation.c
+ *   gcc -O2 -I. -Icommons -Iflavours/tdeck -o uci tools/chess/uci.c commons/modules/chess/chess_board.c \
+ *       commons/modules/chess/chess_movegen.c commons/modules/chess/chess_search.c \
+ *       commons/modules/chess/chess_game.c commons/modules/chess/chess_notation.c
  *
  * The clock is virtual: time advances with the node count at `nps` nodes per
  * second, so a fast PC plays exactly the moves the T-Deck would find in the
  * same thinking time. Extra commands: `nps N`, `level N` (1-10), `status`. */
 #include <stdio.h>
 #include <stdint.h>
-#include "apps/chess/chess_i.h"
+#include "modules/chess/chess_i.h"
 
 static uint32_t vnps = 60000;        /* speed of the virtual clock, nodes per second */
 static uint32_t vbase;               /* virtual time at which the current search started */

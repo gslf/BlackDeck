@@ -1,5 +1,5 @@
 /* decoder accuracy test: jpegtest in.jpg out.raw [shift] -> raw RGB565LE
- *   gcc -O2 -Wall -Isrc -o /tmp/jpegtest sim/tests/jpegtest.c src/core/jpeg.c src/core/jpeg_block.c */
+ *   gcc -O2 -Wall -Icommons -Iflavours/tdeck -o /tmp/jpegtest sim/tests/jpegtest.c commons/core/jpeg.c commons/core/jpeg_block.c */
 #include "core/jpeg.h"
 static uint16_t *img; static int W, H;
 static int rd(void *u, uint8_t *b, int n) { return (int)fread(b, 1, n, u); }

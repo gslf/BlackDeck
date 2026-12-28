@@ -2,9 +2,9 @@
  *
  * Build from the repository root (engine files only, no user interface):
  *
- *   gcc -O2 -Isrc -o selftest tools/chess/selftest.c src/apps/chess/chess_board.c \
- *       src/apps/chess/chess_movegen.c src/apps/chess/chess_search.c \
- *       src/apps/chess/chess_game.c src/apps/chess/chess_notation.c
+ *   gcc -O2 -I. -Icommons -Iflavours/tdeck -o selftest tools/chess/selftest.c commons/modules/chess/chess_board.c \
+ *       commons/modules/chess/chess_movegen.c commons/modules/chess/chess_search.c \
+ *       commons/modules/chess/chess_game.c commons/modules/chess/chess_notation.c
  *
  * Checks move generation against known perft counts, finds a few mates in two,
  * exercises the typed-move parser, measures the search speed and plays several
@@ -13,7 +13,7 @@
 #include <stdio.h>
 #include <stdint.h>
 #include <time.h>
-#include "apps/chess/chess_i.h"
+#include "modules/chess/chess_i.h"
 
 #define KIWIPETE "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq -"
 

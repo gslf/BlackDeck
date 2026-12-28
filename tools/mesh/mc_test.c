@@ -1,12 +1,12 @@
-/* BlackDeck - host tests for the MeshCore module (src/mesh/meshcore/).
+/* BlackDeck - host tests for the MeshCore module (commons/mesh/meshcore/).
  *
  * Build + run from the repository root (crypto from OpenSSL through mc_stub.c):
  *   cc -std=c11 -g -O1 -Wall -Wextra -fsanitize=address,undefined -fno-sanitize-recover=undefined \
- *      -Isrc tools/mesh/mc_test.c -lcrypto -o /tmp/mc_test && /tmp/mc_test
+ *      -Icommons -Iflavours/tdeck tools/mesh/mc_test.c -lcrypto -o /tmp/mc_test && /tmp/mc_test
  * With the firmware's own crypto instead:
  *   cc -std=c11 -g -O1 -Wall -Wextra -fsanitize=address,undefined -fno-sanitize-recover=undefined \
- *      -DMC_REAL_CRYPTO -Isrc tools/mesh/mc_test.c src/mesh/crypto/aes.c src/mesh/crypto/sha2.c \
- *      src/mesh/crypto/curve25519.c src/mesh/crypto/ed25519.c -o /tmp/mc_test && /tmp/mc_test
+ *      -DMC_REAL_CRYPTO -Icommons -Iflavours/tdeck tools/mesh/mc_test.c commons/mesh/crypto/aes.c commons/mesh/crypto/sha2.c \
+ *      commons/mesh/crypto/curve25519.c commons/mesh/crypto/ed25519.c -o /tmp/mc_test && /tmp/mc_test
  * Optional argument: number of fuzz packets (default 1200000).
  *
  * The module and the fake core are compiled into this one translation unit so the
@@ -23,17 +23,17 @@
  */
 #include "mc_stub.c"
 #include "mc_test_phone.c"
-#include "../../src/mesh/meshcore/mc.c"
-#include "../../src/mesh/meshcore/mc_radio.c"
-#include "../../src/mesh/meshcore/mc_packet.c"
-#include "../../src/mesh/meshcore/mc_crypt.c"
-#include "../../src/mesh/meshcore/mc_advert.c"
-#include "../../src/mesh/meshcore/mc_direct.c"
-#include "../../src/mesh/meshcore/mc_channel.c"
-#include "../../src/mesh/meshcore/mc_companion.c"
-#include "../../src/mesh/meshcore/mc_companion_dev.c"
-#include "../../src/mesh/meshcore/mc_companion_contacts.c"
-#include "../../src/mesh/meshcore/mc_companion_msg.c"
+#include "../../commons/mesh/meshcore/mc.c"
+#include "../../commons/mesh/meshcore/mc_radio.c"
+#include "../../commons/mesh/meshcore/mc_packet.c"
+#include "../../commons/mesh/meshcore/mc_crypt.c"
+#include "../../commons/mesh/meshcore/mc_advert.c"
+#include "../../commons/mesh/meshcore/mc_direct.c"
+#include "../../commons/mesh/meshcore/mc_channel.c"
+#include "../../commons/mesh/meshcore/mc_companion.c"
+#include "../../commons/mesh/meshcore/mc_companion_dev.c"
+#include "../../commons/mesh/meshcore/mc_companion_contacts.c"
+#include "../../commons/mesh/meshcore/mc_companion_msg.c"
 /* test bookkeeping: CHECK counts a passed or failed condition and reports failures */
 static int n_ok, n_fail;
 #define CHECK(c)                                                                                             \

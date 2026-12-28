@@ -9,7 +9,7 @@
  * frames (sim_phone_room) to exercise the retry.
  *
  * With -DMT_OPENSSL_CRYPTO the crypto.h functions the module uses are implemented here on top of OpenSSL
- * instead of linking src/mesh/crypto/ (an independent cross-check of both). */
+ * instead of linking commons/mesh/crypto/ (an independent cross-check of both). */
 #include "mesh/mesh.h"
 #include "mesh/crypto/crypto.h"
 

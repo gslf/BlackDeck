@@ -148,7 +148,9 @@ shot resumed.bmp""")
 
 
 def test_apps(root):
-    shutil.copytree(repo / 'sdcard/apps', root / 'sd/apps')
+    (root / 'sd/apps').mkdir(parents=True)
+    for path in (repo / 'flavours/tdeck/app').glob('*/*.bda'):
+        shutil.copy(path, root / 'sd/apps')
     for app in ('dice', 'timer', 'doodle', 'spiro'):
         run(root, f"""shot launcher.bmp
 type {app}

@@ -1,11 +1,11 @@
-/* BlackDeck - one line of known answers from the mesh crypto (src/mesh/crypto/).
+/* BlackDeck - one line of known answers from the mesh crypto (commons/mesh/crypto/).
  *
- * The QEMU firmware prints the same line (control byte 0x1F: src/mesh/mesh.c
- * includes this file when BD_QEMU is defined and src/hal/esp/hal_esp.c calls
+ * The QEMU firmware prints the same line (control byte 0x1F: commons/mesh/mesh.c
+ * includes this file when BD_QEMU is defined and flavours/tdeck/hal_esp.c calls
  * crypto_kat), so 32-bit Xtensa and the PC can be compared:
  *
- *   gcc -O2 -Isrc -o /tmp/kat tools/mesh/kat.c src/mesh/crypto/aes.c src/mesh/crypto/sha2.c \
- *       src/mesh/crypto/curve25519.c src/mesh/crypto/ed25519.c && /tmp/kat
+ *   gcc -O2 -I. -Icommons -Iflavours/tdeck -o /tmp/kat tools/mesh/kat.c commons/mesh/crypto/aes.c commons/mesh/crypto/sha2.c \
+ *       commons/mesh/crypto/curve25519.c commons/mesh/crypto/ed25519.c && /tmp/kat
  */
 #include <stdio.h>
 #include <string.h>
